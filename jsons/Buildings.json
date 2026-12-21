@@ -1,0 +1,285 @@
+[
+  {
+    "name": "식료 조합",
+    "cost": 55,
+    "requiredTech": "Pottery",
+    "uniques": [
+      "Comment [식료품 5 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [식료품 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [식료품 시세] is between [66] and [119]> <hidden from users>",
+      "Provides [1] [식료품 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 1 · 전국 일손 부족 시 금 -1]"
+    ],
+    "food": 1,
+    "civilopediaText": [
+      {
+        "text": "식료품 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "벌목 조합",
+    "cost": 50,
+    "requiredTech": "Mining",
+    "uniques": [
+      "Comment [목재 4 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [목재 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [목재 시세] is between [66] and [119]> <hidden from users>",
+      "Provides [1] [목재 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 1 · 전국 일손 부족 시 금 -1]"
+    ],
+    "production": 1,
+    "civilopediaText": [
+      {
+        "text": "목재 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "제련 공방",
+    "cost": 75,
+    "requiredTech": "Iron Working",
+    "uniques": [
+      "Comment [산업철 3 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [산업철 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [산업철 시세] is between [66] and [119]> <hidden from users>",
+      "Provides [1] [산업철 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 1 · 전국 일손 부족 시 금 -1]"
+    ],
+    "production": 1,
+    "civilopediaText": [
+      {
+        "text": "산업철 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "공구 공방",
+    "cost": 95,
+    "requiredTech": "Metal Casting",
+    "uniques": [
+      "Comment [목재·산업철 각 1 수요, 공구 2~3 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [공구 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [공구 시세] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [목재 시세] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [산업철 시세] is more than [149]> <hidden from users>",
+      "Provides [1] [공구 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 2 · 전국 일손 부족 시 금 -1]"
+    ],
+    "production": 2,
+    "maintenance": 1,
+    "civilopediaText": [
+      {
+        "text": "공구 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "탄광 조합",
+    "cost": 110,
+    "requiredTech": "Machinery",
+    "uniques": [
+      "Comment [공구 1 수요, 산업탄 1~4 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [산업탄 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [산업탄 시세] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [공구 시세] is more than [149]> <hidden from users>",
+      "Provides [1] [산업탄 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 2 · 전국 일손 부족 시 금 -1]"
+    ],
+    "production": 1,
+    "maintenance": 1,
+    "civilopediaText": [
+      {
+        "text": "산업탄 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "강재 공장",
+    "cost": 165,
+    "requiredTech": "Industrialization",
+    "uniques": [
+      "Comment [산업철·산업탄 각 2 수요, 강재 1~4 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [강재 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [강재 시세] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [산업철 시세] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [산업탄 시세] is more than [149]> <hidden from users>",
+      "Provides [1] [강재 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 3 · 전국 일손 부족 시 금 -1]"
+    ],
+    "production": 3,
+    "maintenance": 1,
+    "civilopediaText": [
+      {
+        "text": "강재 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "직물 공방",
+    "cost": 65,
+    "requiredTech": "Trapping",
+    "uniques": [
+      "Comment [의류 4 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [의류 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [의류 시세] is between [66] and [119]> <hidden from users>",
+      "Provides [1] [의류 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 1 · 전국 일손 부족 시 금 -1]"
+    ],
+    "culture": 1,
+    "civilopediaText": [
+      {
+        "text": "의류 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "가구 공방",
+    "cost": 90,
+    "requiredTech": "Construction",
+    "uniques": [
+      "Comment [목재 2·공구 1 수요, 가구 1~4 공급]",
+      "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+      "[+2 Gold] <when number of [가구 시세] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [가구 시세] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [목재 시세] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [공구 시세] is more than [149]> <hidden from users>",
+      "Provides [1] [가구 교역분]",
+      "[-1 Gold] <when number of [일손 부족] is more than [0]> <hidden from users>",
+      "Comment [노동 수요 2 · 전국 일손 부족 시 금 -1]"
+    ],
+    "culture": 1,
+    "maintenance": 1,
+    "civilopediaText": [
+      {
+        "text": "가구 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다."
+      },
+      {
+        "text": "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다."
+      },
+      {
+        "text": "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다."
+      }
+    ]
+  },
+  {
+    "name": "공동 설비소",
+    "cost": 90,
+    "production": 2,
+    "requiredTech": "Industrialization",
+    "uniques": [
+      "Costs [30] [민간 자본]",
+      "Comment [강재 1 수요, 시세 150 이상이면 생산력 1 감소]",
+      "[-1 Production] <when number of [강재 시세] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "생활 협동조합",
+    "cost": 70,
+    "food": 1,
+    "culture": 1,
+    "requiredTech": "Banking",
+    "uniques": [
+      "Costs [20] [민간 자본]"
+    ]
+  },
+  {
+    "name": "시세 게시판",
+    "cost": 20,
+    "requiredTech": "Pottery",
+    "uniques": [
+      "Comment [한 도시에 지으면 상단과 자원 개요에 8종 시세와 일손 부족이 표시됩니다. 모두 매각하면 사라집니다.]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "기본 지표 • 삶은 생활 수준, 돈은 민간 자본, 산은 산업 부가가치입니다."
+      },
+      {
+        "text": "시세 • 식은 식료품, 목은 목재, 철은 산업철, 공은 공구, 탄은 산업탄, 강은 강재, 의는 의류, 가는 가구입니다."
+      },
+      {
+        "text": "지수가 100보다 높으면 공급이 부족합니다. 식료품이 150 이상이면 도시당 금 1을 잃습니다. 의류 수요가 있고 시세가 66 미만이면 도시당 금 1을 얻습니다."
+      },
+      {
+        "text": "인은 일손 부족입니다. 1 이상이면 모든 추가 생산 시설이 각각 금 1을 잃습니다."
+      },
+      {
+        "text": "식료품은 인구 1명마다, 의류는 2명마다, 가구는 3명마다 한 단위씩 필요합니다."
+      }
+    ]
+  },
+  {
+    "name": "투자 위임소",
+    "cost": 55,
+    "requiredTech": "Banking",
+    "uniques": [
+      "Comment [국내 한 곳이면 충분합니다. 턴 시작 전 민간 자본 60 이상이면 60을 투자해 수도에 한 번 공동 물류망을 세웁니다.]"
+    ]
+  },
+  {
+    "name": "공동 물류망",
+    "cost": 160,
+    "production": 2,
+    "gold": 2,
+    "uniques": [
+      "Unbuildable",
+      "Comment [투자 위임소를 통해서만 건설합니다. 식료품·목재 공급이 각각 2 증가합니다.]"
+    ]
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "name": "국내 인구",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "식료품 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "목재 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "산업철 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "공구 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "산업탄 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "강재 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "의류 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "가구 수요",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "식료품 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [식료품 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [식료품 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [식료품 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [식료품 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "식료품 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "목재 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [목재 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [목재 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [목재 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [목재 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "목재 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "산업철 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [산업철 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [산업철 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [산업철 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [산업철 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "산업철 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "공구 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [공구 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [공구 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [공구 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [공구 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "공구 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "산업탄 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [산업탄 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [산업탄 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [산업탄 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [산업탄 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "산업탄 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "강재 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [강재 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [강재 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [강재 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [강재 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "강재 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "의류 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [의류 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [의류 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [의류 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [의류 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "의류 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "가구 교역분",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [가구 시세] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [가구 시세] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [가구 시세] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [가구 시세] is more than [99]>"
+    ]
+  },
+  {
+    "name": "가구 공급",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "식료품 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "목재 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "산업철 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "공구 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "산업탄 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "강재 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "의류 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "가구 시세",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+    ]
+  },
+  {
+    "name": "생활 목표",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "생활 수준",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [식료품, 의류, 가구 가격에 따라 매 턴 최대 3 변화합니다. 34 이하 성장 -10%, 70 이상 성장 +10%]"
+    ]
+  },
+  {
+    "name": "일손 부족",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
+      "Comment [인구 1당 노동 2, 공동 설비소당 2를 더해 수요와 비교합니다.]"
+    ]
+  },
+  {
+    "name": "민간 자본",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [시장 1, 은행 2, 증권 거래소 3, 생활 수준 70 이상 1 적립. 한도 999]"
+    ]
+  },
+  {
+    "name": "산업 부가가치",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [국내 공급 평가액에서 중간재 수요 평가액을 뺀 지표입니다. 국고 수입과 구분됩니다.]"
+    ]
+  }
+]
