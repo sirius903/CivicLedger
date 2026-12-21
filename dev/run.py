@@ -20,6 +20,20 @@ p = setup.getGameParameters()
 p.getMods().add("CivicLedger")
 p.setBaseRuleset("Civ V - Gods & Kings")
 rs = cache.getComplexRuleset(p)
+# Read the installed mod through Unciv's language loader.
+from pathlib import Path
+app.getSettings().setLanguage("Korean")
+tr = app.getTranslations()
+tr.tryReadTranslationForCurrentLanguage()
+translations = Path("mods/CivicLedger/jsons/translations/Korean.properties")
+for line in translations.read_text(encoding="utf-8").splitlines():
+    if not line or line.startswith("#"):
+        continue
+    key, korean = line.split(" = ", 1)
+    assert tr.getText(key, "Korean", p.getMods()) == korean, key
+    assert tr.getText(key, "English", p.getMods()) == key, key
+print("Korean and English OK")
+app.getSettings().setLanguage("English")
 val = (
     U("models.ruleset.validation.RulesetValidator")
     .class_.getField("Companion")
@@ -58,12 +72,12 @@ def v(name):
 
 def tick():
     g.nextTurn(None, False)
-    for x in "식료품 목재 산업철 공구 산업탄 강재 의류 가구".split():
-        a, z = v(x + " 수요"), v(x + " 공급")
-        assert v(x + " 시세") == max(
+    for x in ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']:
+        a, z = v(x + " Demand"), v(x + " Supply")
+        assert v(x + " Price") == max(
             40, min(175, 100 + 75 * (a - z) // max(1, min(a, z)))
-        ), (x, a, z, v(x + " 시세"))
-    assert 10 <= v("생활 수준") <= 90
+        ), (x, a, z, v(x + " Price"))
+    assert 10 <= v("Standard of Living") <= 90
 
 
 def add(*names):
@@ -78,17 +92,17 @@ def gold(name):
 city.getPopulation().setPopulation(8)
 tick()
 print("test shortage", c.getResourceStockpiles())
-assert v("식료품 시세") == 175 and gold("식료 조합") == 2
-add("식료 조합", "가구 공방", "강재 공장", "Market")
+assert v("Foodstuffs Price") == 175 and gold("Food Cooperative") == 2
+add("Food Cooperative", "Furniture Workshop", "Steel Mill", "Market")
 tick()
 print("test partial", c.getResourceStockpiles())
-assert v("가구 공급") == 1 and v("강재 공급") == 1
-add("벌목 조합", "제련 공방", "탄광 조합", "공구 공방", "직물 공방", "Bank", "Granary")
+assert v("Furniture Supply") == 1 and v("Steel Supply") == 1
+add("Logging Cooperative", "Iron Foundry", "Coal Mining Cooperative", "Tool Workshop", "Textile Workshop", "Bank", "Granary")
 tick()
 print("test full", c.getResourceStockpiles())
-assert v("가구 공급") == 4 and v("강재 공급") == 4 and v("공구 공급") == 3
+assert v("Furniture Supply") == 4 and v("Steel Supply") == 4 and v("Tools Supply") == 3
 files = U("logic.files.UncivFiles").class_.getField("Companion").get(None)
-add("시세 게시판")
+add("Market Price Board")
 raw = files.gameInfoToString(g, True, False)
 if os.getenv("DEMO_PATH"):
     from pathlib import Path
@@ -100,59 +114,59 @@ app.setGameInfo(g)
 c = g.getCurrentPlayerCiv()
 city = c.getCapital(True)
 assert old == str(c.getResourceStockpiles())
-city.getCityConstructions().removeBuilding("시세 게시판")
+city.getCityConstructions().removeBuilding("Market Price Board")
 for n in range(12):
     tick()
-print("test save and turns", g.getTurns(), v("민간 자본"))
+print("test save and turns", g.getTurns(), v("Private Capital"))
 c.getTech().addTechnology("Banking", False)
-before = v("민간 자본")
+before = v("Private Capital")
 cc = city.getCityConstructions()
-cc.setCurrentConstruction("생활 협동조합")
+cc.setCurrentConstruction("Consumer Cooperative")
 cc.endTurn(city.getCityStats().getCurrentCityStats())
-print("test investment", before, v("민간 자본"), cc.currentConstructionName())
-assert v("민간 자본") == before - 20
+print("test investment", before, v("Private Capital"), cc.currentConstructionName())
+assert v("Private Capital") == before - 20
 other = next(x for x in g.getCivilizations() if x.getCivName() == "Rome")
 c.getDiplomacyManagerOrMeet(other)
 deal = U("logic.trade.TradeLogic")(c, other)
-exports = [x for x in deal.getOurAvailableOffers() if x.getName().endswith("교역분")]
+exports = [x for x in deal.getOurAvailableOffers() if x.getName().endswith("Trade Quota")]
 print("test trade offers", len(exports))
-offer = next(x for x in exports if x.getName() == "가구 교역분")
+offer = next(x for x in exports if x.getName() == "Furniture Trade Quota")
 offer.setAmount(1)
 deal.getCurrentTrade().getOurOffers().add(offer)
 deal.acceptTrade(False)
 tick()
 print(
     "test trade",
-    v("가구 공급"),
-    other.getResourceAmount("가구 교역분"),
-    other.getResourceAmount("가구 공급"),
+    v("Furniture Supply"),
+    other.getResourceAmount("Furniture Trade Quota"),
+    other.getResourceAmount("Furniture Supply"),
 )
-assert v("가구 공급") == 3 and other.getResourceAmount("가구 교역분") == 1
+assert v("Furniture Supply") == 3 and other.getResourceAmount("Furniture Trade Quota") == 1
 for n in range(45):
     tick()
-print("test end", g.getTurns(), v("가구 공급"), other.getResourceAmount("가구 교역분"))
-assert v("가구 공급") == 4 and other.getResourceAmount("가구 교역분") == 0
-before = v("민간 자본")
+print("test end", g.getTurns(), v("Furniture Supply"), other.getResourceAmount("Furniture Trade Quota"))
+assert v("Furniture Supply") == 4 and other.getResourceAmount("Furniture Trade Quota") == 0
+before = v("Private Capital")
 assert before >= 60
-add("투자 위임소")
+add("Investment Office")
 tick()
-print("test auto", before, v("민간 자본"), cc.isBuilt("공동 물류망"))
-assert cc.isBuilt("공동 물류망") and before - 57 <= v("민간 자본") <= before - 56
-after = v("민간 자본")
+print("test auto", before, v("Private Capital"), cc.isBuilt("Shared Logistics Network"))
+assert cc.isBuilt("Shared Logistics Network") and before - 57 <= v("Private Capital") <= before - 56
+after = v("Private Capital")
 tick()
-assert v("민간 자본") >= after + 3
+assert v("Private Capital") >= after + 3
 hide = U("models.ruleset.unique.UniqueType").NotShownOnWorldScreen
-pr = g.getRuleset().getTileResources().get("의류 시세")
+pr = g.getRuleset().getTileResources().get("Clothing Price")
 assert pr.hasUnique(hide, c.getState())
-add("시세 게시판")
+add("Market Price Board")
 assert not pr.hasUnique(hide, c.getState())
 print("test dashboard OK")
-cc.removeBuilding("시세 게시판")
+cc.removeBuilding("Market Price Board")
 assert pr.hasUnique(hide, c.getState())
 city.getPopulation().setPopulation(2)
 tick()
-print("test labor", v("일손 부족"), gold("가구 공방"))
-assert v("일손 부족") > 0
+print("test labor", v("Labor Shortage"), gold("Furniture Workshop"))
+assert v("Labor Shortage") > 0
 for n in range(int(os.getenv("LONG_TEST", "0"))):
     tick()
 print(
@@ -160,7 +174,7 @@ print(
     g.getTurns(),
     "AI",
     other.getCities().size(),
-    other.getResourceAmount("생활 수준"),
+    other.getResourceAmount("Standard of Living"),
 )
 for player in [c, other]:
     print(
@@ -168,10 +182,10 @@ for player in [c, other]:
         "cities",
         player.getCities().size(),
         "population",
-        player.getResourceAmount("국내 인구"),
+        player.getResourceAmount("Domestic Population"),
         "facilities",
         [
-            (x, player.getResourceAmount(x + " 교역분"))
-            for x in "식료품 목재 산업철 공구 산업탄 강재 의류 가구".split()
+            (x, player.getResourceAmount(x + " Trade Quota"))
+            for x in ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']
         ],
     )

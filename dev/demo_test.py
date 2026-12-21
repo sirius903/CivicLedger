@@ -45,13 +45,13 @@ def report():
         g.getTurns(),
         [
             c.getResourceAmount(x)
-            for x in ["가구 수요", "가구 공급", "가구 시세", "산업탄 공급", "강재 공급"]
+            for x in ["Furniture Demand", "Furniture Supply", "Furniture Price", "Industrial Coal Supply", "Steel Supply"]
         ],
     )
 
 
 report()
-city.sellBuilding("공구 공방")
+city.sellBuilding("Tool Workshop")
 g.nextTurn(None, False)
 report()
-assert c.getResourceAmount("가구 시세") == 175 and c.getResourceAmount("가구 공급") == 1
+assert c.getResourceAmount("Furniture Price") == 175 and c.getResourceAmount("Furniture Supply") == 1

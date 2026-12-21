@@ -13,10 +13,9 @@ def save(name, obj):
     )
 
 
-goods = "식료품 목재 산업철 공구 산업탄 강재 의류 가구".split()
+goods = ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']
 F, W, I, T, C, S, L, H = goods
-names = "식료 조합 벌목 조합 제련 공방 공구 공방 탄광 조합 강재 공장 직물 공방 가구 공방".split()
-shops = [" ".join(names[i : i + 2]) for i in range(0, 16, 2)]
+shops = ['Food Cooperative', 'Logging Cooperative', 'Iron Foundry', 'Tool Workshop', 'Coal Mining Cooperative', 'Steel Mill', 'Textile Workshop', 'Furniture Workshop']
 
 
 def b(s):
@@ -32,15 +31,15 @@ def r(s):
 
 
 def price(x):
-    return x + " 시세"
+    return x + " Price"
 
 
 def supply(x):
-    return x + " 공급"
+    return x + " Supply"
 
 
 def demand(x):
-    return x + " 수요"
+    return x + " Demand"
 
 
 rules = []
@@ -50,29 +49,29 @@ buildings = []
 
 def setval(name, expr, visible=False):
     u = ["Stockpiled", "Cannot be traded"]
-    if visible and name.endswith(" 시세"):
+    if visible and name.endswith(" Price"):
         u += [
-            "Not shown on world screen " + low(b("시세 게시판")[1:-1], 1),
-            "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]",
+            "Not shown on world screen " + low(b("Market Price Board")[1:-1], 1),
+            "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
         ]
-    if name == "일손 부족":
+    if name == "Labor Shortage":
         u = [
             "Stockpiled",
             "Cannot be traded",
-            "Not shown on world screen " + low(b("시세 게시판")[1:-1], 1),
-            "Comment [인구 1당 노동 2, 공동 설비소당 2를 더해 수요와 비교합니다.]",
+            "Not shown on world screen " + low(b("Market Price Board")[1:-1], 1),
+            "Comment [Each citizen and each Shared Industrial Facilities building provide 2 units of labor.]",
         ]
-    if name == "생활 수준":
+    if name == "Standard of Living":
         u += [
-            "Comment [식료품, 의류, 가구 가격에 따라 매 턴 최대 3 변화합니다. 34 이하 성장 -10%, 70 이상 성장 +10%]"
+            "Comment [Foodstuffs, clothing and furniture prices change living standards by up to 3 per turn. Growth falls by 10% at 34 or below and rises by 10% at 70 or above.]"
         ]
-    if name == "산업 부가가치":
+    if name == "Industrial Value Added":
         u += [
-            "Comment [국내 공급 평가액에서 중간재 수요 평가액을 뺀 지표입니다. 국고 수입과 구분됩니다.]"
+            "Comment [Domestic supply value minus the value of intermediate demand. This does not measure treasury income.]"
         ]
-    if name == "민간 자본":
+    if name == "Private Capital":
         u += [
-            "Comment [시장 1, 은행 2, 증권 거래소 3, 생활 수준 70 이상 1 적립. 한도 999]"
+            "Comment [Each Market adds 1 per turn, each Bank 2 and each Stock Exchange 3. Living standards of 70 or higher add 1 more. Maximum 999.]"
         ]
     if not visible:
         u += ["Not shown on world screen", "Will not be displayed in Civilopedia"]
@@ -98,8 +97,8 @@ def effect(s, cond):
     return f"[{s}] {cond} <hidden from users>"
 
 
-pop = "[국내 인구]"
-setval("국내 인구", "[[Population] in [in all cities] Cities]")
+pop = "[Domestic Population]"
+setval("Domestic Population", "[[Population] in [in all cities] Cities]")
 a, w, i, q, c, s, l, h = map(b, shops)
 # Raw materials, intermediate products, then finished goods. No feedback within a tick.
 D = [
@@ -108,13 +107,13 @@ D = [
     f'{q}+2*{s}+{b("Factory")}',
     f'{c}+{h}+{b("Workshop")}+{b("Factory")}',
     f'2*{s}+{b("Factory")}',
-    f'{b("Factory")}+{b("Hydro Plant")}+{b("공동 설비소")}',
+    f'{b("Factory")}+{b("Hydro Plant")}+{b("Shared Industrial Facilities")}',
     f"floor({pop}/2)",
     f"floor({pop}/3)",
 ]
 Q = [
-    f'3*[Cities]+{t("Farm")}+2*{b("Granary")}+5*{a}+2*{b("공동 물류망")}',
-    f'[Cities]+2*{t("Lumber mill")}+4*{w}+2*{b("공동 물류망")}',
+    f'3*[Cities]+{t("Farm")}+2*{b("Granary")}+5*{a}+2*{b("Shared Logistics Network")}',
+    f'[Cities]+2*{t("Lumber mill")}+4*{w}+2*{b("Shared Logistics Network")}',
     f'{t("Mine")}+3*{i}',
     None,
     None,
@@ -140,7 +139,7 @@ for x, dem in zip(goods, D):
     setval(demand(x), dem)
 for x, out in zip(goods, Q):
     # Each producer reserves one unit for its owner's domestic market or bilateral trade.
-    contract = x + " 교역분"
+    contract = x + " Trade Quota"
     resources.append(
         dict(
             name=contract,
@@ -162,27 +161,27 @@ for x in goods:
         price(x), f"max(40,min(175,100+floor(75*({v}-{z})/max(1,min({v},{z})))))", True
     )
 setval(
-    "생활 목표",
-    "max(10,min(90,60+floor((400-2*[식료품 시세]-[의류 시세]-[가구 시세])/5)))",
+    "Target Standard of Living",
+    "max(10,min(90,60+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)))",
 )
 setval(
-    "생활 수준",
-    "max(10,min(90,max(48-100*[생활 수준],[생활 수준])+max(-3,min(3,[생활 목표]-max(48-100*[생활 수준],[생활 수준])))))",
+    "Standard of Living",
+    "max(10,min(90,max(48-100*[Standard of Living],[Standard of Living])+max(-3,min(3,[Target Standard of Living]-max(48-100*[Standard of Living],[Standard of Living])))))",
     True,
 )
 setval(
-    "일손 부족",
-    f'max(0,{a}+{w}+{i}+2*{q}+2*{c}+3*{s}+{l}+2*{h}-2*[국내 인구]-2*{b("공동 설비소")})',
+    "Labor Shortage",
+    f'max(0,{a}+{w}+{i}+2*{q}+2*{c}+3*{s}+{l}+2*{h}-2*[Domestic Population]-2*{b("Shared Industrial Facilities")})',
     True,
 )
 setval(
-    "민간 자본",
-    f'min(999,[민간 자본]+{b("Market")}+2*{b("Bank")}+3*{b("Stock Exchange")}+floor([생활 수준]/70))',
+    "Private Capital",
+    f'min(999,[Private Capital]+{b("Market")}+2*{b("Bank")}+3*{b("Stock Exchange")}+floor([Standard of Living]/70))',
     True,
 )
 # Gross output less intermediate purchases, excluding final household consumption from deductions.
 setval(
-    "산업 부가가치",
+    "Industrial Value Added",
     "max(0,floor(("
     + "+".join(
         f"({r(supply(x))}"
@@ -195,13 +194,13 @@ setval(
 )
 rules.extend(
     [
-        "[-10]% growth [in all cities] " + between("생활 수준", 1, 34),
-        "[+10]% growth [in all cities] " + high("생활 수준", 69),
-        "[-1 Gold] [in all cities] " + high("식료품 시세", 149),
+        "[-10]% growth [in all cities] " + between("Standard of Living", 1, 34),
+        "[+10]% growth [in all cities] " + high("Standard of Living", 69),
+        "[-1 Gold] [in all cities] " + high("Foodstuffs Price", 149),
         "[+1 Gold] [in all cities] "
-        + low("의류 시세", 66)
+        + low("Clothing Price", 66)
         + " "
-        + high("의류 수요", 0),
+        + high("Clothing Demand", 0),
     ]
 )
 tech = [
@@ -216,25 +215,25 @@ tech = [
 ]
 inputs = [[], [], [], [W, I], [T], [I, C], [], [W, T]]
 desc = [
-    "식료품 5 공급",
-    "목재 4 공급",
-    "산업철 3 공급",
-    "목재·산업철 각 1 수요, 공구 2~3 공급",
-    "공구 1 수요, 산업탄 1~4 공급",
-    "산업철·산업탄 각 2 수요, 강재 1~4 공급",
-    "의류 4 공급",
-    "목재 2·공구 1 수요, 가구 1~4 공급",
+    "Supplies 5 foodstuffs",
+    "Supplies 4 timber",
+    "Supplies 3 industrial iron",
+    "Uses 1 timber and 1 industrial iron to supply 2–3 tools",
+    "Uses 1 tool to supply 1–4 industrial coal",
+    "Uses 2 industrial iron and 2 industrial coal to supply 1–4 steel",
+    "Supplies 4 clothing",
+    "Uses 2 timber and 1 tool to supply 1–4 furniture",
 ]
 for idx, (name, x) in enumerate(zip(shops, goods)):
     u = [
         "Comment [" + desc[idx] + "]",
-        "Comment [시세 120 이상 금 +2, 66~119 금 +1, 투입재별 150 이상 금 -1]",
+        "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
         effect("+2 Gold", high(price(x), 119)),
         effect("+1 Gold", between(price(x), 66, 119)),
     ]
     for y in inputs[idx]:
         u.append(effect("-1 Gold", high(price(y), 149)))
-    u.append(f"Provides [1] [{x} 교역분]")
+    u.append(f"Provides [1] [{x} Trade Quota]")
     obj = dict(
         name=name,
         cost=[55, 50, 75, 95, 110, 165, 65, 90][idx],
@@ -253,11 +252,11 @@ for idx, (name, x) in enumerate(zip(shops, goods)):
             "culture",
         ][idx]
     ] = [1, 1, 1, 2, 1, 3, 1, 1][idx]
-    u.append(effect("-1 Gold", high("일손 부족", 0)))
+    u.append(effect("-1 Gold", high("Labor Shortage", 0)))
     u.append(
-        "Comment [노동 수요 "
+        "Comment [Labor demand "
         + str([1, 1, 1, 2, 2, 3, 1, 2][idx])
-        + " · 전국 일손 부족 시 금 -1]"
+        + " · Loses 1 Gold during a national labor shortage]"
     )
     if idx in [3, 4, 5, 7]:
         obj["maintenance"] = 1
@@ -265,72 +264,72 @@ for idx, (name, x) in enumerate(zip(shops, goods)):
 buildings.extend(
     [
         dict(
-            name="공동 설비소",
+            name="Shared Industrial Facilities",
             cost=90,
             production=2,
             requiredTech="Industrialization",
             uniques=[
-                "Costs [30] [민간 자본]",
-                "Comment [강재 1 수요, 시세 150 이상이면 생산력 1 감소]",
-                effect("-1 Production", high("강재 시세", 149)),
+                "Costs [30] [Private Capital]",
+                "Comment [Requires 1 steel. Loses 1 Production if the steel price reaches 150.]",
+                effect("-1 Production", high("Steel Price", 149)),
             ],
         ),
         dict(
-            name="생활 협동조합",
+            name="Consumer Cooperative",
             cost=70,
             food=1,
             culture=1,
             requiredTech="Banking",
-            uniques=["Costs [20] [민간 자본]"],
+            uniques=["Costs [20] [Private Capital]"],
         ),
     ]
 )
 buildings.append(
     dict(
-        name="시세 게시판",
+        name="Market Price Board",
         cost=20,
         requiredTech="Pottery",
         uniques=[
-            "Comment [한 도시에 지으면 상단과 자원 개요에 8종 시세와 일손 부족이 표시됩니다. 모두 매각하면 사라집니다.]"
+            "Comment [Build one to show all eight prices and the labor shortage on the top bar and in the resource overview. Sell all boards to hide them.]"
         ],
     )
 )
 # An optional standing mandate, one investment at the capital per country.
 buildings.append(
     dict(
-        name="투자 위임소",
+        name="Investment Office",
         cost=55,
         requiredTech="Banking",
         uniques=[
-            "Comment [국내 한 곳이면 충분합니다. 턴 시작 전 민간 자본 60 이상이면 60을 투자해 수도에 한 번 공동 물류망을 세웁니다.]"
+            "Comment [One office per nation is enough. If you start a turn with at least 60 Private Capital, the office spends 60 to build a Shared Logistics Network in the capital once.]"
         ],
     )
 )
 buildings.append(
     dict(
-        name="공동 물류망",
+        name="Shared Logistics Network",
         cost=160,
         production=2,
         gold=2,
         uniques=[
             "Unbuildable",
-            "Comment [투자 위임소를 통해서만 건설합니다. 식료품·목재 공급이 각각 2 증가합니다.]",
+            "Comment [Only the Investment Office can build this network. Adds 2 foodstuffs and 2 timber to domestic supply.]",
         ],
     )
 )
 cond = (
     " <upon turn start> "
-    + high("민간 자본", 59)
+    + high("Private Capital", 59)
     + " "
-    + high("[투자 위임소] Buildings", 0)
+    + high("[Investment Office] Buildings", 0)
     + " "
-    + low("[공동 물류망] Buildings", 1)
+    + low("[Shared Logistics Network] Buildings", 1)
     + " <hidden from users>"
 )
 rules.extend(
     [
-        "Gain a free [공동 물류망] [in capital]" + cond,
-        "Instantly consumes [60] [민간 자본]" + cond,
+        "Gain a free [Shared Logistics Network] [in capital]" + cond,
+        "Instantly consumes [60] [Private Capital]" + cond,
     ]
 )
 # Contextual help inside the Civilopedia.
@@ -338,20 +337,19 @@ for shop, x in zip(buildings, goods):
     shop["civilopediaText"] = [
         {"text": line}
         for line in [
-            x
-            + " 시세는 내 턴이 시작될 때 갱신됩니다. 도예를 연구하고 시세 게시판을 세우면 자원 개요에서 확인할 수 있습니다.",
-            "생산량 중 한 단위는 교역할 수 있습니다. 수출하면 국내 공급이 줄고 수입하면 늘어납니다.",
-            "별도의 유지비가 있는 건물은 시세 수익에서 유지비도 차감됩니다. 원료가 부족하면 가공업의 추가 공급량이 줄어듭니다.",
+            f"The price of {x} updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview.",
+            "One unit of output is available for trade. Exports reduce domestic supply and imports increase it.",
+            "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities.",
         ]
     ]
 buildings[10]["civilopediaText"] = [
     {"text": line}
     for line in [
-        "기본 지표 • 하트는 생활 수준, 동전은 민간 자본, 상승 그래프는 산업 부가가치입니다.",
-        "시세 • 빵은 식료품, 통나무는 목재, 광석은 산업철, 망치와 렌치는 공구, 석탄 더미는 산업탄, 금속 주괴는 강재, 셔츠는 의류, 의자는 가구입니다. 아래에 양방향 화살표가 있으면 교역분입니다.",
-        "지수가 100보다 높으면 공급이 부족합니다. 식료품이 150 이상이면 도시당 금 1을 잃습니다. 의류 수요가 있고 시세가 66 미만이면 도시당 금 1을 얻습니다.",
-        "작업자와 빼기 기호는 일손 부족을 뜻합니다. 1 이상이면 모든 추가 생산 시설이 각각 금 1을 잃습니다.",
-        "식료품은 인구 1명마다, 의류는 2명마다, 가구는 3명마다 한 단위씩 필요합니다.",
+        "The heart shows living standards, the coins show private capital and the rising graph shows industrial value added.",
+        "Bread, logs, ore, tools, coal, ingots, a shirt and a chair mark the eight prices. Two arrows below an icon mark a trade quota.",
+        "A price above 100 indicates a shortage. Foodstuffs at 150 or higher cost 1 Gold per city. Clothing below 66 earns 1 Gold per city if demand is positive.",
+        "The worker with a minus sign indicates a labor shortage. Any shortage costs each CivicLedger production facility 1 Gold.",
+        "Households demand 1 foodstuff per citizen, 1 clothing per 2 citizens and 1 furniture per 3 citizens.",
     ]
 ]
 save("ModOptions", {})

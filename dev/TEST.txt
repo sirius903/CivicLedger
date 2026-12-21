@@ -1,16 +1,16 @@
 rules 0
 rules 0
-test shortage {국내 인구=7, 식료품 수요=7, 의류 수요=3, 가구 수요=2, 식료품 공급=3, 목재 공급=1, 의류 공급=1, 식료품 시세=175, 목재 시세=40, 산업철 시세=100, 공구 시세=100, 산업탄 시세=100, 강재 시세=100, 의류 시세=175, 가구 시세=175, 생활 목표=10, 생활 수준=45, 산업 부가가치=7}
-test partial {국내 인구=7, 식료품 수요=7, 의류 수요=3, 가구 수요=2, 식료품 공급=8, 목재 공급=1, 의류 공급=2, 식료품 시세=89, 목재 시세=175, 산업철 시세=175, 공구 시세=175, 산업탄 시세=175, 강재 시세=40, 의류 시세=137, 가구 시세=175, 생활 목표=42, 생활 수준=42, 산업 부가가치=1, 목재 수요=2, 산업철 수요=2, 공구 수요=1, 산업탄 수요=2, 강재 공급=1, 가구 공급=1, 민간 자본=1}
-test full {국내 인구=7, 식료품 수요=7, 의류 수요=3, 가구 수요=2, 식료품 공급=10, 목재 공급=5, 의류 공급=6, 식료품 시세=67, 목재 시세=50, 산업철 시세=100, 공구 시세=62, 산업탄 시세=40, 강재 시세=40, 의류 시세=40, 가구 시세=40, 생활 목표=90, 생활 수준=45, 산업 부가가치=14, 목재 수요=3, 산업철 수요=3, 공구 수요=2, 산업탄 수요=2, 강재 공급=4, 가구 공급=4, 민간 자본=4, 산업철 공급=3, 공구 공급=3, 산업탄 공급=4}
-test save and turns 15 44
-test investment 44 24 생활 협동조합
+test shortage {Domestic Population=7, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=3, Timber Supply=1, Clothing Supply=1, Foodstuffs Price=175, Timber Price=40, Industrial Iron Price=100, Tools Price=100, Industrial Coal Price=100, Steel Price=100, Clothing Price=175, Furniture Price=175, Target Standard of Living=10, Standard of Living=45, Industrial Value Added=7}
+test partial {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=8, Timber Supply=1, Clothing Supply=2, Foodstuffs Price=75, Timber Price=175, Industrial Iron Price=175, Tools Price=175, Industrial Coal Price=175, Steel Price=40, Clothing Price=137, Furniture Price=175, Target Standard of Living=47, Standard of Living=47, Timber Demand=2, Industrial Iron Demand=2, Tools Demand=1, Industrial Coal Demand=2, Steel Supply=1, Furniture Supply=1, Private Capital=1}
+test full {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=10, Timber Supply=5, Clothing Supply=6, Foodstuffs Price=50, Timber Price=50, Industrial Iron Price=100, Tools Price=62, Industrial Coal Price=40, Steel Price=40, Clothing Price=40, Furniture Price=40, Target Standard of Living=90, Standard of Living=50, Timber Demand=3, Industrial Iron Demand=3, Tools Demand=2, Industrial Coal Demand=2, Steel Supply=4, Furniture Supply=4, Private Capital=4, Industrial Iron Supply=3, Tools Supply=3, Industrial Coal Supply=4, Labor Shortage=1, Industrial Value Added=13}
+test save and turns 15 46
+test investment 46 26 Consumer Cooperative
 test trade offers 8
 test trade 3 1 1
 test end 61 4 0
-test auto 208 152 True
+test auto 210 154 True
 test dashboard OK
-test labor 9 -1.0
-PASS 204 AI 8 53
-Korea cities 1 population 8 facilities [('식료품', 1), ('목재', 1), ('산업철', 1), ('공구', 1), ('산업탄', 1), ('강재', 1), ('의류', 1), ('가구', 1)]
-Rome cities 8 population 114 facilities [('식료품', 8), ('목재', 8), ('산업철', 8), ('공구', 8), ('산업탄', 6), ('강재', 7), ('의류', 8), ('가구', 6)]
+test labor 7 -1.0
+PASS 204 AI 10 51
+Korea cities 0 population 8 facilities [('Foodstuffs', 0), ('Timber', 0), ('Industrial Iron', 0), ('Tools', 0), ('Industrial Coal', 0), ('Steel', 0), ('Clothing', 0), ('Furniture', 0)]
+Rome cities 10 population 144 facilities [('Foodstuffs', 10), ('Timber', 10), ('Industrial Iron', 8), ('Tools', 7), ('Industrial Coal', 7), ('Steel', 0), ('Clothing', 10), ('Furniture', 7)]
