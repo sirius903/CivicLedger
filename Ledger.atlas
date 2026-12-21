@@ -1,0 +1,237 @@
+
+Ledger.png
+size: 768, 768
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+ResourceIcons/식료품 시세
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/식료품 교역분
+  rotate: false
+  xy: 130, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/목재 시세
+  rotate: false
+  xy: 258, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/목재 교역분
+  rotate: false
+  xy: 386, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/산업철 시세
+  rotate: false
+  xy: 514, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/산업철 교역분
+  rotate: false
+  xy: 642, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/공구 시세
+  rotate: false
+  xy: 2, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/공구 교역분
+  rotate: false
+  xy: 130, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/산업탄 시세
+  rotate: false
+  xy: 258, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/산업탄 교역분
+  rotate: false
+  xy: 386, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/강재 시세
+  rotate: false
+  xy: 514, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/강재 교역분
+  rotate: false
+  xy: 642, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/의류 시세
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/의류 교역분
+  rotate: false
+  xy: 130, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/가구 시세
+  rotate: false
+  xy: 258, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/가구 교역분
+  rotate: false
+  xy: 386, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/생활 수준
+  rotate: false
+  xy: 514, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/민간 자본
+  rotate: false
+  xy: 642, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/산업 부가가치
+  rotate: false
+  xy: 2, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/일손 부족
+  rotate: false
+  xy: 130, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/식료 조합
+  rotate: false
+  xy: 258, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/벌목 조합
+  rotate: false
+  xy: 386, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/제련 공방
+  rotate: false
+  xy: 514, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/공구 공방
+  rotate: false
+  xy: 642, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/탄광 조합
+  rotate: false
+  xy: 2, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/강재 공장
+  rotate: false
+  xy: 130, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/직물 공방
+  rotate: false
+  xy: 258, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/가구 공방
+  rotate: false
+  xy: 386, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/공동 설비소
+  rotate: false
+  xy: 514, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/생활 협동조합
+  rotate: false
+  xy: 642, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/시세 게시판
+  rotate: false
+  xy: 2, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/투자 위임소
+  rotate: false
+  xy: 130, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/공동 물류망
+  rotate: false
+  xy: 258, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
