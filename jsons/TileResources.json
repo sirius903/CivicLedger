@@ -1,6 +1,6 @@
 [
   {
-    "name": "국내 인구",
+    "name": "Domestic Population",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "name": "식료품 수요",
+    "name": "Foodstuffs Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20,7 +20,7 @@
     ]
   },
   {
-    "name": "목재 수요",
+    "name": "Timber Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "name": "산업철 수요",
+    "name": "Industrial Iron Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -40,7 +40,7 @@
     ]
   },
   {
-    "name": "공구 수요",
+    "name": "Tools Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -50,7 +50,7 @@
     ]
   },
   {
-    "name": "산업탄 수요",
+    "name": "Industrial Coal Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -60,7 +60,7 @@
     ]
   },
   {
-    "name": "강재 수요",
+    "name": "Steel Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "name": "의류 수요",
+    "name": "Clothing Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -80,7 +80,7 @@
     ]
   },
   {
-    "name": "가구 수요",
+    "name": "Furniture Demand",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -90,39 +90,18 @@
     ]
   },
   {
-    "name": "식료품 교역분",
+    "name": "Foodstuffs Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
       "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [식료품 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [식료품 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [식료품 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [식료품 시세] is more than [99]>"
+      "AI will buy at [12] Gold <when number of [Foodstuffs Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Foodstuffs Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Foodstuffs Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>"
     ]
   },
   {
-    "name": "식료품 공급",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "목재 교역분",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [목재 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [목재 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [목재 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [목재 시세] is more than [99]>"
-    ]
-  },
-  {
-    "name": "목재 공급",
+    "name": "Foodstuffs Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -132,39 +111,18 @@
     ]
   },
   {
-    "name": "산업철 교역분",
+    "name": "Timber Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
       "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [산업철 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [산업철 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [산업철 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [산업철 시세] is more than [99]>"
+      "AI will buy at [12] Gold <when number of [Timber Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Timber Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Timber Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>"
     ]
   },
   {
-    "name": "산업철 공급",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "공구 교역분",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [공구 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [공구 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [공구 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [공구 시세] is more than [99]>"
-    ]
-  },
-  {
-    "name": "공구 공급",
+    "name": "Timber Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -174,39 +132,18 @@
     ]
   },
   {
-    "name": "산업탄 교역분",
+    "name": "Industrial Iron Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
       "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [산업탄 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [산업탄 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [산업탄 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [산업탄 시세] is more than [99]>"
+      "AI will buy at [12] Gold <when number of [Industrial Iron Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Industrial Iron Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Industrial Iron Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>"
     ]
   },
   {
-    "name": "산업탄 공급",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "강재 교역분",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [강재 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [강재 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [강재 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [강재 시세] is more than [99]>"
-    ]
-  },
-  {
-    "name": "강재 공급",
+    "name": "Industrial Iron Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -216,39 +153,18 @@
     ]
   },
   {
-    "name": "의류 교역분",
+    "name": "Tools Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
       "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [의류 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [의류 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [의류 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [의류 시세] is more than [99]>"
+      "AI will buy at [12] Gold <when number of [Tools Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Tools Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Tools Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>"
     ]
   },
   {
-    "name": "의류 공급",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "가구 교역분",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [가구 시세] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [가구 시세] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [가구 시세] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [가구 시세] is more than [99]>"
-    ]
-  },
-  {
-    "name": "가구 공급",
+    "name": "Tools Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -258,87 +174,18 @@
     ]
   },
   {
-    "name": "식료품 시세",
+    "name": "Industrial Coal Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Industrial Coal Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Industrial Coal Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Industrial Coal Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>"
     ]
   },
   {
-    "name": "목재 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "산업철 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "공구 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "산업탄 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "강재 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "의류 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "가구 시세",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [시세 100은 균형, 40은 최저, 175는 최고입니다.]"
-    ]
-  },
-  {
-    "name": "생활 목표",
+    "name": "Industrial Coal Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -348,40 +195,193 @@
     ]
   },
   {
-    "name": "생활 수준",
+    "name": "Steel Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Comment [식료품, 의류, 가구 가격에 따라 매 턴 최대 3 변화합니다. 34 이하 성장 -10%, 70 이상 성장 +10%]"
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Steel Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Steel Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Steel Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>"
     ]
   },
   {
-    "name": "일손 부족",
+    "name": "Steel Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[시세 게시판] Buildings] is less than [1]>",
-      "Comment [인구 1당 노동 2, 공동 설비소당 2를 더해 수요와 비교합니다.]"
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
-    "name": "민간 자본",
+    "name": "Clothing Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Comment [시장 1, 은행 2, 증권 거래소 3, 생활 수준 70 이상 1 적립. 한도 999]"
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Clothing Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Clothing Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Clothing Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>"
     ]
   },
   {
-    "name": "산업 부가가치",
+    "name": "Clothing Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Comment [국내 공급 평가액에서 중간재 수요 평가액을 뺀 지표입니다. 국고 수입과 구분됩니다.]"
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Furniture Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Furniture Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Furniture Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Furniture Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Timber Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Industrial Iron Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Tools Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Industrial Coal Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Steel Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Clothing Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Furniture Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Target Standard of Living",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Standard of Living",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [Foodstuffs, clothing and furniture prices change living standards by up to 3 per turn. Growth falls by 10% at 34 or below and rises by 10% at 70 or above.]"
+    ]
+  },
+  {
+    "name": "Labor Shortage",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [Each citizen and each Shared Industrial Facilities building provide 2 units of labor.]"
+    ]
+  },
+  {
+    "name": "Private Capital",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [Each Market adds 1 per turn, each Bank 2 and each Stock Exchange 3. Living standards of 70 or higher add 1 more. Maximum 999.]"
+    ]
+  },
+  {
+    "name": "Industrial Value Added",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [Domestic supply value minus the value of intermediate demand. This does not measure treasury income.]"
     ]
   }
 ]
