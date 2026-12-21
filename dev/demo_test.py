@@ -1,0 +1,57 @@
+import jpype as j, sys, os
+
+j.startJVM(classpath=[os.getenv("UNCIV_JAR", "Unciv.jar")], convertStrings=True)
+J = j.JClass
+U = lambda s: J("com.unciv." + s)
+J("com.badlogic.gdx.Gdx").files = J(
+    "com.badlogic.gdx.backends.headless.HeadlessFiles"
+)()
+app = U("UncivGame")(True)
+U("UncivGame").class_.getField("Companion").get(None).setCurrent(app)
+app.setSettings(U("models.metadata.GameSettings")())
+cache = U("models.ruleset.RulesetCache").INSTANCE
+import atexit
+
+atexit.register(lambda: U("utils.Concurrency").INSTANCE.stopThreadPools())
+print(cache.loadRulesets(True, False))
+assert cache.containsKey("CivicLedger")
+setup = U("models.metadata.GameSetupInfo")()
+p = setup.getGameParameters()
+p.getMods().add("CivicLedger")
+p.setBaseRuleset("Civ V - Gods & Kings")
+rs = cache.getComplexRuleset(p)
+val = (
+    U("models.ruleset.validation.RulesetValidator")
+    .class_.getField("Companion")
+    .get(None)
+)
+for obj in [cache.get("CivicLedger"), rs]:
+    err = val.create(obj, False).getErrorList()
+    print("rules", len(err))
+    for e in list(err)[:6]:
+        print(e)
+    assert len(err) == 0
+if "check" in sys.argv:
+    sys.exit()
+files = U("logic.files.UncivFiles").class_.getField("Companion").get(None)
+g = files.gameInfoFromString(open("mods/CivicLedger/DEMO.txt").read())
+app.setGameInfo(g)
+c = g.getCurrentPlayerCiv()
+city = c.getCapital(True)
+
+
+def report():
+    print(
+        g.getTurns(),
+        [
+            c.getResourceAmount(x)
+            for x in ["가구 수요", "가구 공급", "가구 시세", "산업탄 공급", "강재 공급"]
+        ],
+    )
+
+
+report()
+city.sellBuilding("공구 공방")
+g.nextTurn(None, False)
+report()
+assert c.getResourceAmount("가구 시세") == 175 and c.getResourceAmount("가구 공급") == 1
