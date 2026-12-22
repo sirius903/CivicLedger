@@ -1145,3 +1145,325 @@ LedgerEvents/Session
   orig: 124, 124
   offset: 0, 0
   index: -1
+BuildingIcons/National Economic Report
+  rotate: false
+  xy: 1538, 770
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Standard of Living
+  rotate: false
+  xy: 1282, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Ground Deficit
+  rotate: false
+  xy: 1026, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Armor Deficit
+  rotate: false
+  xy: 1154, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Fleet Deficit
+  rotate: false
+  xy: 1282, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Air Deficit
+  rotate: false
+  xy: 1410, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Foodstuffs Shortage
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Clothing Shortage
+  rotate: false
+  xy: 1538, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Social Unrest
+  rotate: false
+  xy: 1538, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Business Confidence
+  rotate: false
+  xy: 1410, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Speculation
+  rotate: false
+  xy: 2, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Staffing
+  rotate: false
+  xy: 642, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Timber Shortage
+  rotate: false
+  xy: 258, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Iron Shortage
+  rotate: false
+  xy: 514, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Tools Shortage
+  rotate: false
+  xy: 770, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Coal Shortage
+  rotate: false
+  xy: 1026, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Steel Shortage
+  rotate: false
+  xy: 1282, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Furniture Shortage
+  rotate: false
+  xy: 130, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Paper Goods Shortage
+  rotate: false
+  xy: 386, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Chemicals Shortage
+  rotate: false
+  xy: 642, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Farm Fertilizer Shortage
+  rotate: false
+  xy: 898, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Machinery Parts Shortage
+  rotate: false
+  xy: 1154, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Ammunition Shortage
+  rotate: false
+  xy: 1410, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Electric Power Shortage
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Motor Vehicles Shortage
+  rotate: false
+  xy: 258, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Medical Supplies Shortage
+  rotate: false
+  xy: 514, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Consumer Electronics Shortage
+  rotate: false
+  xy: 770, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Computing Equipment Shortage
+  rotate: false
+  xy: 1026, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Foodstuffs Surplus
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Timber Surplus
+  rotate: false
+  xy: 258, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Iron Surplus
+  rotate: false
+  xy: 514, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Tools Surplus
+  rotate: false
+  xy: 770, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Coal Surplus
+  rotate: false
+  xy: 1026, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Steel Surplus
+  rotate: false
+  xy: 1282, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Clothing Surplus
+  rotate: false
+  xy: 1538, 2
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Furniture Surplus
+  rotate: false
+  xy: 130, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Paper Goods Surplus
+  rotate: false
+  xy: 386, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Industrial Chemicals Surplus
+  rotate: false
+  xy: 642, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Farm Fertilizer Surplus
+  rotate: false
+  xy: 898, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Machinery Parts Surplus
+  rotate: false
+  xy: 1154, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Ammunition Surplus
+  rotate: false
+  xy: 1410, 130
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Electric Power Surplus
+  rotate: false
+  xy: 2, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Motor Vehicles Surplus
+  rotate: false
+  xy: 258, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Medical Supplies Surplus
+  rotate: false
+  xy: 514, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Consumer Electronics Surplus
+  rotate: false
+  xy: 770, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Computing Equipment Surplus
+  rotate: false
+  xy: 1026, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
