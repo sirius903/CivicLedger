@@ -5,8 +5,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -15,8 +15,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -25,8 +25,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -35,8 +35,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -45,8 +45,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -55,8 +55,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -65,8 +65,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -75,8 +75,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -85,8 +85,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -95,8 +95,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -105,8 +105,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -115,8 +115,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -125,8 +125,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -135,206 +135,206 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Foodstuffs Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Foodstuffs Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Foodstuffs Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Foodstuffs Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Timber Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Timber Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Timber Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Timber Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Industrial Iron Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Industrial Iron Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Industrial Iron Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Industrial Iron Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Tools Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Tools Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Tools Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Tools Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Industrial Coal Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Industrial Coal Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Industrial Coal Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Industrial Coal Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Steel Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Steel Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Steel Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Steel Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Clothing Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Clothing Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Clothing Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Clothing Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Furniture Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Furniture Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Furniture Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Furniture Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Paper Goods Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Paper Goods Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Paper Goods Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Paper Goods Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Paper Goods Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Paper Goods Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Industrial Chemicals Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Industrial Chemicals Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Industrial Chemicals Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Industrial Chemicals Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Industrial Chemicals Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Industrial Chemicals Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Farm Fertilizer Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Farm Fertilizer Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Farm Fertilizer Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Farm Fertilizer Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Farm Fertilizer Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Farm Fertilizer Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Machinery Parts Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Machinery Parts Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Machinery Parts Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Machinery Parts Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Machinery Parts Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Machinery Parts Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Ammunition Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Ammunition Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Ammunition Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Ammunition Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Ammunition Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Ammunition Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Electric Power Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Electric Power Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Electric Power Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Electric Power Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Electric Power Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Electric Power Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Motor Vehicles Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Motor Vehicles Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Motor Vehicles Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Motor Vehicles Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Motor Vehicles Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Motor Vehicles Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Medical Supplies Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Medical Supplies Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Medical Supplies Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Medical Supplies Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Medical Supplies Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Medical Supplies Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Consumer Electronics Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Consumer Electronics Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Consumer Electronics Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Consumer Electronics Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Consumer Electronics Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Consumer Electronics Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
     "name": "Computing Equipment Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
-      "Not shown on world screen",
       "AI will buy at [12] Gold <when number of [Computing Equipment Price] is more than [119]>",
       "AI will buy at [1] Gold <when number of [Computing Equipment Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Computing Equipment Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Computing Equipment Price] is more than [99]>"
+      "AI will sell at [55] Gold <when number of [Computing Equipment Price] is more than [99]>",
+      "Not shown on world screen"
     ]
   },
   {
@@ -343,8 +343,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -353,8 +353,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -363,8 +363,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -373,7 +373,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -382,8 +382,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -392,7 +392,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -401,7 +401,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -410,8 +410,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [Each citizen and each Shared Industrial Facilities building provide 2 labor before laws and mobilization.]"
+      "Comment [Each citizen and each Shared Industrial Facilities building provide 2 labor before laws and mobilization.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -420,7 +420,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -429,8 +429,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -439,8 +439,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -449,7 +449,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -458,7 +458,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -467,8 +467,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -477,8 +477,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -487,8 +487,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -497,8 +497,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -507,8 +507,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -517,8 +517,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -527,8 +527,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -537,8 +537,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -547,8 +547,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -557,8 +557,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -567,8 +567,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -577,8 +577,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -587,8 +587,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -597,8 +597,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -607,8 +607,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -617,8 +617,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -627,8 +627,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -637,8 +637,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -647,8 +647,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -657,8 +657,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -667,8 +667,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -677,8 +677,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -687,8 +687,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -697,8 +697,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -707,8 +707,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -717,8 +717,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -727,7 +727,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -736,8 +736,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -746,8 +746,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -756,8 +756,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -766,8 +766,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -776,8 +776,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -786,8 +786,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -796,8 +796,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -806,8 +806,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -816,8 +816,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -826,8 +826,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -836,8 +836,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -846,8 +846,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -856,8 +856,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -866,8 +866,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -876,8 +876,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -886,8 +886,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -896,8 +896,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -906,8 +906,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -916,8 +916,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -926,8 +926,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -936,8 +936,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -946,8 +946,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -956,8 +956,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -966,8 +966,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+      "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -976,8 +976,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -986,8 +986,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -996,8 +996,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1006,8 +1006,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Paper Goods Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1016,8 +1015,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1026,8 +1025,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1036,8 +1035,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1046,8 +1045,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Industrial Chemicals Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1056,8 +1054,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1066,8 +1064,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1076,8 +1074,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1086,8 +1084,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Farm Fertilizer Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1096,8 +1093,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1106,8 +1103,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1116,8 +1113,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1126,8 +1123,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Machinery Parts Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1136,8 +1132,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1146,8 +1142,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1156,8 +1152,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1166,8 +1162,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Ammunition Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1176,8 +1171,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1186,8 +1181,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1196,8 +1191,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1206,8 +1201,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Electric Power Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1216,8 +1210,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1226,8 +1220,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1236,8 +1230,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1246,8 +1240,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Motor Vehicles Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1256,8 +1249,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1266,8 +1259,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1276,8 +1269,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1286,8 +1279,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Medical Supplies Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1296,8 +1288,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1306,8 +1298,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1316,8 +1308,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1326,8 +1318,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Consumer Electronics Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1336,8 +1327,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1346,8 +1337,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1356,8 +1347,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1366,8 +1357,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Not shown on world screen <when number of [Computing Equipment Unlocked] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1376,8 +1366,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Comment [During war each group of 3 needs 1 Ammunition. A shortage reduces strength by 10 percent.]"
+      "Comment [During war each group of 3 needs 1 Ammunition. A shortage reduces strength by 10 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1386,8 +1376,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Comment [During war each group of 2 needs 1 Machinery Parts. A shortage reduces strength by 15 percent.]"
+      "Comment [During war each group of 2 needs 1 Machinery Parts. A shortage reduces strength by 15 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1396,8 +1386,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Comment [During war each group of 3 needs 1 Steel. A shortage reduces strength by 12 percent.]"
+      "Comment [During war each group of 3 needs 1 Steel. A shortage reduces strength by 12 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1406,8 +1396,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
-      "Comment [During war each group of 2 needs 1 Consumer Electronics. A shortage reduces strength by 15 percent.]"
+      "Comment [During war each group of 2 needs 1 Consumer Electronics. A shortage reduces strength by 15 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1416,7 +1406,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1425,7 +1415,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1434,8 +1424,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1444,8 +1434,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1454,8 +1444,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1464,8 +1454,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1483,7 +1473,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1492,7 +1482,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1501,7 +1491,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1510,8 +1500,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
-      "Comment [Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn.]"
+      "Comment [Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1520,8 +1510,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
-      "Comment [Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent.]"
+      "Comment [Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1530,8 +1520,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
-      "Comment [Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent.]"
+      "Comment [Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent.]",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1549,8 +1539,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1559,8 +1549,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1569,8 +1559,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1579,8 +1569,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1589,8 +1579,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1599,8 +1589,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1609,8 +1599,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1619,8 +1609,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1629,8 +1619,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1639,8 +1629,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1658,7 +1648,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1667,8 +1657,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1677,8 +1667,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1687,8 +1677,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1697,7 +1687,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1706,8 +1696,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1716,7 +1706,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1725,7 +1715,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+      "Not shown on world screen"
     ]
   },
   {
@@ -1734,8 +1724,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1744,8 +1734,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1754,8 +1744,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1764,8 +1754,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1774,8 +1764,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1784,8 +1774,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1794,8 +1784,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1804,8 +1794,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1814,8 +1804,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1824,8 +1814,8 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
     ]
   },
   {
@@ -1844,12 +1834,482 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Agenda Conflict",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ledger Pending",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
       "Not shown on world screen",
       "Will not be displayed in Civilopedia"
     ]
   },
   {
-    "name": "Agenda Conflict",
+    "name": "Ledger Notices",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Standard of Living Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ground Deficit Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Armor Deficit Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Fleet Deficit Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Air Deficit Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Foodstuffs Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Clothing Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Social Unrest Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Business Confidence Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Speculation Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Staffing Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Timber Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Iron Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Tools Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Coal Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Steel Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Furniture Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Paper Goods Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Chemicals Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Farm Fertilizer Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Machinery Parts Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ammunition Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Electric Power Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Motor Vehicles Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Medical Supplies Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Consumer Electronics Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Computing Equipment Shortage Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Foodstuffs Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Timber Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Iron Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Tools Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Coal Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Steel Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Clothing Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Furniture Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Paper Goods Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Chemicals Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Farm Fertilizer Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Machinery Parts Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ammunition Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Electric Power Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Motor Vehicles Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Medical Supplies Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Consumer Electronics Surplus Flag",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ledger Alert Computing Equipment Surplus Flag",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",

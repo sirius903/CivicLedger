@@ -15,7 +15,7 @@
     "food": 1,
     "civilopediaText": [
       {
-        "text": "The price of Foodstuffs updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -41,7 +41,7 @@
     "production": 1,
     "civilopediaText": [
       {
-        "text": "The price of Timber updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -67,7 +67,7 @@
     "production": 1,
     "civilopediaText": [
       {
-        "text": "The price of Industrial Iron updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -96,7 +96,7 @@
     "maintenance": 1,
     "civilopediaText": [
       {
-        "text": "The price of Tools updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -124,7 +124,7 @@
     "maintenance": 1,
     "civilopediaText": [
       {
-        "text": "The price of Industrial Coal updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -153,7 +153,7 @@
     "maintenance": 1,
     "civilopediaText": [
       {
-        "text": "The price of Steel updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -179,7 +179,7 @@
     "culture": 1,
     "civilopediaText": [
       {
-        "text": "The price of Clothing updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -208,7 +208,7 @@
     "maintenance": 1,
     "civilopediaText": [
       {
-        "text": "The price of Furniture updates at the start of your turn. Research Pottery and build a Market Price Board to see it in the resource overview."
+        "text": "Check current prices in your capital's National Economic Report. Prices update at turn start."
       },
       {
         "text": "One unit of output is available for trade. Exports reduce domestic supply and imports increase it."
@@ -244,7 +244,7 @@
     "cost": 20,
     "requiredTech": "Pottery",
     "uniques": [
-      "Comment [Build one to show all eight prices and the labor shortage on the top bar and in the resource overview. Sell all boards to hide them.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
     ],
     "civilopediaText": [
       {
@@ -262,7 +262,8 @@
       {
         "text": "Households demand 1 foodstuff per citizen, 1 clothing per 2 citizens and 1 furniture per 3 citizens."
       }
-    ]
+    ],
+    "gold": 1
   },
   {
     "name": "Investment Office",
@@ -444,7 +445,7 @@
     "requiredTech": "Currency",
     "gold": 1,
     "uniques": [
-      "Comment [Shows labor, confidence, unrest, war reserves and advanced prices. Sell all observatories to hide them.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
     ]
   },
   {
@@ -580,7 +581,7 @@
     "requiredTech": "Writing",
     "culture": 1,
     "uniques": [
-      "Comment [Displays population and living standards for three income groups. Sell all census offices to hide the six indicators.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
     ],
     "civilopediaText": [
       {
@@ -621,6 +622,514 @@
       {
         "text": "Parliament opens from the Classical era with at least 30 Political Power. Enact one law per session. Replacing a law adds 5 unrest. Sessions are separated by at least 10 turns."
       }
+    ]
+  },
+  {
+    "name": "National Economic Report",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [Ledger Pending] is less than [1]>",
+      "Triggers a [Reserve Ledger] event <for [Human player] Civilizations> <hidden from users>",
+      "Triggers a [Ledger Home] event <for [Human player] Civilizations> <hidden from users>",
+      "Remove [National Economic Report] [in this city] <hidden from users>",
+      "Comment [Buy for zero gold, then return to the map. Does not replace current production.]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Standard of Living",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ground Deficit",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Armor Deficit",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Fleet Deficit",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Air Deficit",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Foodstuffs Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Clothing Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Social Unrest",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Business Confidence",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Speculation",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Staffing",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Timber Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Iron Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Tools Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Coal Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Steel Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Furniture Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Paper Goods Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Chemicals Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Farm Fertilizer Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Machinery Parts Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ammunition Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Electric Power Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Motor Vehicles Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Medical Supplies Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Consumer Electronics Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Computing Equipment Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Foodstuffs Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Timber Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Iron Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Tools Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Coal Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Steel Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Clothing Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Furniture Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Paper Goods Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Industrial Chemicals Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Farm Fertilizer Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Machinery Parts Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Ammunition Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Electric Power Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Motor Vehicles Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Medical Supplies Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Consumer Electronics Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Computing Equipment Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
     ]
   }
 ]
