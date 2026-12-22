@@ -1,0 +1,534 @@
+[
+  {
+    "name": "Speculative Boom",
+    "presentation": "Alert",
+    "text": "Speculative Boom — Banks lend against rising land prices. More credit raises the risk of a crash.",
+    "choices": [
+      {
+        "text": "Limit credit",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [15] <hidden from users>",
+          "[-5]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Expand lending",
+        "uniques": [
+          "Set [Next Incident] to [11] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Speculation] to [95] <hidden from users>",
+          "[+15]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Asset Crash",
+    "presentation": "Alert",
+    "text": "Asset Crash — Property auctions fail. Uninsured depositors are lining up.",
+    "choices": [
+      {
+        "text": "Guarantee deposits",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Business Confidence] to [55] <hidden from users>",
+          "[-15]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Let banks fail",
+        "uniques": [
+          "Set [Next Incident] to [12] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Business Confidence] to [25] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bank Run",
+    "presentation": "Alert",
+    "text": "Bank Run — Without a rescue, industrial economies with low confidence face depression.",
+    "choices": [
+      {
+        "text": "Rescue banks",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Business Confidence] to [60] <hidden from users>",
+          "[-20]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Freeze accounts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [1] <hidden from users>",
+          "Set [Credit Stress] to [8] <hidden from users>",
+          "Set [Business Confidence] to [10] <hidden from users>",
+          "[-10]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Great Depression",
+    "presentation": "Alert",
+    "text": "Great Depression — Production −25%, Gold −30%, science and culture −10%, growth −20%, investment −75%. Responses change duration.",
+    "choices": [
+      {
+        "text": "Wait 15 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [15] <hidden from users>",
+          "Set [Depression Turns] to [15] <hidden from users>",
+          "Set [Crisis Immunity] to [45] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works for 10 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [10] <hidden from users>",
+          "Set [Depression Turns] to [10] <hidden from users>",
+          "Set [Crisis Immunity] to [40] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "[+15]% [Production] [in all cities] <for [10] turns>",
+          "[-15]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Bailout for 8 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Set [Depression Turns] to [8] <hidden from users>",
+          "Set [Crisis Immunity] to [38] <hidden from users>",
+          "Set [Business Confidence] to [50] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "[-25]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Relief for 12 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [12] <hidden from users>",
+          "Set [Depression Turns] to [12] <hidden from users>",
+          "Set [Crisis Immunity] to [42] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Social Unrest] to [0] <hidden from users>",
+          "[+20]% growth [in all cities] <for [12] turns>",
+          "[-8]% [Gold] [in all cities] <for [12] turns>"
+        ]
+      },
+      {
+        "text": "Restructure for 6 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [6] <hidden from users>",
+          "Set [Depression Turns] to [6] <hidden from users>",
+          "Set [Crisis Immunity] to [36] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Social Unrest] to [75] <hidden from users>",
+          "[-15]% [Production] [in all cities] <for [6] turns>",
+          "[-15]% [Culture] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Recovery Budget",
+    "presentation": "Alert",
+    "text": "Recovery Budget — Orders return. Choose who benefits first.",
+    "choices": [
+      {
+        "text": "Reopen factories",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [30] <hidden from users>",
+          "Set [Business Confidence] to [65] <hidden from users>",
+          "[+10]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Clear household debts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [30] <hidden from users>",
+          "Set [Social Unrest] to [5] <hidden from users>",
+          "[+12]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Harvest Failure",
+    "presentation": "Alert",
+    "text": "Harvest Failure — Food supply has stayed below three quarters of demand for five turns.",
+    "choices": [
+      {
+        "text": "Open relief kitchens",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Relief Turns] to [6] <hidden from users>",
+          "[-8]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Leave prices alone",
+        "uniques": [
+          "Set [Next Incident] to [21] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+4]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bread Riots",
+    "presentation": "Alert",
+    "text": "Bread Riots — Rationing can prevent famine. Repression risks a deeper crisis.",
+    "choices": [
+      {
+        "text": "Ration supplies",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [8] turns>",
+          "[+8]% growth [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Guard the granaries",
+        "uniques": [
+          "Set [Next Incident] to [22] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Social Unrest] to [65] <hidden from users>",
+          "[-10]% [Culture] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Famine",
+    "presentation": "Alert",
+    "text": "Famine — Families are leaving their homes in search of food.",
+    "choices": [
+      {
+        "text": "Fund mass relief",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Relief Turns] to [8] <hidden from users>",
+          "[-18]% [Gold] [in all cities] <for [8] turns>",
+          "[-5]% growth [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Protect the treasury",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[-35]% growth [in all cities] <for [10] turns>",
+          "[-10]% [Production] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Industrial Migration",
+    "presentation": "Alert",
+    "text": "Industrial Migration — Factories have lacked workers for six turns. Longer shifts risk a labor dispute.",
+    "choices": [
+      {
+        "text": "Fund worker housing",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+15]% growth [in all cities] <for [8] turns>",
+          "[-5]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Extend shifts",
+        "uniques": [
+          "Set [Next Incident] to [31] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+15]% [Production] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Union Petition",
+    "presentation": "Alert",
+    "text": "Union Petition — Workers demand shorter shifts. Rejecting the petition risks a strike.",
+    "choices": [
+      {
+        "text": "Negotiate",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [5] <hidden from users>",
+          "[-5]% [Production] [in all cities] <for [8] turns>",
+          "[+10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Reject the petition",
+        "uniques": [
+          "Set [Next Incident] to [32] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+5]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "National Strike",
+    "presentation": "Alert",
+    "text": "National Strike — Work has stopped. Decide how to reopen.",
+    "choices": [
+      {
+        "text": "Arbitrate wages",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% [Production] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Call in replacements",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [45] <hidden from users>",
+          "[-20]% [Production] [in all cities] <for [8] turns>",
+          "[-10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Factory Walkout",
+    "presentation": "Alert",
+    "text": "Factory Walkout — Work has stopped. Decide how to reopen.",
+    "choices": [
+      {
+        "text": "Arbitrate wages",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% [Production] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Call in replacements",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [45] <hidden from users>",
+          "[-20]% [Production] [in all cities] <for [8] turns>",
+          "[-10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Economic Miracle",
+    "presentation": "Alert",
+    "text": "Economic Miracle — Living standards have stayed at 80 or above for ten turns.",
+    "choices": [
+      {
+        "text": "Invest in schools",
+        "uniques": [
+          "Set [Next Incident] to [41] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+10]% [Science] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Finance housing",
+        "uniques": [
+          "Set [Next Incident] to [42] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+18]% growth [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Consumer Society",
+    "presentation": "Alert",
+    "text": "Consumer Society — Prosperity has created a new audience for the arts.",
+    "choices": [
+      {
+        "text": "Sponsor theaters",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+15]% [Culture] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Back local shops",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+12]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Housing Bubble",
+    "presentation": "Alert",
+    "text": "Housing Bubble — Speculators are buying homes faster than families can move in.",
+    "choices": [
+      {
+        "text": "Tax vacant homes",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [10] <hidden from users>",
+          "[+6]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% growth [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Lift loan limits",
+        "uniques": [
+          "Set [Next Incident] to [11] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+18]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Wartime Orders",
+    "presentation": "Alert",
+    "text": "Wartime Orders — Army contracts compete with civilian orders. Full mobilization drains labor.",
+    "choices": [
+      {
+        "text": "Keep civilian lines",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+8]% growth [in all cities] <for [8] turns>",
+          "[-3]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Mobilize industry",
+        "uniques": [
+          "Set [Next Incident] to [51] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Set [War Fatigue] to [55] <hidden from users>",
+          "[+20]% [Production] [in all cities] <for [8] turns>",
+          "[-15]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cost of Mobilization",
+    "presentation": "Alert",
+    "text": "Cost of Mobilization — Mobilized workers demand leave. A rapid return requires reconstruction.",
+    "choices": [
+      {
+        "text": "Rotate shifts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [20] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Convert the factories",
+        "uniques": [
+          "Set [Next Incident] to [52] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[-15]% [Production] [in all cities] <for [5] turns>",
+          "[-8]% [Gold] [in all cities] <for [5] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reconstruction Contracts",
+    "presentation": "Alert",
+    "text": "Reconstruction Contracts — Idle plants can supply civilian markets again.",
+    "choices": [
+      {
+        "text": "Rebuild housing",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [5] <hidden from users>",
+          "[+12]% growth [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Rebuild railways",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [10] <hidden from users>",
+          "[+10]% [Production] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Postwar Recession",
+    "presentation": "Alert",
+    "text": "Postwar Recession — Military orders have ended. Former soldiers return to a weak job market.",
+    "choices": [
+      {
+        "text": "Public contracts",
+        "uniques": [
+          "Set [Next Incident] to [52] <hidden from users>",
+          "Set [Event Delay] to [5] <hidden from users>",
+          "Set [Demobilization] to [0] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [5] turns>",
+          "[+5]% [Production] [in all cities] <for [5] turns>"
+        ]
+      },
+      {
+        "text": "Phase out subsidies",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Demobilization] to [0] <hidden from users>",
+          "[-12]% [Production] [in all cities] <for [8] turns>",
+          "[-5]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  }
+]
