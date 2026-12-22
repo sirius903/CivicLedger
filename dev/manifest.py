@@ -18,6 +18,7 @@ def put(name, source, mode="std"):
     entries[name] = f"{source}|{mode}|{name}"
 
 
+aliases = json.loads((dev / "aliases.json").read_text())
 buildings = [obj["name"] for obj in load("Buildings")]
 resources = [
     x["name"]
@@ -71,6 +72,8 @@ for i, key in enumerate(
     put("ResourceIcons/" + key, "1-" + str(i))
 assert {x[14:] for x in entries} == set(resources)
 for i, name in enumerate(buildings):
+    if name in aliases:
+        continue
     if i < 13:
         put("BuildingIcons/" + name, "base" + str(i + 20), "keep")
     elif name.endswith(" Expansion"):

@@ -1,4 +1,4 @@
-"""CivicLedger 0.2.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.2.1. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -1331,7 +1331,14 @@ event(
     ),
 )
 exec(Path(__file__).with_name("assembly.py").read_text(encoding="utf-8"))
-save("Events", events)
+exec(Path(__file__).with_name("reports.py").read_text(encoding="utf-8"))
+(d / "Events.json").write_text(
+    "[\n"
+    + ",\n".join(
+        json.dumps(e, ensure_ascii=False, separators=(",", ":")) for e in events
+    )
+    + "\n]\n"
+)
 # Drop obsolete keys when regenerating, leaving vanilla strings untouched.
 content = json.dumps(
     [
@@ -1344,5 +1351,8 @@ content = json.dumps(
     ],
     ensure_ascii=False,
 )
-ko = {k: v for k, v in ko.items() if k in content}
+texts = set(
+    json.loads(s) for s in __import__("re").findall(r'"(?:[^"\\]|\\.)*"', content)
+)
+ko = {k: v for k, v in ko.items() if k in texts or k in content}
 translations.write_text("".join(f"{k} = {v}\n" for k, v in ko.items()))

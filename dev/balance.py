@@ -27,7 +27,10 @@ for tile in sorted(
 for x in sites:
     cc = x.getCityConstructions()
     for name in ["Granary", "Market", "Bank", "Workshop"] + [
-        row["name"] for row in buildings if row["name"] != "Shared Logistics Network"
+        row["name"]
+        for row in buildings
+        if row["name"] != "Shared Logistics Network"
+        and "Unbuildable" not in row.get("uniques", [])
     ]:
         if not cc.isBuilt(name):
             cc.addBuilding(name)

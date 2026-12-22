@@ -59,3 +59,4 @@ test "$n" -gt 156 && test "$n" -le 169
 montage "$tmp"/slot*.png -tile 13x13 -geometry 128x128+0+0 -background none PNG32:Ledger.png
 mv "$tmp/Ledger.atlas" Ledger.atlas
 echo "$n icons"
+python dev/aliases.py
