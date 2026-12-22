@@ -146,6 +146,8 @@ assert total == 45
 print("PASS 45 laws")
 reset()
 for row in json.loads((dev.parent / "jsons/Buildings.json").read_text())[13:]:
+    if "Unbuildable" in row.get("uniques", []):
+        continue
     if "requiredTech" in row:
         c.getTech().addTechnology(row["requiredTech"], False)
     city.getCityConstructions().addBuilding(row["name"])
@@ -357,7 +359,7 @@ def visible(key):
 
 assert not any(map(visible, counters))
 city.getCityConstructions().addBuilding("Household Census")
-assert all(map(visible, counters))
+assert not any(map(visible, counters))
 city.getCityConstructions().removeBuilding("Household Census")
 assert not any(map(visible, counters))
 assert not visible("Political Power")
@@ -368,4 +370,4 @@ assert value("Political Power") == 3 and visible("Political Power")
 put("Political Power", 119)
 turn()
 assert value("Political Power") == 120
-print("PASS census display toggles, political power visibility, income and cap")
+print("PASS compact census, political power visibility, income and cap")

@@ -1,4 +1,4 @@
-Unciv 5.0.8 headless | fixed population through turn 63. AI outcomes vary. No Android rendering in this test.
+Unciv 5.0.8 headless, Gods & Kings, CivicLedger 0.2.1. Controlled population through turn 63. No Android rendering or network testing.
 Korean and English OK
 Standalone unit type warnings 11
 rules 0
@@ -9,16 +9,14 @@ test trade offers 8
 test trade 3 1 1
 test end 61 4 0
 test auto 208 152 True
-test dashboard OK
+test compact bar OK
 test labor 7 -1.0
-PASS 204 AI 9 55
-Korea cities 0 population 8 facilities [('Foodstuffs', 0), ('Timber', 0), ('Industrial Iron', 0), ('Tools', 0), ('Industrial Coal', 0), ('Steel', 0), ('Clothing', 0), ('Furniture', 0)]
-Rome cities 9 population 158 facilities [('Foodstuffs', 9), ('Timber', 9), ('Industrial Iron', 9), ('Tools', 8), ('Industrial Coal', 6), ('Steel', 7), ('Clothing', 9), ('Furniture', 7)]
-Demo | furniture demand, supply, price, coal, steel
+PASS 204 AI 13 55
+Korea cities 1 population 10 facilities [('Foodstuffs', 1), ('Timber', 1), ('Industrial Iron', 1), ('Tools', 1), ('Industrial Coal', 1), ('Steel', 1), ('Clothing', 1), ('Furniture', 1)]
+Rome cities 13 population 188 facilities [('Foodstuffs', 13), ('Timber', 12), ('Industrial Iron', 11), ('Tools', 11), ('Industrial Coal', 6), ('Steel', 0), ('Clothing', 11), ('Furniture', 7)]
 3 [2, 4, 40, 4, 4]
 4 [2, 1, 175, 1, 2]
-Scenario checks
-Loaded 3 rulesets in 350ms
+Loaded 3 rulesets in 966ms
 []
 Standalone unit type warnings 11
 rules 0
@@ -55,13 +53,33 @@ default ['Sovereign Default'] 4
 PASS default, closure and population loss
 military [('Ground', 0, 0), ('Armor', 1, 1), ('Fleet', 1, 1), ('Air', 1, 1)]
 PASS military
-AI laws [('Social Insurance Statute', 1)]
+AI laws [('Trade Law Statute', 1)]
 AI PP 20
-PASS census display toggles, political power visibility, income and cap
-Controlled 6-city industrial economy. Stockpile indicators are calculated by Unciv. Farms added after the second measurement.
-6 24 [('Domestic Population', 144), ('Staffing Ratio', 113), ('Foodstuffs Supply', 90), ('Foodstuffs Price', 145), ('Clothing Price', 115), ('Furniture Price', 100), ('Real GDP', 16510), ('Target Standard of Living', 35), ('Standard of Living', 35)] None
-6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 86), ('Foodstuffs Price', 119), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14030), ('Target Standard of Living', 68), ('Standard of Living', 50)] None
-6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 118), ('Foodstuffs Price', 93), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14350), ('Target Standard of Living', 79), ('Standard of Living', 65)] None
-6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 114), ('Foodstuffs Price', 95), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14310), ('Target Standard of Living', 78), ('Standard of Living', 78)] Economic
-6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 100), ('Foodstuffs Price', 106), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14170), ('Target Standard of Living', 74), ('Standard of Living', 74)] Economic
+PASS compact census, political power visibility, income and cap
+6 24 [('Domestic Population', 144), ('Staffing Ratio', 113), ('Foodstuffs Supply', 90), ('Foodstuffs Price', 145), ('Clothing Price', 115), ('Furniture Price', 100), ('Real GDP', 16465), ('Target Standard of Living', 35), ('Standard of Living', 35)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 86), ('Foodstuffs Price', 119), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 13945), ('Target Standard of Living', 68), ('Standard of Living', 50)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 118), ('Foodstuffs Price', 93), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14265), ('Target Standard of Living', 79), ('Standard of Living', 65)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 112), ('Foodstuffs Price', 97), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14205), ('Target Standard of Living', 77), ('Standard of Living', 77)] Economic
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 102), ('Foodstuffs Price', 104), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14105), ('Target Standard of Living', 74), ('Standard of Living', 74)] Economic
 PASS production and living standards without editing either indicator
+Loaded 3 rulesets in 1069ms
+[]
+Standalone unit type warnings 11
+rules 0
+rules 0
+Korean ['식료품 · 67', '의류 · 40', '가구 · 40', '종이 · 미해금', '의약품 · 미해금', '이전 화면', '보고서 닫기']
+Details ['Foodstuffs Output · 10', 'Foodstuffs Demand · 7', 'Foodstuffs Supply · 10', 'Previous page', 'Close report']
+Ledger Markets 6
+Ledger Jobs 8
+Ledger People 8
+Ledger Finance 10
+Ledger Laws 16
+Ledger War 8
+PASS six sections, nested pages, repeat purchases, no cost or queue loss
+PASS 2448 price values
+PASS 45 personal warning triggers, recovery, rearm and cap
+food 24 175 ['[Ledger Alert Foodstuffs Shortage] has been built in [Seoul]', '[Ledger Alert Clothing Shortage] has been built in [Seoul]']
+food 24 175 ['[Ledger Alert Standard of Living] has been built in [Seoul]', '[Ledger Alert Furniture Shortage] has been built in [Seoul]']
+food 5 40 ['[Ledger Alert Staffing] has been built in [Seoul]', '[Ledger Alert Foodstuffs Surplus] has been built in [Seoul]']
+food 24 175 ['[Ledger Alert Foodstuffs Shortage] has been built in [Seoul]', '[Ledger Alert Clothing Shortage] has been built in [Seoul]']
+PASS turn-start market notifications
