@@ -1,16 +1,63 @@
+Unciv 5.0.8 headless | scripted economy test, controlled population through turn 63. AI outcomes vary.
+Korean and English OK
 rules 0
 rules 0
-test shortage {Domestic Population=7, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=3, Timber Supply=1, Clothing Supply=1, Foodstuffs Price=175, Timber Price=40, Industrial Iron Price=100, Tools Price=100, Industrial Coal Price=100, Steel Price=100, Clothing Price=175, Furniture Price=175, Target Standard of Living=10, Standard of Living=45, Industrial Value Added=7}
-test partial {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=8, Timber Supply=1, Clothing Supply=2, Foodstuffs Price=75, Timber Price=175, Industrial Iron Price=175, Tools Price=175, Industrial Coal Price=175, Steel Price=40, Clothing Price=137, Furniture Price=175, Target Standard of Living=47, Standard of Living=47, Timber Demand=2, Industrial Iron Demand=2, Tools Demand=1, Industrial Coal Demand=2, Steel Supply=1, Furniture Supply=1, Private Capital=1}
-test full {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=10, Timber Supply=5, Clothing Supply=6, Foodstuffs Price=50, Timber Price=50, Industrial Iron Price=100, Tools Price=62, Industrial Coal Price=40, Steel Price=40, Clothing Price=40, Furniture Price=40, Target Standard of Living=90, Standard of Living=50, Timber Demand=3, Industrial Iron Demand=3, Tools Demand=2, Industrial Coal Demand=2, Steel Supply=4, Furniture Supply=4, Private Capital=4, Industrial Iron Supply=3, Tools Supply=3, Industrial Coal Supply=4, Labor Shortage=1, Industrial Value Added=13}
-test save and turns 15 46
-test investment 46 26 Consumer Cooperative
+test shortage {Domestic Population=7, Workforce=14, Spare Labor=14, Staffing Ratio=200, Output Efficiency=100, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Trade Exposure=1, Foodstuffs Output=3, Foodstuffs Supply=3, Foodstuffs Price=175, Timber Output=1, Timber Supply=1, Timber Price=40, Industrial Iron Price=100, Tools Price=100, Industrial Coal Price=100, Steel Price=100, Clothing Output=1, Clothing Supply=1, Clothing Price=175, Furniture Price=175, Paper Goods Price=100, Industrial Chemicals Price=100, Farm Fertilizer Price=100, Machinery Parts Price=100, Ammunition Price=100, Electric Power Price=100, Motor Vehicles Price=100, Medical Supplies Price=100, Consumer Electronics Price=100, Computing Equipment Price=100, Target Standard of Living=1, Standard of Living=45, Real GDP=70, GDP Index=100, Previous Cities=1, Business Confidence=50, Market Age=1, Food Stress=1}
+test partial {Domestic Population=7, Workforce=14, Spare Labor=8, Staffing Ratio=200, Output Efficiency=100, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Trade Exposure=1, Foodstuffs Output=8, Foodstuffs Supply=8, Foodstuffs Price=89, Timber Output=1, Timber Supply=1, Timber Price=175, Industrial Iron Price=175, Tools Price=175, Industrial Coal Price=175, Steel Price=40, Clothing Output=2, Clothing Supply=2, Clothing Price=137, Furniture Price=175, Paper Goods Price=100, Industrial Chemicals Price=100, Farm Fertilizer Price=100, Machinery Parts Price=100, Ammunition Price=100, Electric Power Price=100, Motor Vehicles Price=100, Medical Supplies Price=100, Consumer Electronics Price=100, Computing Equipment Price=100, Target Standard of Living=42, Standard of Living=42, Real GDP=235, GDP Index=100, Previous Cities=1, Business Confidence=49, Market Age=2, Labor Demand=6, Previous Jobs=6, Timber Demand=2, Industrial Iron Demand=2, Tools Demand=1, Industrial Coal Demand=2, Steel Output=1, Steel Supply=1, Furniture Output=1, Furniture Supply=1, Private Capital=1, GDP Lag 1=70}
+test full {Domestic Population=7, Workforce=14, Spare Labor=1, Staffing Ratio=107, Output Efficiency=100, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Trade Exposure=1, Foodstuffs Output=10, Foodstuffs Supply=10, Foodstuffs Price=67, Timber Output=5, Timber Supply=5, Timber Price=50, Industrial Iron Price=100, Tools Price=62, Industrial Coal Price=40, Steel Price=40, Clothing Output=6, Clothing Supply=6, Clothing Price=40, Furniture Price=40, Paper Goods Price=100, Industrial Chemicals Price=100, Farm Fertilizer Price=100, Machinery Parts Price=100, Ammunition Price=100, Electric Power Price=100, Motor Vehicles Price=100, Medical Supplies Price=100, Consumer Electronics Price=100, Computing Equipment Price=100, Target Standard of Living=97, Standard of Living=45, Real GDP=790, GDP Index=100, Previous Cities=1, Business Confidence=49, Market Age=3, Labor Demand=13, Previous Jobs=13, Timber Demand=3, Industrial Iron Demand=3, Tools Demand=2, Industrial Coal Demand=2, Steel Output=4, Steel Supply=4, Furniture Output=4, Furniture Supply=4, Private Capital=4, GDP Lag 1=235, Industrial Iron Output=3, Industrial Iron Supply=3, Tools Output=3, Tools Supply=3, Industrial Coal Output=4, Industrial Coal Supply=4, GDP Lag 2=70}
+test save and turns 15 44
+test investment 44 24 Consumer Cooperative
 test trade offers 8
 test trade 3 1 1
 test end 61 4 0
-test auto 210 154 True
+test auto 208 152 True
 test dashboard OK
 test labor 7 -1.0
-PASS 204 AI 10 51
+PASS 204 AI 9 69
 Korea cities 0 population 8 facilities [('Foodstuffs', 0), ('Timber', 0), ('Industrial Iron', 0), ('Tools', 0), ('Industrial Coal', 0), ('Steel', 0), ('Clothing', 0), ('Furniture', 0)]
-Rome cities 10 population 144 facilities [('Foodstuffs', 10), ('Timber', 10), ('Industrial Iron', 8), ('Tools', 7), ('Industrial Coal', 7), ('Steel', 0), ('Clothing', 10), ('Furniture', 7)]
+Rome cities 9 population 153 facilities [('Foodstuffs', 9), ('Timber', 9), ('Industrial Iron', 9), ('Tools', 9), ('Industrial Coal', 8), ('Steel', 8), ('Clothing', 9), ('Furniture', 8)]
+Demo (turn, demand, supply, price, coal, steel)
+3 [2, 4, 40, 4, 4]
+4 [2, 1, 175, 1, 2]
+Scripted scenarios
+Loaded 3 rulesets in 612ms
+[]
+rules 0
+rules 0
+9999 None
+10000 Economic
+10001 Economic
+alerts ['Speculative Boom']
+next 11 4
+PASS credit chain
+shock 790 1 0 []
+shock 790 2 0 []
+shock 790 3 9 []
+shock 790 4 9 ['Great Depression']
+PASS depression and recovery
+PASS all choices
+law Economic Order 40
+law Revenue Code 115
+law Tax Burden 240
+law Trade Law 415
+law Banking Law 640
+law Labor Code 915
+law Social Insurance 1240
+law School Law 1620
+law Health Law 2050
+law Child Labor Law 2530
+law Rights of Women 3060
+law Land Tenure 3640
+law Migration Law 4275
+law Mobilization Law 4955
+PASS laws
+late 2515 6 1 4
+PASS late game
+foreign market [('Tools', 62, 0, 0), ('Foodstuffs', 57, 1, 3), ('Clothing', 40, 0, 1), ('Steel', 40, 0, 0)]
+foreign 1 62
+war 1 3 18
+PASS demobilization
+lost jobs 2
+PASS territory shock
+living 87 3
+PASS AI lock and food cap

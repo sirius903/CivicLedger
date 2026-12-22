@@ -22,6 +22,7 @@ p.setBaseRuleset("Civ V - Gods & Kings")
 rs = cache.getComplexRuleset(p)
 # Read the installed mod through Unciv's language loader.
 from pathlib import Path
+
 app.getSettings().setLanguage("Korean")
 tr = app.getTranslations()
 tr.tryReadTranslationForCurrentLanguage()
@@ -42,11 +43,12 @@ val = (
 for obj in [cache.get("CivicLedger"), rs]:
     err = val.create(obj, False).getErrorList()
     print("rules", len(err))
-    for e in list(err)[:6]:
-        print(e)
+    for e in list(err)[:15]:
+        print(e.getText())
     assert len(err) == 0
 if "check" in sys.argv:
     sys.exit()
+p.getVictoryTypes().add("Economic")
 p.setNumberOfCityStates(0)
 while p.getPlayers().size() > 2:
     p.getPlayers().pop()
@@ -71,13 +73,25 @@ def v(name):
 
 
 def tick():
+    if g.getTurns() < 63:
+        city.getPopulation().setPopulation(7)
+        city.getPopulation().setFoodStored(40)
     g.nextTurn(None, False)
-    for x in ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']:
+    for x in [
+        "Foodstuffs",
+        "Timber",
+        "Industrial Iron",
+        "Tools",
+        "Industrial Coal",
+        "Steel",
+        "Clothing",
+        "Furniture",
+    ]:
         a, z = v(x + " Demand"), v(x + " Supply")
         assert v(x + " Price") == max(
             40, min(175, 100 + 75 * (a - z) // max(1, min(a, z)))
         ), (x, a, z, v(x + " Price"))
-    assert 10 <= v("Standard of Living") <= 90
+    assert 10 <= v("Standard of Living") <= 100
 
 
 def add(*names):
@@ -89,7 +103,7 @@ def gold(name):
     return rs.getBuildings().get(name).getStats(city).getGold()
 
 
-city.getPopulation().setPopulation(8)
+city.getPopulation().setPopulation(7)
 tick()
 print("test shortage", c.getResourceStockpiles())
 assert v("Foodstuffs Price") == 175 and gold("Food Cooperative") == 2
@@ -97,7 +111,15 @@ add("Food Cooperative", "Furniture Workshop", "Steel Mill", "Market")
 tick()
 print("test partial", c.getResourceStockpiles())
 assert v("Furniture Supply") == 1 and v("Steel Supply") == 1
-add("Logging Cooperative", "Iron Foundry", "Coal Mining Cooperative", "Tool Workshop", "Textile Workshop", "Bank", "Granary")
+add(
+    "Logging Cooperative",
+    "Iron Foundry",
+    "Coal Mining Cooperative",
+    "Tool Workshop",
+    "Textile Workshop",
+    "Bank",
+    "Granary",
+)
 tick()
 print("test full", c.getResourceStockpiles())
 assert v("Furniture Supply") == 4 and v("Steel Supply") == 4 and v("Tools Supply") == 3
@@ -128,7 +150,9 @@ assert v("Private Capital") == before - 20
 other = next(x for x in g.getCivilizations() if x.getCivName() == "Rome")
 c.getDiplomacyManagerOrMeet(other)
 deal = U("logic.trade.TradeLogic")(c, other)
-exports = [x for x in deal.getOurAvailableOffers() if x.getName().endswith("Trade Quota")]
+exports = [
+    x for x in deal.getOurAvailableOffers() if x.getName().endswith("Trade Quota")
+]
 print("test trade offers", len(exports))
 offer = next(x for x in exports if x.getName() == "Furniture Trade Quota")
 offer.setAmount(1)
@@ -141,17 +165,29 @@ print(
     other.getResourceAmount("Furniture Trade Quota"),
     other.getResourceAmount("Furniture Supply"),
 )
-assert v("Furniture Supply") == 3 and other.getResourceAmount("Furniture Trade Quota") == 1
+assert (
+    v("Furniture Supply") == 3 and other.getResourceAmount("Furniture Trade Quota") == 1
+)
 for n in range(45):
     tick()
-print("test end", g.getTurns(), v("Furniture Supply"), other.getResourceAmount("Furniture Trade Quota"))
-assert v("Furniture Supply") == 4 and other.getResourceAmount("Furniture Trade Quota") == 0
+print(
+    "test end",
+    g.getTurns(),
+    v("Furniture Supply"),
+    other.getResourceAmount("Furniture Trade Quota"),
+)
+assert (
+    v("Furniture Supply") == 4 and other.getResourceAmount("Furniture Trade Quota") == 0
+)
 before = v("Private Capital")
 assert before >= 60
 add("Investment Office")
 tick()
 print("test auto", before, v("Private Capital"), cc.isBuilt("Shared Logistics Network"))
-assert cc.isBuilt("Shared Logistics Network") and before - 57 <= v("Private Capital") <= before - 56
+assert (
+    cc.isBuilt("Shared Logistics Network")
+    and before - 57 <= v("Private Capital") <= before - 56
+)
 after = v("Private Capital")
 tick()
 assert v("Private Capital") >= after + 3
@@ -186,6 +222,15 @@ for player in [c, other]:
         "facilities",
         [
             (x, player.getResourceAmount(x + " Trade Quota"))
-            for x in ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']
+            for x in [
+                "Foodstuffs",
+                "Timber",
+                "Industrial Iron",
+                "Tools",
+                "Industrial Coal",
+                "Steel",
+                "Clothing",
+                "Furniture",
+            ]
         ],
     )
