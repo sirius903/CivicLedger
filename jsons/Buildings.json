@@ -573,5 +573,54 @@
       "Costs [25] [Private Capital]",
       "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
     ]
+  },
+  {
+    "name": "Household Census",
+    "cost": 45,
+    "requiredTech": "Writing",
+    "culture": 1,
+    "uniques": [
+      "Comment [Displays population and living standards for three income groups. Sell all census offices to hide the six indicators.]"
+    ],
+    "civilopediaText": [
+      {
+        "extraImage": "ResourceIcons/Working Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Working households · Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn."
+      },
+      {
+        "extraImage": "ResourceIcons/Middle Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Middle households · Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent."
+      },
+      {
+        "extraImage": "ResourceIcons/Upper Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Upper households · Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent."
+      }
+    ]
+  },
+  {
+    "name": "Legislative Hall",
+    "cost": 90,
+    "requiredTech": "Philosophy",
+    "culture": 1,
+    "uniques": [
+      "Comment [Adds 1 Political Power per turn nationwide. Multiple halls do not stack.]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Parliament opens from the Classical era with at least 30 Political Power. Enact one law per session. Replacing a law adds 5 unrest. Sessions are separated by at least 10 turns."
+      }
+    ]
   }
 ]

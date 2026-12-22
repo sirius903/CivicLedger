@@ -1,5 +1,145 @@
 [
   {
+    "name": "Economic Order Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Revenue Code Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tax Burden Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Trade Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Banking Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Labor Code Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Social Insurance Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "School Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Health Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Child Labor Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Rights of Women Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Land Tenure Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Migration Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Mobilization Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Foodstuffs Trade Quota",
     "resourceType": "Strategic",
     "uniques": [
@@ -343,6 +483,46 @@
   },
   {
     "name": "Modern Grace",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ground Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Armor Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fleet Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Air Requisitions",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -1191,6 +1371,46 @@
     ]
   },
   {
+    "name": "Ground Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 3 needs 1 Ammunition. A shortage reduces strength by 10 percent.]"
+    ]
+  },
+  {
+    "name": "Armor Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 2 needs 1 Machinery Parts. A shortage reduces strength by 15 percent.]"
+    ]
+  },
+  {
+    "name": "Fleet Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 3 needs 1 Steel. A shortage reduces strength by 12 percent.]"
+    ]
+  },
+  {
+    "name": "Air Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 2 needs 1 Consumer Electronics. A shortage reduces strength by 15 percent.]"
+    ]
+  },
+  {
     "name": "Supply Reserve",
     "resourceType": "Strategic",
     "uniques": [
@@ -1253,7 +1473,65 @@
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
+      "Cannot be traded",
       "Comment [Living standards move by up to 3 each turn. Basic shortages limit the target. Below 40 growth slows. At 60 or higher growth accelerates.]"
+    ]
+  },
+  {
+    "name": "Upper Households",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Middle Households",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Working Households",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Working Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn.]"
+    ]
+  },
+  {
+    "name": "Middle Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent.]"
+    ]
+  },
+  {
+    "name": "Upper Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent.]"
     ]
   },
   {
@@ -1261,6 +1539,7 @@
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
+      "Cannot be traded",
       "Comment [Market +1, Bank +2, Stock Exchange +3. Living standards of 70 or higher, laissez faire and public banking each add 1. Depression cuts inflows by 75%.]"
     ]
   },
@@ -1370,7 +1649,7 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Comment [Domestic output at fixed prices less available intermediate inputs. Reach 10000 to win when Economic victory is enabled.]"
+      "Comment [Domestic output at fixed prices less available intermediate inputs. Reach 10000 with living standards of 70 or higher to win when Economic victory is enabled.]"
     ]
   },
   {
@@ -1510,7 +1789,67 @@
     ]
   },
   {
+    "name": "Default Grace",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Insolvent Turns",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fiscal Crisis",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Incident Roll",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Political Power",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [Era number] is less than [1]>",
+      "Comment [Earn 2 per turn from the Classical era and 1 extra with a Legislative Hall. Passing a law costs 30. Maximum 120.]"
+    ]
+  },
+  {
+    "name": "Recess",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Agenda Conflict",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
