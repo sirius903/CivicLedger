@@ -1,4 +1,4 @@
-"""CivicLedger 0.2.1. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.2.2. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -348,7 +348,6 @@ for x, kr, shop, sk, req, recipe, weight, volume in extra:
                     f"Needs {en} and 2 labor. Supplies up to {volume} {x}.",
                     f"{local}, 노동 2 필요. {kr} 최대 {volume} 공급.",
                 ),
-                f"Provides [1] [{x} Trade Quota]",
                 effect("+2 Gold", high(price(x), 119)),
                 effect("+1 Gold", between(price(x), 66, 119)),
                 effect("-1 Gold", high("Labor Shortage", 0)),
@@ -381,8 +380,8 @@ buildings.extend(
             uniques=[
                 "Costs [40] [Private Capital]",
                 comment(
-                    "Adds 2 labor and 1 timber per turn.",
-                    "노동 2와 목재 공급 1을 추가합니다.",
+                    "Adds 2 labor, 1 timber and 5 storage per staple (maximum 30).",
+                    "노동 2, 목재 공급 1과 식료품·산업철·공구·산업탄·강재 재고 한도 각 5를 추가합니다. 품목별 상한은 30입니다.",
                 ),
             ],
         ),
@@ -598,17 +597,56 @@ other[2] = t("Mine") + "+" + t("Iron")
 other[3] = b("Workshop")
 other[4] = t("Coal")
 other[6] = "[Cities]+" + b("Market")
+stored = {0, 2, 3, 4, 5}
+metric("Depot Limit", "품목별 재고 한도", f"min(30,5*{b('Freight Terminal')})")
 for j, x in enumerate(goods):
     # Upstream shortages constrain the marginal part of production.
     limits = ["1"] + [
         f"[{supply(goods[k])}]/max(1,[{demand(goods[k])}])" for k in recipes[j]
     ]
     fraction = "min(" + ",".join(limits) + ")" if recipes[j] else "1"
-    minimum = 2 if j == 3 else 1
+    minimum = 2 if j == 3 else (1 if j < 5 or j in (6, 7) else 0)
     expr = f"{other[j]}+floor({plants[j]}*({minimum}+{volumes[j]-minimum}*{fraction})*[Output Efficiency]/100)"
+    if minimum == 0:
+        # Round fractional batches to nearest. Missing essential inputs still yield zero.
+        expr = f"{other[j]}+floor(0.5+{plants[j]}*{volumes[j]}*{fraction}*[Output Efficiency]/100)"
     setval(x + " Output", expr)
-    setval(supply(x), f"max(0,[{x} Output]+[{x} Trade Quota]-{b(shops[j])})")
+    # Separate last settlement's domestic quota from imports and exports.
+    cap = x + " Export Capacity"
+    stock(cap, labels[j] + " 수출 한도")
+    rules.append(f"Provides [1] [{x} Trade Quota] <for every [{cap}]> <hidden from users>")
+    metric(x + " Net Imports", labels[j] + " 순수입", f"max(0,[{x} Trade Quota]-[{cap}])")
+    metric(x + " Exports", labels[j] + " 순수출", f"max(0,[{cap}]-[{x} Trade Quota])")
+    debt = x + " Delivery Debt"
+    stock(debt, labels[j] + " 미납량")
+    raw = f"[{x} Output]+[{x} Net Imports]-[{x} Exports]-[{debt}]"
     v, z = r(demand(x)), r(supply(x))
+    if j in stored:
+        inv = x + " Inventory"
+        stock(inv, labels[j] + " 재고")
+        # Draw from yesterday's stock only for shortfalls. Surplus still signals price pressure.
+        metric(x + " Draw", labels[j] + " 방출", f"min([{inv}],[Depot Limit],max(0,{v}-({raw})))")
+        raw += f"+[{x} Draw]"
+    setval(supply(x), f"max(0,{raw})")
+    assign(cap, f"min(max(0,[{x} Output]-[{debt}]),{b(shops[j])})")
+    assign(debt, f"max(0,0-({raw}))")
+    if j in stored:
+        assign(inv, f"min([Depot Limit],[{inv}]-[{x} Draw]+max(0,{z}-{v}))")
+    metric(x + " Surplus", labels[j] + " 초과", f"max(0,{z}-{v})")
+    metric(x + " Shortfall", labels[j] + " 부족", f"max(0,{v}-{z})")
+    metric(x + " Coverage", labels[j] + " 충족률", f"min(100,floor(100*{z}/max(1,{v})))")
+    metric(x + " Idle Turns", labels[j] + " 무수요 생산 기간",
+           f"min(3,([{x} Idle Turns]+1)*{yes('1-'+v)}*{yes(b(shops[j]))}*{yes('['+x+' Output]')}*{yes(z)})")
+    metric(x + " Warn Surplus", labels[j] + " 과잉 경고 대상",
+           f"{yes('['+x+' Output]')}*min(1,{v}+max(0,[{x} Idle Turns]-2))")
+    facility = next(o for o in buildings if o["name"] == shops[j])
+    facility["uniques"].extend([
+        "[+80]% weight to this choice for AI decisions " + high(price(x), 124) + " " + high(demand(x), 0),
+        "[-80]% weight to this choice for AI decisions " + low(price(x), 51) + " " + high("Market Age", 0),
+        "[-50]% weight to this choice for AI decisions " + low("Staffing Ratio", 80) + " " + high("Labor Demand", 0),
+    ])
+    for k in recipes[j]:
+        facility["uniques"].append("[-60]% weight to this choice for AI decisions " + low(supply(goods[k]), 1))
     foreign = "0"
     if j in [0, 3, 5, 6]:
         foreign = f"max(-20,min(20,5*[Trade Exposure]*([[{demand(x)}] resource of [Open Borders] Civilizations]-[[{supply(x)}] resource of [Open Borders] Civilizations])/max(1,[Foreign Partners])))"
@@ -858,6 +896,8 @@ resources[-1]["uniques"] = [
         "고정 가격 기준 국내 생산에서 공급 가능한 중간재 사용액을 뺍니다. 경제 승리 활성화 시 GDP 10000과 생활 수준 70을 동시에 달성하면 승리합니다.",
     ),
 ]
+metric("GDP per Person", "1인당 실질 GDP", "floor([Real GDP]/max(1,[Domestic Population]))")
+metric("Economic Progress", "경제 승리 달성률", "min(100,floor([Real GDP]/100),floor(100*[Standard of Living]/70))")
 metric(
     "GDP Index",
     "GDP 지수",

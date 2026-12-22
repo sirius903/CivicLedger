@@ -146,7 +146,7 @@ assert total == 45
 print("PASS 45 laws")
 reset()
 for row in json.loads((dev.parent / "jsons/Buildings.json").read_text())[13:]:
-    if "Unbuildable" in row.get("uniques", []):
+    if any(u.startswith("Unbuildable") for u in row.get("uniques", [])):
         continue
     if "requiredTech" in row:
         c.getTech().addTechnology(row["requiredTech"], False)

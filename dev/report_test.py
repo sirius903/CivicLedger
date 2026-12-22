@@ -54,6 +54,7 @@ for i, target in enumerate(
         "Ledger Finance",
         "Ledger Laws",
         "Ledger War",
+        "Ledger Risks",
     ]
 ):
     assert check() and book.getStatBuyCost(city, gold) == 0
@@ -78,7 +79,16 @@ for i, target in enumerate(
     click(home, -1)
     assert check() and not alerts() and not c.getGold() and turn == g.getTurns()
     assert cc.currentConstructionName() == "Warrior" and cc.getWorkDone("Warrior") == 7
-print("PASS six sections, nested pages, repeat purchases, no cost or queue loss")
+print("PASS seven sections, nested pages, repeat purchases, no cost or queue loss")
+for page in rs.getEvents().values():
+    if not page.getName().startswith("Ledger "):
+        continue
+    for row in page.getChoices():
+        assert not row.getCivilopediaText(), page.getName()
+        assert all(u.isHiddenToUsers() for u in row.getUniqueObjects()), row.getText()
+assert all(u.isHiddenToUsers() for u in book.getUniqueObjects())
+print("PASS report rows and building hide all mechanics")
+
 res = json.loads((dev.parent / "jsons/TileResources.json").read_text())
 items = [x["name"] for x in res if x["name"].endswith(" Price")]
 assert len(items) == 18
