@@ -121,7 +121,7 @@ assert v("Foodstuffs Price") == 175 and gold("Food Cooperative") == 2
 add("Food Cooperative", "Furniture Workshop", "Steel Mill", "Market")
 tick()
 print("test partial", c.getResourceStockpiles())
-assert v("Furniture Supply") == 1 and v("Steel Supply") == 1
+assert v("Furniture Supply") == 1 and v("Steel Supply") == 0
 add(
     "Logging Cooperative",
     "Iron Foundry",

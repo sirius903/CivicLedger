@@ -120,7 +120,7 @@ desc = [
     "Supplies 3 industrial iron",
     "Uses 1 timber and 1 industrial iron to supply 2–3 tools",
     "Uses 1 tool to supply 1–4 industrial coal",
-    "Uses 2 industrial iron and 2 industrial coal to supply 1–4 steel",
+    "Uses 2 industrial iron and 2 industrial coal to supply 0–4 steel",
     "Supplies 4 clothing",
     "Uses 2 timber and 1 tool to supply 1–4 furniture",
 ]
@@ -133,7 +133,6 @@ for idx, (name, x) in enumerate(zip(shops, goods)):
     ]
     for y in inputs[idx]:
         u.append(effect("-1 Gold", high(price(y), 149)))
-    u.append(f"Provides [1] [{x} Trade Quota]")
     obj = dict(
         name=name,
         cost=[55, 50, 75, 95, 110, 165, 65, 90][idx],
