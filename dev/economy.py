@@ -1,4 +1,4 @@
-"""CivicLedger beta. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.2.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -55,7 +55,8 @@ def yes(expr):
 
 
 def law(x):
-    return f"[Adopted [{x}] Policies]"
+    key, n = law_ids[x]
+    return yes(f"1-abs([{key}]-{n})")
 
 
 def techflag(x):
@@ -72,54 +73,21 @@ def effects(cond, **values):
         rules.append(bonus(stat.replace("_", " "), n) + " " + cond)
 
 
-# Economic laws are ordinary, mutually exclusive policies. Suppress AI switching.
+# Enacted laws are saved as one numeric resource per field. No policy or culture mutations.
 branches = []
+law_ids = {}
 
 
 def branch(name, kr, era, options):
-    policies = []
-    for j, (title, label, stats) in enumerate(options):
-        others = [x for x, _, _ in options if x != title]
-        u = [bonus(stat, n) for stat, n in stats.items()]
-        u += [
-            f"Set [Social Unrest] to [min(100,[Social Unrest]+5)] <after adopting [{x}]> <hidden from users>"
-            for x in others
-        ]
-        u += [f"Remove [{x}] <hidden from users>" for x in others]
-        u += [
-            f"Unavailable <for [AI player] Civilizations> <after adopting [{x}]>"
-            for x in others
-        ]
-        policies.append(
-            dict(
-                name=tr(title, label), row=j // 3 + 1, column=1 + 2 * (j % 3), uniques=u
-            )
-        )
-    policies.append(dict(name=tr(name + " Complete", kr + " 완성"), uniques=[]))
-    branches.append(
-        dict(
-            name=tr(name, kr),
-            era=era + " era",
-            uniques=[
-                comment(
-                    "Choose one law per branch. Replacing a law costs culture and adds 5 unrest.",
-                    "분야당 법률 하나를 유지합니다. 개정 시 이전 법률이 사라지고 문화 소모와 불만 5가 발생합니다.",
-                )
-            ],
-            policies=policies,
-            priorities={
-                x: 1
-                for x in [
-                    "Neutral",
-                    "Cultural",
-                    "Diplomatic",
-                    "Domination",
-                    "Scientific",
-                    "Economic",
-                ]
-            },
-        )
+    key = name + " Statute"
+    stock(key, kr + " 법률 번호")
+    era_id = ["Ancient", "Classical", "Medieval", "Renaissance", "Industrial"].index(
+        era
     )
+    branches.append((tr(name, kr), key, era_id, options))
+    for i, (title, label, stats) in enumerate(options, 1):
+        law_ids[tr(title, label)] = (key, i)
+        effects(between(key, i, i), **stats)
 
 
 branch(
@@ -265,7 +233,7 @@ branch(
         ("Mass Mobilization", "총동원령", dict(Production=9, growth=-7)),
     ],
 )
-save("Policies", branches)
+save("Policies", [])
 # Base volumes, fixed prices and industrial inputs per plant.
 labels = "식료품 목재 산업철 공구 산업탄 강재 의류 가구".split()
 weights = [10, 15, 20, 40, 25, 60, 25, 45]
@@ -574,7 +542,29 @@ metric(
 house = [pop, "0", "0", "0", "0", "0", f"floor({pop}/2)", f"floor({pop}/3)"]
 for j, n in enumerate([5, 0, 6, 8, 0, 4, 8, 6, 5, 10], 8):
     house.append(f"floor({pop}/{n})*{techflag(tech[j])}" if n else "0")
-house[12] = "[Wartime]*ceil(" + pop + "/5)*" + techflag("Rifling")
+# Wartime logistics. Ground, armor, naval and air units use different supplies.
+arms = [
+    ("Ground", "육군", ["Gunpowder", "Ranged Gunpowder", "Siege"], 12, 3, 10),
+    ("Armor", "기갑", ["Armored"], 11, 2, 15),
+    (
+        "Fleet",
+        "해군",
+        ["Melee Water", "Ranged Water", "Aircraft Carrier", "Submarine"],
+        5,
+        3,
+        12,
+    ),
+    ("Air", "공군", ["Fighter", "Bomber", "Helicopter"], 16, 2, 15),
+]
+for key, kr, types, j, per, penalty in arms:
+    count = "+".join(f"[[{unit}] Units]" for unit in types)
+    orders = key + " Requisitions"
+    metric(
+        orders,
+        kr + " 군수 주문",
+        f"[Wartime]*{techflag(tech[j])}*ceil(({count})/{per})",
+    )
+    house[j] += f"+[{orders}]"
 base = ["0"] * len(goods)
 base[1] = b("Workshop")
 base[2] = b("Factory")
@@ -642,20 +632,34 @@ effects(
     high("Computing Equipment Supply", 0) + " " + low("Computing Equipment Price", 101),
     Science=5,
 )
+for key, kr, types, j, per, penalty in arms:
+    x = goods[j]
+    available = f"[{supply(x)}]" + ("+[Supply Reserve]" if j == 12 else "")
+    flag = key + " Deficit"
+    metric(
+        flag,
+        kr + " 보급 부족",
+        f"min([{key} Requisitions],max(0,[{demand(x)}]-({available})))",
+        True,
+    )
+    resources[-1]["uniques"].append(
+        comment(
+            f"During war each group of {per} needs 1 {x}. A shortage reduces strength by {penalty} percent.",
+            f"전시 {per}기당 {labels[j]} 1 필요. 부족 시 해당 병과 전투력 {penalty}% 감소.",
+        )
+    )
+    for unit in types:
+        rules.append(
+            f"[-{penalty}]% Strength <for [{unit}] units> <when at war> "
+            + high(flag, 0)
+        )
 metric(
     "Supply Reserve",
     "군수 비축량",
     "max(0,min(100,[Supply Reserve]+[Ammunition Supply]-[Ammunition Demand]))",
     True,
 )
-effects(
-    high("Wartime", 0)
-    + " "
-    + low("Supply Reserve", 1)
-    + " "
-    + high("Ammunition Price", 100),
-    Production=-8,
-)
+effects(high("Wartime", 0) + " " + high("Ground Deficit", 0), Production=-8)
 effects(high("War Fatigue", 59), growth=-10, Culture=-5)
 for name, kr in [
     ("Depression Turns", "공황 잔여 턴"),
@@ -687,10 +691,110 @@ setval(
     f"max(1,min(100,{initial}+max(-3,min(3,[Target Standard of Living]-{initial}))))",
     True,
 )
-resources[-1]["uniques"][-1] = comment(
-    "Living standards move by up to 3 each turn. Basic shortages limit the target. Below 40 growth slows. At 60 or higher growth accelerates.",
-    "매 턴 최대 3씩 변합니다. 생필품 부족은 목표치를 제한합니다. 40 미만은 성장 둔화, 60 이상은 성장 가속입니다.",
+resources[-1]["uniques"] += [
+    comment(
+        "Living standards move by up to 3 each turn. Basic shortages limit the target. Below 40 growth slows. At 60 or higher growth accelerates.",
+        "매 턴 최대 3씩 변합니다. 생필품 부족은 목표치를 제한합니다. 40 미만은 성장 둔화, 60 이상은 성장 가속입니다.",
+    )
+]
+# A separate dashboard is optional. Population shares add up exactly, even in tiny empires.
+buildings.append(
+    dict(
+        name=tr("Household Census", "인구 조사국"),
+        cost=45,
+        requiredTech="Writing",
+        culture=1,
+        uniques=[
+            comment(
+                "Displays population and living standards for three income groups. Sell all census offices to hide the six indicators.",
+                "세 계층의 인구와 생활 수준을 표시합니다. 조사국을 모두 매각하면 여섯 지표가 숨겨집니다.",
+            )
+        ],
+    )
 )
+
+
+def census(key, kr, expr):
+    metric(key, kr, expr, True)
+    resources[-1]["uniques"][-1] = "Not shown on world screen " + low(
+        "[Household Census] Buildings", 1
+    )
+
+
+census(
+    "Upper Households",
+    "상류층 인구",
+    f"min(floor({pop}/8),{b('Bank')}+{b('Stock Exchange')})",
+)
+census(
+    "Middle Households",
+    "중산층 인구",
+    f"min(floor({pop}/2),floor({pop}/6)+{b('Market')}+{b('University')}+{b('Workshop')})",
+)
+census(
+    "Working Households", "하류층 인구", pop + "-[Middle Households]-[Upper Households]"
+)
+for group, label, term in [
+    (
+        "Working",
+        "하류층",
+        f"floor((100-[Foodstuffs Price])/6)-2*[Displaced Workers]+5*{law('Poor Relief')}+5*{law('Universal Welfare')}",
+    ),
+    (
+        "Middle",
+        "중산층",
+        f"floor((200-[Clothing Price]-[Furniture Price])/12)+3*{law('Public Schools Act')}",
+    ),
+    (
+        "Upper",
+        "상류층",
+        f"5+min(10,floor([Private Capital]/20))-5*{law('Graduated Income Tax')}-10*{yes('[Depression Turns]')}",
+    ),
+]:
+    census(
+        group + " Living Standards",
+        label + " 생활 수준",
+        f"min(1,[{group} Households])*max(1,min(100,[Standard of Living]+{term}))",
+    )
+effects(high("Middle Living Standards", 69), Science=3)
+effects(high("Upper Living Standards", 79), Gold=3)
+for group, term, en, kr in [
+    (
+        "Working",
+        "하류층",
+        "Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn.",
+        "식료품 가격과 실직에 민감합니다. 30 미만이면 매 턴 불만 변동에 +2가 적용됩니다.",
+    ),
+    (
+        "Middle",
+        "중산층",
+        "Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent.",
+        "의류와 가구 시세, 공교육의 영향을 받습니다. 70 이상이면 과학이 3% 증가합니다.",
+    ),
+    (
+        "Upper",
+        "상류층",
+        "Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent.",
+        "민간 자본과 세금, 대공황의 영향을 받습니다. 80 이상이면 금이 3% 증가합니다.",
+    ),
+]:
+    resources[
+        next(
+            i
+            for i, r0 in enumerate(resources)
+            if r0["name"] == group + " Living Standards"
+        )
+    ]["uniques"].append(comment(en, kr))
+    buildings[-1].setdefault("civilopediaText", []).extend(
+        [
+            dict(
+                extraImage="ResourceIcons/" + group + " Living Standards",
+                imageSize=32,
+                centered=True,
+            ),
+            dict(text=tr(group + " households · " + en, term + " · " + kr)),
+        ]
+    )
 for lo, hi, values in [
     (1, 9, dict(growth=-50, Production=-20)),
     (10, 19, dict(growth=-30, Production=-10)),
@@ -727,10 +831,12 @@ setval(
     f"min(999,[Private Capital]+floor(({invest})*(4-3*{yes('[Depression Turns]')})/4))",
     True,
 )
-resources[-1]["uniques"][-1] = comment(
-    "Market +1, Bank +2, Stock Exchange +3. Living standards of 70 or higher, laissez faire and public banking each add 1. Depression cuts inflows by 75%.",
-    "시장 1, 은행 2, 증권 거래소 3. 생활 수준 70 이상, 자유방임주의, 공영 은행은 각각 1 추가. 공황 시 적립량 75% 감소.",
-)
+resources[-1]["uniques"] += [
+    comment(
+        "Market +1, Bank +2, Stock Exchange +3. Living standards of 70 or higher, laissez faire and public banking each add 1. Depression cuts inflows by 75%.",
+        "시장 1, 은행 2, 증권 거래소 3. 생활 수준 70 이상, 자유방임주의, 공영 은행은 각각 1 추가. 공황 시 적립량 75% 감소.",
+    )
+]
 # Value added uses domestic output before trade. Intermediate use cannot exceed supply.
 terms = []
 for j, x in enumerate(goods):
@@ -748,8 +854,8 @@ resources[-1]["uniques"] = [
     "Stockpiled",
     "Cannot be traded",
     comment(
-        "Domestic output at fixed prices less available intermediate inputs. Reach 10000 to win when Economic victory is enabled.",
-        "고정 가격 기준 국내 생산에서 공급 가능한 중간재 사용액을 뺍니다. 경제 승리 활성화 시 10000에 도달하면 승리합니다.",
+        "Domestic output at fixed prices less available intermediate inputs. Reach 10000 with living standards of 70 or higher to win when Economic victory is enabled.",
+        "고정 가격 기준 국내 생산에서 공급 가능한 중간재 사용액을 뺍니다. 경제 승리 활성화 시 GDP 10000과 생활 수준 70을 동시에 달성하면 승리합니다.",
     ),
 ]
 metric(
@@ -779,7 +885,7 @@ metric("Market Age", "시장 운영 기간", "min(9999,[Market Age]+1)")
 metric(
     "Social Unrest",
     "사회 불만",
-    f"min(100,max(0,[Social Unrest]-2+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}))",
+    f"min(100,max(0,[Social Unrest]-2+2*{yes('30-[Working Living Standards]')}+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}))",
     True,
 )
 metric(
@@ -793,8 +899,14 @@ save(
     [
         dict(
             name=tr("Economic", "경제"),
-            victoryScreenHeader=tr("Reach 10000 real GDP", "실질 GDP 10000 달성"),
-            milestones=["Have at least [10000] [Real GDP]"],
+            victoryScreenHeader=tr(
+                "Reach 10000 real GDP and 70 living standards together",
+                "실질 GDP 10000과 생활 수준 70 동시 달성",
+            ),
+            milestones=[
+                "Have at least [10000] [Real GDP]",
+                "Have at least [70] [Standard of Living]",
+            ],
             victoryString=tr(
                 "Your industries supply the world. You have won an economic victory!",
                 "당신의 산업이 세계를 공급합니다. 경제 승리를 거두었습니다!",
@@ -825,6 +937,13 @@ metric(
     "공황 위험",
     f"{techflag('Industrialization')}*{yes('1-[Crisis Immunity]')}*{yes('1-[Territory Shock]')}*max({yes('[Contraction]-2')},{yes('[Credit Stress]')}*{yes('36-[Business Confidence]')})",
 )
+metric("Default Grace", "파산 유예", "max(0,[Default Grace]-1)")
+metric(
+    "Insolvent Turns",
+    "지급 불능 기간",
+    f"min(20,([Insolvent Turns]+1)*{yes('-99-[Gold]')}*{yes('1-[Default Grace]')})",
+)
+metric("Fiscal Crisis", "파산 경보", f"{yes('[Insolvent Turns]-2')}")
 # Higher entries take priority over lower ones.
 routes = [
     (2, yes("[Demobilization]")),
@@ -839,7 +958,9 @@ routes = [
 metric(
     "Incident Roll",
     "사건 우선순위",
-    "max(" + ",".join(f"{i}*{cond}" for i, cond in routes) + ")",
+    "[Fiscal Crisis]+(1-[Fiscal Crisis])*max("
+    + ",".join(f"{i}*{cond}" for i, cond in routes)
+    + ")",
 )
 events = []
 
@@ -1209,82 +1330,8 @@ event(
         {"Demobilization": 0},
     ),
 )
+exec(Path(__file__).with_name("assembly.py").read_text(encoding="utf-8"))
 save("Events", events)
-# Reuse the mod's own artwork for related facilities and policy buttons.
-atlas = d.parent / "Ledger.atlas"
-lines = atlas.read_text().splitlines()[: 6 + 33 * 7]
-assert (
-    lines[6] == "ResourceIcons/Foodstuffs Price"
-    and lines[-7] == "BuildingIcons/Shared Logistics Network"
-)
-
-
-def alias(name, idx):
-    start = 6 + idx * 7
-    lines.extend([name] + lines[start + 1 : start + 7])
-
-
-for j, item in enumerate(extra):
-    idx = [1, 4, 0, 3, 2, 4, 5, 6, 3, 7][j]
-    alias("ResourceIcons/" + item[0] + " Price", 2 * idx)
-    alias("ResourceIcons/" + item[0] + " Trade Quota", 2 * idx + 1)
-    alias("BuildingIcons/" + item[2], [21, 22, 20, 23, 25, 28, 32, 29, 30, 31][j])
-for j, shop in enumerate(shops[:8]):
-    alias("BuildingIcons/" + shop + " Expansion", 20 + j)
-alias("BuildingIcons/Economic Observatory", 30)
-alias("VictoryTypeIcons/Economic", 18)
-for name, idx in [
-    ("Freight Terminal", 32),
-    ("Housing Trust", 29),
-    ("Research Fund", 31),
-]:
-    alias("BuildingIcons/" + name, idx)
-for row in resources:
-    name = row["name"]
-    if name in [
-        "Real GDP",
-        "GDP Index",
-        "Business Confidence",
-        "Speculation",
-        "Foreign Partners",
-        "Depression Turns",
-    ]:
-        alias("ResourceIcons/" + name, 18 if name != "Speculation" else 17)
-    if name in [
-        "Workforce",
-        "Labor Demand",
-        "Spare Labor",
-        "Staffing Ratio",
-        "Displaced Workers",
-        "Social Unrest",
-        "War Fatigue",
-        "Supply Reserve",
-    ]:
-        alias("ResourceIcons/" + name, 19 if name != "Supply Reserve" else 10)
-for row, indices in zip(
-    branches,
-    [
-        [20, 32, 28, 17, 25, 29],
-        [20, 30, 31],
-        [0, 17, 18],
-        [28, 25, 32],
-        [31, 18, 17],
-        [23, 19, 29],
-        [17, 20, 16],
-        [23, 30, 31],
-        [17, 29, 16],
-        [23, 19, 30],
-        [17, 28, 29],
-        [17, 20, 29],
-        [28, 23, 32],
-        [19, 28, 25],
-    ],
-    strict=True,
-):
-    alias("PolicyBranchIcons/" + row["name"], indices[0])
-    for item, idx in zip(row["policies"][:-1], indices, strict=True):
-        alias("PolicyIcons/" + item["name"], idx)
-atlas.write_text("\n".join(lines) + "\n")
 # Drop obsolete keys when regenerating, leaving vanilla strings untouched.
 content = json.dumps(
     [

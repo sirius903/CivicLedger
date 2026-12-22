@@ -39,10 +39,11 @@ def select(name, n=0):
 
 
 m = c.getVictoryManager()
-for n in [9999, 10000, 10001]:
+for n, sol in [(9999, 70), (10000, 69), (10000, 70), (10001, 71), (9999, 80)]:
     put("Real GDP", n)
-    print(n, m.getVictoryTypeAchieved())
-    assert (m.getVictoryTypeAchieved() == "Economic") == (n >= 10000)
+    put("Standard of Living", sol)
+    print(n, sol, m.getVictoryTypeAchieved())
+    assert (m.getVictoryTypeAchieved() == "Economic") == (n >= 10000 and sol >= 70)
 reset()
 put("Incident Roll", 5)
 turn()
@@ -81,6 +82,8 @@ assert value("Crisis Immunity") > 0
 print("PASS depression and recovery")
 reset()
 for row in json.loads((dev.parent / "jsons/Events.json").read_text()):
+    if row["name"] == "Sovereign Default":
+        break
     for i in range(len(row["choices"])):
         assert (
             g.getRuleset()
@@ -90,23 +93,57 @@ for row in json.loads((dev.parent / "jsons/Events.json").read_text()):
             .triggerChoice(c, None)
         )
         assert value("Event Delay") > 0
-print("PASS all choices")
+print("PASS original economic event choices")
 reset()
 c.getTech().addTechnology("Computers", False)
-manager = c.getPolicies()
-manager.setStoredCulture(999999)
-for row in json.loads((dev.parent / "jsons/Policies.json").read_text()):
-    names = [v["name"] for v in row["policies"][:-1]]
-    for name in [row["name"]] + names + [names[0]]:
-        policy = g.getRuleset().getPolicies().get(name)
-        assert manager.isAdoptable(policy, True), name
-        manager.adopt(policy, False)
-        if name == "Commercial Economy":
-            assert value("Social Unrest") == 5, value("Social Unrest")
-        if name in names:
-            assert set(manager.getAdoptedPolicies()) & set(names) == {name}
-    print("law", row["name"], manager.getCultureNeededForNextPolicy())
-print("PASS laws")
+
+
+def available(name):
+    return list(g.getRuleset().getEvents().get(name).getMatchingChoices(c.getState()))
+
+
+def choose(key):
+    name = alerts()[0]
+    choice = next(i for i in available(name) if i.getText() == key)
+    c.getPopupAlerts().clear()
+    assert choice.triggerChoice(c, None)
+
+
+put("Political Power", 30)
+turn()
+assert "Legislative Session" in alerts(), alerts()
+for name in ["Economy and Finance", "Tax Burden"]:
+    choose(name)
+before = c.getPolicies().getStoredCulture()
+power = value("Political Power")
+choose("Heavy Taxation")
+assert value("Tax Burden Statute") == 3
+assert (
+    c.getPolicies().getStoredCulture() == before
+    and value("Political Power") == power - 30
+)
+print("PASS parliament without culture", power, value("Political Power"))
+assert not any(x.getText() == "Light Taxation" for x in available("Vote on Tax Burden"))
+turn()
+print("tax target", value("Target Standard of Living"))
+put("Political Power", 120)
+put("Social Unrest", 0)
+assert next(
+    x for x in available("Vote on Tax Burden") if x.getText() == "Light Taxation"
+).triggerChoice(c, None)
+assert value("Social Unrest") == 5 and value("Tax Burden Statute") == 1
+total = 0
+for row in json.loads((dev.parent / "jsons/Events.json").read_text()):
+    if not row["name"].startswith("Vote on "):
+        continue
+    for i, option in enumerate(row["choices"][:-1:2], 1):
+        put("Political Power", 60)
+        policy = g.getRuleset().getEvents().get(row["name"]).getChoices()[(i - 1) * 2]
+        assert policy.triggerChoice(c, None)
+        assert value(row["name"][8:] + " Statute") == i
+        total += 1
+assert total == 45
+print("PASS 45 laws")
 reset()
 for row in json.loads((dev.parent / "jsons/Buildings.json").read_text())[13:]:
     if "requiredTech" in row:
@@ -184,10 +221,32 @@ reason = U("logic.civilization.diplomacy.DeclareWarReason")(
 )
 dm.declareWar(reason)
 c.getTech().addTechnology("Rifling", False)
+rifle = c.getUnits().addUnit("Musketman", city)
+assert rifle is not None
+
+
+def mods(unit):
+    seq = unit.getMatchingUniques(
+        U("models.ruleset.unique.UniqueType").Strength,
+        U("models.ruleset.unique.GameContext")(unit),
+        True,
+    ).iterator()
+    out = []
+    while seq.hasNext():
+        out.append(seq.next().getText())
+    return out
+
+
 put("Supply Reserve", 20)
 turn()
 print("war", value("Wartime"), value("War Fatigue"), value("Supply Reserve"))
 assert value("War Fatigue") > 0 and value("Supply Reserve") < 20
+assert value("Ground Requisitions") == 1
+put("Supply Reserve", 0)
+turn()
+assert value("Ground Deficit") == 1
+print("rifle", mods(rifle))
+assert any("Ground Deficit" in x for x in mods(rifle))
 put("War Fatigue", 35)
 dm.makePeace()
 turn()
@@ -215,17 +274,98 @@ for i in range(14):
 assert value("Prosperity") >= 1
 print("living", value("Standard of Living"), value("Prosperity"))
 reset()
-# Check AI replacement lock and measure household caps.
-other, dm = dip()
-other.getTech().addTechnology("Computers", False)
-pm = other.getPolicies()
-pm.setStoredCulture(9999)
-for name in ["Tax Burden", "Light Taxation"]:
-    policy = g.getRuleset().getPolicies().get(name)
-    assert pm.isAdoptable(policy, True)
-    pm.adopt(policy, False)
-assert not pm.isAdoptable(g.getRuleset().getPolicies().get("Heavy Taxation"), True)
 city.getPopulation().setPopulation(40)
 turn()
 assert value("Target Standard of Living") <= 20
-print("PASS AI lock and food cap")
+assert sum(value(gp + " Households") for gp in ["Working", "Middle", "Upper"]) == value(
+    "Domestic Population"
+)
+print("PASS households and food cap")
+reset()
+for _ in range(4):
+    c.addGold(-170 - c.getGold())
+    turn()
+print("default", alerts(), value("Insolvent Turns"))
+assert "Sovereign Default" in alerts()
+choose("Close all Tool Workshop sites")
+assert not city.getCityConstructions().isBuilt("Tool Workshop")
+assert value("Default Grace") == 30
+reset()
+start = city.getPopulation().getPopulation()
+next(
+    i for i in available("Sovereign Default") if i.getText() == "Emergency austerity"
+).triggerChoice(c, None)
+assert city.getPopulation().getPopulation() == start - 1
+print("PASS default, closure and population loss")
+
+reset()
+other, dm = dip()
+dm.declareWar(reason)
+c.getTech().addTechnology("Electronics", False)
+c.getTech().addTechnology("Industrialization", False)
+armor = c.getUnits().addUnit("Tank", city)
+air = c.getUnits().addUnit("Fighter", city)
+ship = c.getUnits().addUnit("Destroyer", city)
+city.getCityConstructions().removeBuilding("Steel Mill")
+turn()
+print(
+    "military",
+    [
+        (x, value(x + " Requisitions"), value(x + " Deficit"))
+        for x in ["Ground", "Armor", "Fleet", "Air"]
+    ],
+)
+for key, unit in [("Armor", armor), ("Air", air), ("Fleet", ship)]:
+    if unit is None:
+        print("No valid spawn for", key)
+        continue
+    assert value(key + " Requisitions") > 0
+    if value(key + " Deficit") > 0:
+        assert any(key + " Deficit" in x for x in mods(unit)), mods(unit)
+    assert not any("Ground Deficit" in x for x in mods(unit))
+print("PASS military")
+reset()
+other, dm = dip()
+other.getTech().addTechnology("Computers", False)
+for _ in range(25):
+    turn()
+statutes = [
+    x.getName()
+    for x in g.getRuleset().getTileResources().values()
+    if x.getName().endswith(" Statute")
+]
+print(
+    "AI laws",
+    [(n, other.getResourceAmount(n)) for n in statutes if other.getResourceAmount(n)],
+)
+print("AI PP", other.getResourceAmount("Political Power"))
+assert any(other.getResourceAmount(n) for n in statutes)
+
+# Optional world screen indicators come and go together.
+reset()
+hide = U("models.ruleset.unique.UniqueType").NotShownOnWorldScreen
+counters = [
+    group + " " + tag
+    for group in ("Working", "Middle", "Upper")
+    for tag in ("Households", "Living Standards")
+]
+
+
+def visible(key):
+    return not g.getRuleset().getTileResources().get(key).hasUnique(hide, c.getState())
+
+
+assert not any(map(visible, counters))
+city.getCityConstructions().addBuilding("Household Census")
+assert all(map(visible, counters))
+city.getCityConstructions().removeBuilding("Household Census")
+assert not any(map(visible, counters))
+assert not visible("Political Power")
+c.getTech().addTechnology("Computers", False)
+city.getCityConstructions().addBuilding("Legislative Hall")
+turn()
+assert value("Political Power") == 3 and visible("Political Power")
+put("Political Power", 119)
+turn()
+assert value("Political Power") == 120
+print("PASS census display toggles, political power visibility, income and cap")

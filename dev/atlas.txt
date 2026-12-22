@@ -1,0 +1,163 @@
+base0|keep|ResourceIcons/Foodstuffs Price
+base1|keep|ResourceIcons/Foodstuffs Trade Quota
+base2|keep|ResourceIcons/Timber Price
+base3|keep|ResourceIcons/Timber Trade Quota
+base4|keep|ResourceIcons/Industrial Iron Price
+base5|keep|ResourceIcons/Industrial Iron Trade Quota
+base6|keep|ResourceIcons/Tools Price
+base7|keep|ResourceIcons/Tools Trade Quota
+base8|keep|ResourceIcons/Industrial Coal Price
+base9|keep|ResourceIcons/Industrial Coal Trade Quota
+base10|keep|ResourceIcons/Steel Price
+base11|keep|ResourceIcons/Steel Trade Quota
+base12|keep|ResourceIcons/Clothing Price
+base13|keep|ResourceIcons/Clothing Trade Quota
+base14|keep|ResourceIcons/Furniture Price
+base15|keep|ResourceIcons/Furniture Trade Quota
+0-0|std|ResourceIcons/Paper Goods Price
+0-0|trade|ResourceIcons/Paper Goods Trade Quota
+0-1|std|ResourceIcons/Industrial Chemicals Price
+0-1|trade|ResourceIcons/Industrial Chemicals Trade Quota
+0-2|std|ResourceIcons/Farm Fertilizer Price
+0-2|trade|ResourceIcons/Farm Fertilizer Trade Quota
+0-3|std|ResourceIcons/Machinery Parts Price
+0-3|trade|ResourceIcons/Machinery Parts Trade Quota
+0-4|std|ResourceIcons/Ammunition Price
+0-4|trade|ResourceIcons/Ammunition Trade Quota
+0-5|std|ResourceIcons/Electric Power Price
+0-5|trade|ResourceIcons/Electric Power Trade Quota
+0-6|std|ResourceIcons/Motor Vehicles Price
+0-6|trade|ResourceIcons/Motor Vehicles Trade Quota
+0-7|std|ResourceIcons/Medical Supplies Price
+0-7|trade|ResourceIcons/Medical Supplies Trade Quota
+0-8|std|ResourceIcons/Consumer Electronics Price
+0-8|trade|ResourceIcons/Consumer Electronics Trade Quota
+0-9|std|ResourceIcons/Computing Equipment Price
+0-9|trade|ResourceIcons/Computing Equipment Trade Quota
+base16|keep|ResourceIcons/Standard of Living
+base17|keep|ResourceIcons/Private Capital
+base19|keep|ResourceIcons/Labor Shortage
+1-0|std|ResourceIcons/War Fatigue
+1-1|std|ResourceIcons/Labor Demand
+1-2|std|ResourceIcons/Workforce
+1-3|std|ResourceIcons/Spare Labor
+1-4|std|ResourceIcons/Displaced Workers
+1-5|std|ResourceIcons/Staffing Ratio
+1-6|std|ResourceIcons/Foreign Partners
+1-7|std|ResourceIcons/Supply Reserve
+1-8|std|ResourceIcons/Depression Turns
+1-9|std|ResourceIcons/Real GDP
+1-10|std|ResourceIcons/GDP Index
+1-11|std|ResourceIcons/Business Confidence
+1-12|std|ResourceIcons/Social Unrest
+1-13|std|ResourceIcons/Speculation
+1-14|std|ResourceIcons/Political Power
+1-15|std|ResourceIcons/Working Households
+1-16|std|ResourceIcons/Middle Households
+1-17|std|ResourceIcons/Upper Households
+1-18|std|ResourceIcons/Working Living Standards
+1-19|std|ResourceIcons/Middle Living Standards
+1-20|std|ResourceIcons/Upper Living Standards
+1-21|std|ResourceIcons/Ground Deficit
+1-22|std|ResourceIcons/Armor Deficit
+1-23|std|ResourceIcons/Fleet Deficit
+1-24|std|ResourceIcons/Air Deficit
+base20|keep|BuildingIcons/Food Cooperative
+base21|keep|BuildingIcons/Logging Cooperative
+base22|keep|BuildingIcons/Iron Foundry
+base23|keep|BuildingIcons/Tool Workshop
+base24|keep|BuildingIcons/Coal Mining Cooperative
+base25|keep|BuildingIcons/Steel Mill
+base26|keep|BuildingIcons/Textile Workshop
+base27|keep|BuildingIcons/Furniture Workshop
+base28|keep|BuildingIcons/Shared Industrial Facilities
+base29|keep|BuildingIcons/Consumer Cooperative
+base30|keep|BuildingIcons/Market Price Board
+base31|keep|BuildingIcons/Investment Office
+base32|keep|BuildingIcons/Shared Logistics Network
+0-10|std|BuildingIcons/Paper Mill
+0-11|std|BuildingIcons/Chemical Works
+0-12|std|BuildingIcons/Fertilizer Works
+0-13|std|BuildingIcons/Machine Works
+0-14|std|BuildingIcons/Munitions Works
+0-15|std|BuildingIcons/Power Station
+0-16|std|BuildingIcons/Motor Works
+0-17|std|BuildingIcons/Medical Laboratory
+0-18|std|BuildingIcons/Electronics Plant
+0-19|std|BuildingIcons/Computer Plant
+0-20|std|BuildingIcons/Economic Observatory
+0-21|std|BuildingIcons/Freight Terminal
+0-22|std|BuildingIcons/Housing Trust
+0-23|std|BuildingIcons/Research Fund
+base20|expand|BuildingIcons/Food Cooperative Expansion
+base21|expand|BuildingIcons/Logging Cooperative Expansion
+base22|expand|BuildingIcons/Iron Foundry Expansion
+base23|expand|BuildingIcons/Tool Workshop Expansion
+base24|expand|BuildingIcons/Coal Mining Cooperative Expansion
+base25|expand|BuildingIcons/Steel Mill Expansion
+base26|expand|BuildingIcons/Textile Workshop Expansion
+base27|expand|BuildingIcons/Furniture Workshop Expansion
+0-27|std|BuildingIcons/Household Census
+0-25|std|BuildingIcons/Legislative Hall
+0-24|white|VictoryTypeIcons/Economic
+3-15|white|DepartmentIcons/Economic Order
+2-0|white|LawIcons/Agrarian Economy
+2-1|white|LawIcons/Commercial Economy
+2-2|white|LawIcons/State Intervention
+2-3|white|LawIcons/Laissez Faire
+2-4|white|LawIcons/Central Planning
+2-5|white|LawIcons/Cooperative Economy
+3-16|white|DepartmentIcons/Revenue Code
+2-6|white|LawIcons/Land Levy
+2-7|white|LawIcons/Consumption Levy
+2-8|white|LawIcons/Graduated Income Tax
+3-17|white|DepartmentIcons/Tax Burden
+2-9|white|LawIcons/Light Taxation
+2-10|white|LawIcons/Moderate Taxation
+2-11|white|LawIcons/Heavy Taxation
+3-18|white|DepartmentIcons/Trade Law
+2-12|white|LawIcons/Closed Markets
+2-13|white|LawIcons/Protective Tariffs
+2-14|white|LawIcons/Open Markets
+3-19|white|DepartmentIcons/Banking Law
+2-15|white|LawIcons/Reserve Banking
+2-16|white|LawIcons/Credit Expansion
+2-17|white|LawIcons/Public Banking
+3-20|white|DepartmentIcons/Labor Code
+2-18|white|LawIcons/Factory Discipline
+2-19|white|LawIcons/Limited Hours
+2-20|white|LawIcons/Collective Bargaining
+3-21|white|DepartmentIcons/Social Insurance
+2-21|white|LawIcons/Private Charity
+2-22|white|LawIcons/Poor Relief
+2-23|white|LawIcons/Universal Welfare
+3-22|white|DepartmentIcons/School Law
+2-24|white|LawIcons/Apprenticeships
+2-25|white|LawIcons/Parish Schools
+2-26|white|LawIcons/Public Schools Act
+3-23|white|DepartmentIcons/Health Law
+2-27|white|LawIcons/Private Clinics
+2-28|white|LawIcons/Local Hospitals
+2-29|white|LawIcons/National Health Service
+3-24|white|DepartmentIcons/Child Labor Law
+3-0|white|LawIcons/Child Employment
+3-1|white|LawIcons/Restricted Child Labor
+3-2|white|LawIcons/Compulsory Schooling
+3-25|white|DepartmentIcons/Rights of Women
+3-3|white|LawIcons/Property Rights
+3-4|white|LawIcons/Equal Employment
+3-5|white|LawIcons/Equal Suffrage
+3-26|white|DepartmentIcons/Land Tenure
+3-6|white|LawIcons/Tenant Farming
+3-7|white|LawIcons/Smallholdings
+3-8|white|LawIcons/Land Reform
+3-27|white|DepartmentIcons/Migration Law
+3-9|white|LawIcons/Border Controls
+3-10|white|LawIcons/Skilled Migration
+3-11|white|LawIcons/Open Immigration
+3-28|white|DepartmentIcons/Mobilization Law
+3-12|white|LawIcons/Volunteer Service
+3-13|white|LawIcons/Reserve Duty
+3-14|white|LawIcons/Mass Mobilization
+0-29|white|LedgerEvents/Default
+0-26|white|LedgerEvents/Session

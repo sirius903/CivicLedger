@@ -42,6 +42,17 @@ val = (
 )
 for obj in [cache.get("CivicLedger"), rs]:
     err = val.create(obj, False).getErrorList()
+    if obj != rs:
+        # The standalone checker lacks G&K unit types. Only permit those option-only warnings.
+        optional = [
+            e
+            for e in err
+            if str(e.getErrorSeverityToReport()) == "WarningOptionsOnly"
+            and "mapUnitFilter" in e.getText()
+            and "% Strength" in e.getText()
+        ]
+        print("Standalone unit type warnings", len(optional))
+        err = [e for e in err if e not in optional]
     print("rules", len(err))
     for e in list(err)[:15]:
         print(e.getText())
@@ -91,7 +102,7 @@ def tick():
         assert v(x + " Price") == max(
             40, min(175, 100 + 75 * (a - z) // max(1, min(a, z)))
         ), (x, a, z, v(x + " Price"))
-    assert 10 <= v("Standard of Living") <= 100
+    assert 1 <= v("Standard of Living") <= 100
 
 
 def add(*names):

@@ -1,0 +1,92 @@
+"""Check the victory targets using real output and living costs on a controlled map."""
+
+import json
+from pathlib import Path
+
+dev = Path(__file__).parent
+exec((dev / "demo_test.py").read_text().split("def report")[0])
+buildings = json.loads((dev.parent / "jsons/Buildings.json").read_text())
+for row in buildings:
+    if "requiredTech" in row:
+        c.getTech().addTechnology(row["requiredTech"], False)
+sites = [city]
+for tile in sorted(
+    g.getTileMap().getValues(), key=lambda t: t.aerialDistanceTo(city.getCenterTile())
+):
+    if (
+        not tile.isLand()
+        or tile.getBaseTerrain() in ["Mountain", "Snow"]
+        or tile.getOwner() is not None
+    ):
+        continue
+    if min(tile.aerialDistanceTo(x.getCenterTile()) for x in sites) < 5:
+        continue
+    sites.append(c.addCity(tile.getPosition(), None))
+    if len(sites) == 6:
+        break
+for x in sites:
+    cc = x.getCityConstructions()
+    for name in ["Granary", "Market", "Bank", "Workshop"] + [
+        row["name"] for row in buildings if row["name"] != "Shared Logistics Network"
+    ]:
+        if not cc.isBuilt(name):
+            cc.addBuilding(name)
+v = c.getResourceAmount
+won = False
+for step, pop in enumerate((24, 18, 18, 18, 18)):
+    if step == 2:
+        for x in sites:
+            farms = 0
+            for tile in g.getTileMap().getValues():
+                if farms >= 3:
+                    break
+                if tile.getCity() != x:
+                    continue
+                if (
+                    tile.isCityCenter()
+                    or not tile.isLand()
+                    or tile.getBaseTerrain() in ("Mountain", "Snow")
+                ):
+                    continue
+                tile.setImprovement("Farm")
+
+                farms += 1
+    for _ in range(5):
+        for x in sites:
+            x.getPopulation().setPopulation(pop)
+            x.getPopulation().setFoodStored(40)
+        for tile in g.getTileMap().getValues():
+            if (
+                tile.getOwner() == c
+                and tile.getImprovement() == "Farm"
+                and not tile.isCityCenter()
+            ):
+                tile.getCity().workTile(tile)
+        g.nextTurn(None, False)
+    print(
+        len(sites),
+        pop,
+        [
+            (n, v(n))
+            for n in [
+                "Domestic Population",
+                "Staffing Ratio",
+                "Foodstuffs Supply",
+                "Foodstuffs Price",
+                "Clothing Price",
+                "Furniture Price",
+                "Real GDP",
+                "Target Standard of Living",
+                "Standard of Living",
+            ]
+        ],
+        c.getVictoryManager().getVictoryTypeAchieved(),
+    )
+    if step < 2:
+        assert v("Real GDP") >= 10000 and v("Standard of Living") < 70
+        assert c.getVictoryManager().getVictoryTypeAchieved() is None
+    if c.getVictoryManager().getVictoryTypeAchieved() == "Economic":
+        assert v("Real GDP") >= 10000 and v("Standard of Living") >= 70
+        won = True
+assert won
+print("PASS production and living standards without editing either indicator")
