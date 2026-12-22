@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Economic",
+    "victoryScreenHeader": "Reach 10000 real GDP and 70 living standards together",
+    "milestones": [
+      "Have at least [10000] [Real GDP]",
+      "Have at least [70] [Standard of Living]"
+    ],
+    "victoryString": "Your industries supply the world. You have won an economic victory!",
+    "defeatString": "Another economy has reached the production target."
+  }
+]

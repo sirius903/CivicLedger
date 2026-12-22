@@ -248,7 +248,7 @@
     ],
     "civilopediaText": [
       {
-        "text": "The heart shows living standards, the coins show private capital and the rising graph shows industrial value added."
+        "text": "The heart shows living standards, the coins show private capital and the graph shows real GDP."
       },
       {
         "text": "Bread, logs, ore, tools, coal, ingots, a shirt and a chair mark the eight prices. Two arrows below an icon mark a trade quota."
@@ -280,6 +280,347 @@
     "uniques": [
       "Unbuildable",
       "Comment [Only the Investment Office can build this network. Adds 2 foodstuffs and 2 timber to domestic supply.]"
+    ]
+  },
+  {
+    "name": "Paper Mill",
+    "requiredTech": "Education",
+    "cost": 155,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Timber and 2 labor. Supplies up to 4 Paper Goods.]",
+      "Provides [1] [Paper Goods Trade Quota]",
+      "[+2 Gold] <when number of [Paper Goods Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Paper Goods Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Chemical Works",
+    "requiredTech": "Chemistry",
+    "cost": 160,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Industrial Coal and 2 labor. Supplies up to 4 Industrial Chemicals.]",
+      "Provides [1] [Industrial Chemicals Trade Quota]",
+      "[+2 Gold] <when number of [Industrial Chemicals Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Industrial Chemicals Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Fertilizer Works",
+    "requiredTech": "Fertilizer",
+    "cost": 165,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Industrial Chemicals and 2 labor. Supplies up to 4 Farm Fertilizer.]",
+      "Provides [1] [Farm Fertilizer Trade Quota]",
+      "[+2 Gold] <when number of [Farm Fertilizer Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Farm Fertilizer Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Machine Works",
+    "requiredTech": "Industrialization",
+    "cost": 170,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Steel, 1 Tools and 2 labor. Supplies up to 4 Machinery Parts.]",
+      "Provides [1] [Machinery Parts Trade Quota]",
+      "[+2 Gold] <when number of [Machinery Parts Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Machinery Parts Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Munitions Works",
+    "requiredTech": "Rifling",
+    "cost": 175,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Steel, 1 Industrial Chemicals and 2 labor. Supplies up to 4 Ammunition.]",
+      "Provides [1] [Ammunition Trade Quota]",
+      "[+2 Gold] <when number of [Ammunition Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Ammunition Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Power Station",
+    "requiredTech": "Electricity",
+    "cost": 180,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 2 Industrial Coal and 2 labor. Supplies up to 6 Electric Power.]",
+      "Provides [1] [Electric Power Trade Quota]",
+      "[+2 Gold] <when number of [Electric Power Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Electric Power Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Motor Works",
+    "requiredTech": "Combustion",
+    "cost": 185,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Machinery Parts, 1 Steel and 2 labor. Supplies up to 4 Motor Vehicles.]",
+      "Provides [1] [Motor Vehicles Trade Quota]",
+      "[+2 Gold] <when number of [Motor Vehicles Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Motor Vehicles Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Medical Laboratory",
+    "requiredTech": "Pharmaceuticals",
+    "cost": 190,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Industrial Chemicals, 1 Paper Goods and 2 labor. Supplies up to 4 Medical Supplies.]",
+      "Provides [1] [Medical Supplies Trade Quota]",
+      "[+2 Gold] <when number of [Medical Supplies Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Medical Supplies Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Paper Goods Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Electronics Plant",
+    "requiredTech": "Electronics",
+    "cost": 195,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 2 Electric Power, 1 Machinery Parts and 2 labor. Supplies up to 4 Consumer Electronics.]",
+      "Provides [1] [Consumer Electronics Trade Quota]",
+      "[+2 Gold] <when number of [Consumer Electronics Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Consumer Electronics Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Computer Plant",
+    "requiredTech": "Computers",
+    "cost": 200,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Consumer Electronics, 1 Electric Power and 2 labor. Supplies up to 3 Computing Equipment.]",
+      "Provides [1] [Computing Equipment Trade Quota]",
+      "[+2 Gold] <when number of [Computing Equipment Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Computing Equipment Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Consumer Electronics Price] is more than [149]> <hidden from users>",
+      "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>"
+    ]
+  },
+  {
+    "name": "Economic Observatory",
+    "cost": 60,
+    "requiredTech": "Currency",
+    "gold": 1,
+    "uniques": [
+      "Comment [Shows labor, confidence, unrest, war reserves and advanced prices. Sell all observatories to hide them.]"
+    ]
+  },
+  {
+    "name": "Freight Terminal",
+    "cost": 140,
+    "requiredTech": "Railroads",
+    "production": 2,
+    "uniques": [
+      "Costs [40] [Private Capital]",
+      "Comment [Adds 2 labor and 1 timber per turn.]"
+    ]
+  },
+  {
+    "name": "Housing Trust",
+    "cost": 90,
+    "requiredTech": "Banking",
+    "food": 1,
+    "uniques": [
+      "Costs [20] [Private Capital]",
+      "Comment [Raises the national living target by 2 per building, up to 8.]"
+    ]
+  },
+  {
+    "name": "Research Fund",
+    "cost": 200,
+    "requiredTech": "Computers",
+    "science": 2,
+    "uniques": [
+      "Costs [50] [Private Capital]",
+      "[+4 Science] <when number of [Computing Equipment Supply] is more than [0]> <hidden from users>",
+      "Comment [Adds 4 more Science if computers are available.]"
+    ]
+  },
+  {
+    "name": "Food Cooperative Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Food Cooperative",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Logging Cooperative Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Logging Cooperative",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Iron Foundry Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Iron Foundry",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Tool Workshop Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Tool Workshop",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Coal Mining Cooperative Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Coal Mining Cooperative",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Steel Mill Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Steel Mill",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Textile Workshop Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Textile Workshop",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Furniture Workshop Expansion",
+    "requiredTech": "Industrialization",
+    "requiredBuilding": "Furniture Workshop",
+    "cost": 135,
+    "maintenance": 1,
+    "production": 1,
+    "uniques": [
+      "Costs [25] [Private Capital]",
+      "Comment [Adds a second production line with the same labor and input needs. No extra trade quota.]"
+    ]
+  },
+  {
+    "name": "Household Census",
+    "cost": 45,
+    "requiredTech": "Writing",
+    "culture": 1,
+    "uniques": [
+      "Comment [Displays population and living standards for three income groups. Sell all census offices to hide the six indicators.]"
+    ],
+    "civilopediaText": [
+      {
+        "extraImage": "ResourceIcons/Working Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Working households · Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn."
+      },
+      {
+        "extraImage": "ResourceIcons/Middle Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Middle households · Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent."
+      },
+      {
+        "extraImage": "ResourceIcons/Upper Living Standards",
+        "imageSize": 32,
+        "centered": true
+      },
+      {
+        "text": "Upper households · Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent."
+      }
+    ]
+  },
+  {
+    "name": "Legislative Hall",
+    "cost": 90,
+    "requiredTech": "Philosophy",
+    "culture": 1,
+    "uniques": [
+      "Comment [Adds 1 Political Power per turn nationwide. Multiple halls do not stack.]"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Parliament opens from the Classical era with at least 30 Political Power. Enact one law per session. Replacing a law adds 5 unrest. Sessions are separated by at least 10 turns."
+      }
     ]
   }
 ]

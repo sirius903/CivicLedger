@@ -1,16 +1,67 @@
+Unciv 5.0.8 headless | fixed population through turn 63. AI outcomes vary. No Android rendering in this test.
+Korean and English OK
+Standalone unit type warnings 11
 rules 0
 rules 0
-test shortage {Domestic Population=7, Foodstuffs Demand=7, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=3, Timber Supply=1, Clothing Supply=1, Foodstuffs Price=175, Timber Price=40, Industrial Iron Price=100, Tools Price=100, Industrial Coal Price=100, Steel Price=100, Clothing Price=175, Furniture Price=175, Target Standard of Living=10, Standard of Living=45, Industrial Value Added=7}
-test partial {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=8, Timber Supply=1, Clothing Supply=2, Foodstuffs Price=75, Timber Price=175, Industrial Iron Price=175, Tools Price=175, Industrial Coal Price=175, Steel Price=40, Clothing Price=137, Furniture Price=175, Target Standard of Living=47, Standard of Living=47, Timber Demand=2, Industrial Iron Demand=2, Tools Demand=1, Industrial Coal Demand=2, Steel Supply=1, Furniture Supply=1, Private Capital=1}
-test full {Domestic Population=6, Foodstuffs Demand=6, Clothing Demand=3, Furniture Demand=2, Foodstuffs Supply=10, Timber Supply=5, Clothing Supply=6, Foodstuffs Price=50, Timber Price=50, Industrial Iron Price=100, Tools Price=62, Industrial Coal Price=40, Steel Price=40, Clothing Price=40, Furniture Price=40, Target Standard of Living=90, Standard of Living=50, Timber Demand=3, Industrial Iron Demand=3, Tools Demand=2, Industrial Coal Demand=2, Steel Supply=4, Furniture Supply=4, Private Capital=4, Industrial Iron Supply=3, Tools Supply=3, Industrial Coal Supply=4, Labor Shortage=1, Industrial Value Added=13}
-test save and turns 15 46
-test investment 46 26 Consumer Cooperative
+test save and turns 15 44
+test investment 44 24 Consumer Cooperative
 test trade offers 8
 test trade 3 1 1
 test end 61 4 0
-test auto 210 154 True
+test auto 208 152 True
 test dashboard OK
 test labor 7 -1.0
-PASS 204 AI 10 51
+PASS 204 AI 9 55
 Korea cities 0 population 8 facilities [('Foodstuffs', 0), ('Timber', 0), ('Industrial Iron', 0), ('Tools', 0), ('Industrial Coal', 0), ('Steel', 0), ('Clothing', 0), ('Furniture', 0)]
-Rome cities 10 population 144 facilities [('Foodstuffs', 10), ('Timber', 10), ('Industrial Iron', 8), ('Tools', 7), ('Industrial Coal', 7), ('Steel', 0), ('Clothing', 10), ('Furniture', 7)]
+Rome cities 9 population 158 facilities [('Foodstuffs', 9), ('Timber', 9), ('Industrial Iron', 9), ('Tools', 8), ('Industrial Coal', 6), ('Steel', 7), ('Clothing', 9), ('Furniture', 7)]
+Demo | furniture demand, supply, price, coal, steel
+3 [2, 4, 40, 4, 4]
+4 [2, 1, 175, 1, 2]
+Scenario checks
+Loaded 3 rulesets in 350ms
+[]
+Standalone unit type warnings 11
+rules 0
+rules 0
+9999 70 None
+10000 69 None
+10000 70 Economic
+10001 71 Economic
+9999 80 None
+alerts ['Speculative Boom']
+next 11 4
+PASS credit chain
+shock 790 1 0 []
+shock 790 2 0 []
+shock 790 3 9 []
+shock 790 4 9 ['Great Depression']
+PASS depression and recovery
+PASS original economic event choices
+PASS parliament without culture 32 2
+tax target 92
+PASS 45 laws
+late 2515 6 1 4
+PASS late game
+foreign market [('Tools', 62, 0, 0), ('Foodstuffs', 57, 1, 3), ('Clothing', 40, 0, 1), ('Steel', 40, 0, 0)]
+foreign 1 62
+war 1 3 19
+rifle ['[-10]% Strength <for [Gunpowder] units> <when at war> <when number of [Ground Deficit] is more than [0]>']
+PASS demobilization
+lost jobs 2
+PASS territory shock
+living 87 3
+PASS households and food cap
+default ['Sovereign Default'] 4
+PASS default, closure and population loss
+military [('Ground', 0, 0), ('Armor', 1, 1), ('Fleet', 1, 1), ('Air', 1, 1)]
+PASS military
+AI laws [('Social Insurance Statute', 1)]
+AI PP 20
+PASS census display toggles, political power visibility, income and cap
+Controlled 6-city industrial economy. Stockpile indicators are calculated by Unciv. Farms added after the second measurement.
+6 24 [('Domestic Population', 144), ('Staffing Ratio', 113), ('Foodstuffs Supply', 90), ('Foodstuffs Price', 145), ('Clothing Price', 115), ('Furniture Price', 100), ('Real GDP', 16510), ('Target Standard of Living', 35), ('Standard of Living', 35)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 86), ('Foodstuffs Price', 119), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14030), ('Target Standard of Living', 68), ('Standard of Living', 50)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 118), ('Foodstuffs Price', 93), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14350), ('Target Standard of Living', 79), ('Standard of Living', 65)] None
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 114), ('Foodstuffs Price', 95), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14310), ('Target Standard of Living', 78), ('Standard of Living', 78)] Economic
+6 18 [('Domestic Population', 108), ('Staffing Ratio', 86), ('Foodstuffs Supply', 100), ('Foodstuffs Price', 106), ('Clothing Price', 98), ('Furniture Price', 85), ('Real GDP', 14170), ('Target Standard of Living', 74), ('Standard of Living', 74)] Economic
+PASS production and living standards without editing either indicator

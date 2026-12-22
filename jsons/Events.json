@@ -1,0 +1,3073 @@
+[
+  {
+    "name": "Speculative Boom",
+    "presentation": "Alert",
+    "text": "Speculative Boom — Banks lend against rising land prices. More credit raises the risk of a crash.",
+    "choices": [
+      {
+        "text": "Limit credit",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [15] <hidden from users>",
+          "[-5]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Expand lending",
+        "uniques": [
+          "Set [Next Incident] to [11] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Speculation] to [95] <hidden from users>",
+          "[+15]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Asset Crash",
+    "presentation": "Alert",
+    "text": "Asset Crash — Property auctions fail. Uninsured depositors are lining up.",
+    "choices": [
+      {
+        "text": "Guarantee deposits",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Business Confidence] to [55] <hidden from users>",
+          "[-15]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Let banks fail",
+        "uniques": [
+          "Set [Next Incident] to [12] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Business Confidence] to [25] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bank Run",
+    "presentation": "Alert",
+    "text": "Bank Run — Without a rescue, industrial economies with low confidence face depression.",
+    "choices": [
+      {
+        "text": "Rescue banks",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Business Confidence] to [60] <hidden from users>",
+          "[-20]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Freeze accounts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [1] <hidden from users>",
+          "Set [Credit Stress] to [8] <hidden from users>",
+          "Set [Business Confidence] to [10] <hidden from users>",
+          "[-10]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Great Depression",
+    "presentation": "Alert",
+    "text": "Great Depression — Production −25%, Gold −30%, science and culture −10%, growth −20%, investment −75%. Responses change duration.",
+    "choices": [
+      {
+        "text": "Wait 15 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [15] <hidden from users>",
+          "Set [Depression Turns] to [15] <hidden from users>",
+          "Set [Crisis Immunity] to [45] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>"
+        ]
+      },
+      {
+        "text": "Public works for 10 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [10] <hidden from users>",
+          "Set [Depression Turns] to [10] <hidden from users>",
+          "Set [Crisis Immunity] to [40] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "[+15]% [Production] [in all cities] <for [10] turns>",
+          "[-15]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Bailout for 8 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Set [Depression Turns] to [8] <hidden from users>",
+          "Set [Crisis Immunity] to [38] <hidden from users>",
+          "Set [Business Confidence] to [50] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "[-25]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Relief for 12 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [12] <hidden from users>",
+          "Set [Depression Turns] to [12] <hidden from users>",
+          "Set [Crisis Immunity] to [42] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Social Unrest] to [0] <hidden from users>",
+          "[+20]% growth [in all cities] <for [12] turns>",
+          "[-8]% [Gold] [in all cities] <for [12] turns>"
+        ]
+      },
+      {
+        "text": "Restructure for 6 turns",
+        "uniques": [
+          "Set [Next Incident] to [13] <hidden from users>",
+          "Set [Event Delay] to [6] <hidden from users>",
+          "Set [Depression Turns] to [6] <hidden from users>",
+          "Set [Crisis Immunity] to [36] <hidden from users>",
+          "Set [Business Confidence] to [20] <hidden from users>",
+          "Set [Credit Stress] to [0] <hidden from users>",
+          "Set [Speculation] to [0] <hidden from users>",
+          "Set [Social Unrest] to [75] <hidden from users>",
+          "[-15]% [Production] [in all cities] <for [6] turns>",
+          "[-15]% [Culture] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Recovery Budget",
+    "presentation": "Alert",
+    "text": "Recovery Budget — Orders return. Choose who benefits first.",
+    "choices": [
+      {
+        "text": "Reopen factories",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [30] <hidden from users>",
+          "Set [Business Confidence] to [65] <hidden from users>",
+          "[+10]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Clear household debts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [30] <hidden from users>",
+          "Set [Social Unrest] to [5] <hidden from users>",
+          "[+12]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Harvest Failure",
+    "presentation": "Alert",
+    "text": "Harvest Failure — Food supply has stayed below three quarters of demand for five turns.",
+    "choices": [
+      {
+        "text": "Open relief kitchens",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Relief Turns] to [6] <hidden from users>",
+          "[-8]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Leave prices alone",
+        "uniques": [
+          "Set [Next Incident] to [21] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+4]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bread Riots",
+    "presentation": "Alert",
+    "text": "Bread Riots — Rationing can prevent famine. Repression risks a deeper crisis.",
+    "choices": [
+      {
+        "text": "Ration supplies",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [8] turns>",
+          "[+8]% growth [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Guard the granaries",
+        "uniques": [
+          "Set [Next Incident] to [22] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "Set [Social Unrest] to [65] <hidden from users>",
+          "[-10]% [Culture] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Famine",
+    "presentation": "Alert",
+    "text": "Famine — Families are leaving their homes in search of food.",
+    "choices": [
+      {
+        "text": "Fund mass relief",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Relief Turns] to [8] <hidden from users>",
+          "[-18]% [Gold] [in all cities] <for [8] turns>",
+          "[-5]% growth [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Protect the treasury",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[-35]% growth [in all cities] <for [10] turns>",
+          "[-10]% [Production] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Industrial Migration",
+    "presentation": "Alert",
+    "text": "Industrial Migration — Factories have lacked workers for six turns. Longer shifts risk a labor dispute.",
+    "choices": [
+      {
+        "text": "Fund worker housing",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+15]% growth [in all cities] <for [8] turns>",
+          "[-5]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Extend shifts",
+        "uniques": [
+          "Set [Next Incident] to [31] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+15]% [Production] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Union Petition",
+    "presentation": "Alert",
+    "text": "Union Petition — Workers demand shorter shifts. Rejecting the petition risks a strike.",
+    "choices": [
+      {
+        "text": "Negotiate",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [5] <hidden from users>",
+          "[-5]% [Production] [in all cities] <for [8] turns>",
+          "[+10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Reject the petition",
+        "uniques": [
+          "Set [Next Incident] to [32] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+5]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "National Strike",
+    "presentation": "Alert",
+    "text": "National Strike — Work has stopped. Decide how to reopen.",
+    "choices": [
+      {
+        "text": "Arbitrate wages",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% [Production] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Call in replacements",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [45] <hidden from users>",
+          "[-20]% [Production] [in all cities] <for [8] turns>",
+          "[-10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Factory Walkout",
+    "presentation": "Alert",
+    "text": "Factory Walkout — Work has stopped. Decide how to reopen.",
+    "choices": [
+      {
+        "text": "Arbitrate wages",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [15] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% [Production] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Call in replacements",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Social Unrest] to [45] <hidden from users>",
+          "[-20]% [Production] [in all cities] <for [8] turns>",
+          "[-10]% [Culture] [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Economic Miracle",
+    "presentation": "Alert",
+    "text": "Economic Miracle — Living standards have stayed at 80 or above for ten turns.",
+    "choices": [
+      {
+        "text": "Invest in schools",
+        "uniques": [
+          "Set [Next Incident] to [41] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+10]% [Science] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Finance housing",
+        "uniques": [
+          "Set [Next Incident] to [42] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+18]% growth [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Consumer Society",
+    "presentation": "Alert",
+    "text": "Consumer Society — Prosperity has created a new audience for the arts.",
+    "choices": [
+      {
+        "text": "Sponsor theaters",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+15]% [Culture] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Back local shops",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+12]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Housing Bubble",
+    "presentation": "Alert",
+    "text": "Housing Bubble — Speculators are buying homes faster than families can move in.",
+    "choices": [
+      {
+        "text": "Tax vacant homes",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Speculation] to [10] <hidden from users>",
+          "[+6]% [Gold] [in all cities] <for [6] turns>",
+          "[-5]% growth [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Lift loan limits",
+        "uniques": [
+          "Set [Next Incident] to [11] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[+18]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Wartime Orders",
+    "presentation": "Alert",
+    "text": "Wartime Orders — Army contracts compete with civilian orders. Full mobilization drains labor.",
+    "choices": [
+      {
+        "text": "Keep civilian lines",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "[+8]% growth [in all cities] <for [8] turns>",
+          "[-3]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Mobilize industry",
+        "uniques": [
+          "Set [Next Incident] to [51] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Set [War Fatigue] to [55] <hidden from users>",
+          "[+20]% [Production] [in all cities] <for [8] turns>",
+          "[-15]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cost of Mobilization",
+    "presentation": "Alert",
+    "text": "Cost of Mobilization — Mobilized workers demand leave. A rapid return requires reconstruction.",
+    "choices": [
+      {
+        "text": "Rotate shifts",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [20] <hidden from users>",
+          "[-8]% [Production] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Convert the factories",
+        "uniques": [
+          "Set [Next Incident] to [52] <hidden from users>",
+          "Set [Event Delay] to [4] <hidden from users>",
+          "[-15]% [Production] [in all cities] <for [5] turns>",
+          "[-8]% [Gold] [in all cities] <for [5] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reconstruction Contracts",
+    "presentation": "Alert",
+    "text": "Reconstruction Contracts — Idle plants can supply civilian markets again.",
+    "choices": [
+      {
+        "text": "Rebuild housing",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [5] <hidden from users>",
+          "[+12]% growth [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Rebuild railways",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [War Fatigue] to [10] <hidden from users>",
+          "[+10]% [Production] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Postwar Recession",
+    "presentation": "Alert",
+    "text": "Postwar Recession — Military orders have ended. Former soldiers return to a weak job market.",
+    "choices": [
+      {
+        "text": "Public contracts",
+        "uniques": [
+          "Set [Next Incident] to [52] <hidden from users>",
+          "Set [Event Delay] to [5] <hidden from users>",
+          "Set [Demobilization] to [0] <hidden from users>",
+          "[-12]% [Gold] [in all cities] <for [5] turns>",
+          "[+5]% [Production] [in all cities] <for [5] turns>"
+        ]
+      },
+      {
+        "text": "Phase out subsidies",
+        "uniques": [
+          "Set [Next Incident] to [0] <hidden from users>",
+          "Set [Event Delay] to [24] <hidden from users>",
+          "Set [Demobilization] to [0] <hidden from users>",
+          "[-12]% [Production] [in all cities] <for [8] turns>",
+          "[-5]% growth [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sovereign Default",
+    "presentation": "Alert",
+    "text": "Sovereign Default — Three turns at or below −100 Gold. Half of private capital is lost. Closing an industry removes all its sites and expansions.",
+    "choices": [
+      {
+        "text": "Restructure debt",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Gain [100] [Gold]",
+          "[-15]% [Production] [in all cities] <for [8] turns>",
+          "[-10]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Emergency austerity",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Gain [180] [Gold]",
+          "[-1] population [in capital]",
+          "[-20]% growth [in all cities] <for [8] turns>",
+          "Only available <when number of [[Population] in [in capital] Cities] is more than [1]>"
+        ]
+      },
+      {
+        "text": "Close all Food Cooperative sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Food Cooperative] Buildings] is more than [0]>",
+          "Remove [Food Cooperative Expansion] [in all cities]",
+          "Remove [Food Cooperative] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Logging Cooperative sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Logging Cooperative] Buildings] is more than [0]>",
+          "Remove [Logging Cooperative Expansion] [in all cities]",
+          "Remove [Logging Cooperative] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Iron Foundry sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Iron Foundry] Buildings] is more than [0]>",
+          "Remove [Iron Foundry Expansion] [in all cities]",
+          "Remove [Iron Foundry] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Tool Workshop sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Tool Workshop] Buildings] is more than [0]>",
+          "Remove [Tool Workshop Expansion] [in all cities]",
+          "Remove [Tool Workshop] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Coal Mining Cooperative sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Coal Mining Cooperative] Buildings] is more than [0]>",
+          "Remove [Coal Mining Cooperative Expansion] [in all cities]",
+          "Remove [Coal Mining Cooperative] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Steel Mill sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Steel Mill] Buildings] is more than [0]>",
+          "Remove [Steel Mill Expansion] [in all cities]",
+          "Remove [Steel Mill] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Textile Workshop sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Textile Workshop] Buildings] is more than [0]>",
+          "Remove [Textile Workshop Expansion] [in all cities]",
+          "Remove [Textile Workshop] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Furniture Workshop sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Furniture Workshop] Buildings] is more than [0]>",
+          "Remove [Furniture Workshop Expansion] [in all cities]",
+          "Remove [Furniture Workshop] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Paper Mill sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Paper Mill] Buildings] is more than [0]>",
+          "Remove [Paper Mill] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Chemical Works sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Chemical Works] Buildings] is more than [0]>",
+          "Remove [Chemical Works] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Fertilizer Works sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Fertilizer Works] Buildings] is more than [0]>",
+          "Remove [Fertilizer Works] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Machine Works sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Machine Works] Buildings] is more than [0]>",
+          "Remove [Machine Works] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Munitions Works sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Munitions Works] Buildings] is more than [0]>",
+          "Remove [Munitions Works] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Power Station sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Power Station] Buildings] is more than [0]>",
+          "Remove [Power Station] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Motor Works sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Motor Works] Buildings] is more than [0]>",
+          "Remove [Motor Works] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Medical Laboratory sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Medical Laboratory] Buildings] is more than [0]>",
+          "Remove [Medical Laboratory] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Electronics Plant sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Electronics Plant] Buildings] is more than [0]>",
+          "Remove [Electronics Plant] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      },
+      {
+        "text": "Close all Computer Plant sites",
+        "uniques": [
+          "Set [Default Grace] to [30] <hidden from users>",
+          "Set [Insolvent Turns] to [0] <hidden from users>",
+          "Set [Private Capital] to [floor([Private Capital]/2)] <hidden from users>",
+          "Set [Event Delay] to [8] <hidden from users>",
+          "Only available <when number of [[Computer Plant] Buildings] is more than [0]>",
+          "Remove [Computer Plant] [in all cities]",
+          "Gain [150] [Gold]"
+        ]
+      }
+    ],
+    "civilopediaText": [
+      {
+        "extraImage": "LedgerEvents/Default",
+        "imageSize": 52,
+        "centered": true
+      }
+    ]
+  },
+  {
+    "name": "Vote on Economic Order",
+    "text": "Economic Order · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Agrarian Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Agrarian Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +10%, Production -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Agrarian Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Agrarian Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +10%, Production -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Commercial Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Commercial Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +9%, Science -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Commercial Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Commercial Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +9%, Science -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "State Intervention",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/State Intervention",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +8%, Gold -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · State Intervention",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/State Intervention",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +8%, Gold -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Laissez Faire",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Laissez Faire",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +12%, growth -5% · Private capital inflow +1"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [4] and [4]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [4] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Laissez Faire",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Laissez Faire",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +12%, growth -5% · Private capital inflow +1"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [4] and [4]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Central Planning",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Central Planning",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +12%, Gold -8%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [5] and [5]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [5] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Central Planning",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Central Planning",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +12%, Gold -8%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [5] and [5]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Cooperative Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Cooperative Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +6%, Culture +6%, Gold -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Economic Order Statute] is between [6] and [6]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Economic Order Statute]))] <hidden from users>",
+          "Set [Economic Order Statute] to [6] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Cooperative Economy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Cooperative Economy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +6%, Culture +6%, Gold -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Economic Order Statute] is between [6] and [6]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Revenue Code",
+    "text": "Revenue Code · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Land Levy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Land Levy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +6%, growth -2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Revenue Code Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Revenue Code Statute]))] <hidden from users>",
+          "Set [Revenue Code Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Land Levy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Land Levy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +6%, growth -2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Revenue Code Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Consumption Levy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Consumption Levy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +10%, growth -5% · Living target −4"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Revenue Code Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Revenue Code Statute]))] <hidden from users>",
+          "Set [Revenue Code Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Consumption Levy",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Consumption Levy",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +10%, growth -5% · Living target −4"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Revenue Code Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Graduated Income Tax",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Graduated Income Tax",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +5%, Culture +3%, Production -3% · Upper living standards −5"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Revenue Code Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Revenue Code Statute]))] <hidden from users>",
+          "Set [Revenue Code Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Graduated Income Tax",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Graduated Income Tax",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +5%, Culture +3%, Production -3% · Upper living standards −5"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Revenue Code Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Tax Burden",
+    "text": "Tax Burden · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Light Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Light Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -8%, growth +8% · Living target +4"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Tax Burden Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Tax Burden Statute]))] <hidden from users>",
+          "Set [Tax Burden Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Light Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Light Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -8%, growth +8% · Living target +4"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Tax Burden Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Moderate Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Moderate Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Tax Burden Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Tax Burden Statute]))] <hidden from users>",
+          "Set [Tax Burden Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Moderate Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Moderate Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Tax Burden Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Heavy Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Heavy Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +15%, growth -8% · Living target −5, unrest +1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Tax Burden Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Tax Burden Statute]))] <hidden from users>",
+          "Set [Tax Burden Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Heavy Taxation",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Heavy Taxation",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +15%, growth -8% · Living target −5, unrest +1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Tax Burden Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Trade Law",
+    "text": "Trade Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Closed Markets",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Closed Markets",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +6%, Gold -6% · No foreign price transmission"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Trade Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Trade Law Statute]))] <hidden from users>",
+          "Set [Trade Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Closed Markets",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Closed Markets",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +6%, Gold -6% · No foreign price transmission"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Trade Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Protective Tariffs",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Protective Tariffs",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +4%, Gold +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Trade Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Trade Law Statute]))] <hidden from users>",
+          "Set [Trade Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Protective Tariffs",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Protective Tariffs",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +4%, Gold +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Trade Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Open Markets",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Open Markets",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +9%, Production -3% · Double foreign price sensitivity"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [1]>",
+          "Unavailable <when number of [Trade Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Trade Law Statute]))] <hidden from users>",
+          "Set [Trade Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Open Markets",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Open Markets",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +9%, Production -3% · Double foreign price sensitivity"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Trade Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Banking Law",
+    "text": "Banking Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Reserve Banking",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Reserve Banking",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +2% · Speculation −2 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Banking Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Banking Law Statute]))] <hidden from users>",
+          "Set [Banking Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Reserve Banking",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Reserve Banking",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +2% · Speculation −2 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Banking Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Credit Expansion",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Credit Expansion",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +10% · Speculation +2 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Banking Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Banking Law Statute]))] <hidden from users>",
+          "Set [Banking Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Credit Expansion",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Credit Expansion",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +10% · Speculation +2 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Banking Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Public Banking",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Public Banking",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5%, Gold -2% · Private capital inflow +1"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Banking Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Banking Law Statute]))] <hidden from users>",
+          "Set [Banking Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Public Banking",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Public Banking",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5%, Gold -2% · Private capital inflow +1"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Banking Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Labor Code",
+    "text": "Labor Code · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Factory Discipline",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Factory Discipline",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +12%, growth -5% · Unrest +1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Labor Code Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Labor Code Statute]))] <hidden from users>",
+          "Set [Labor Code Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Factory Discipline",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Factory Discipline",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +12%, growth -5% · Unrest +1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Labor Code Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Limited Hours",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Limited Hours",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production -3%, growth +6% · Unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Labor Code Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Labor Code Statute]))] <hidden from users>",
+          "Set [Labor Code Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Limited Hours",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Limited Hours",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production -3%, growth +6% · Unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Labor Code Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Collective Bargaining",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Collective Bargaining",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +6%, Gold -3% · Unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Labor Code Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Labor Code Statute]))] <hidden from users>",
+          "Set [Labor Code Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Collective Bargaining",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Collective Bargaining",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +6%, Gold -3% · Unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Labor Code Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Social Insurance",
+    "text": "Social Insurance · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Private Charity",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Private Charity",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Social Insurance Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Social Insurance Statute]))] <hidden from users>",
+          "Set [Social Insurance Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Private Charity",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Private Charity",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Social Insurance Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Poor Relief",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Poor Relief",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -4%, growth +6% · Living target +3, working class +5"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Social Insurance Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Social Insurance Statute]))] <hidden from users>",
+          "Set [Social Insurance Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Poor Relief",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Poor Relief",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -4%, growth +6% · Living target +3, working class +5"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Social Insurance Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Universal Welfare",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Universal Welfare",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -10%, growth +10%, Culture +5% · Living target +5, working class +5, unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Social Insurance Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Social Insurance Statute]))] <hidden from users>",
+          "Set [Social Insurance Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Universal Welfare",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Universal Welfare",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold -10%, growth +10%, Culture +5% · Living target +5, working class +5, unrest −1 per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Social Insurance Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on School Law",
+    "text": "School Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Apprenticeships",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Apprenticeships",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [School Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[School Law Statute]))] <hidden from users>",
+          "Set [School Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Apprenticeships",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Apprenticeships",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [School Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Parish Schools",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Parish Schools",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +5%, Science +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [School Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[School Law Statute]))] <hidden from users>",
+          "Set [School Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Parish Schools",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Parish Schools",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +5%, Science +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [School Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Public Schools Act",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Public Schools Act",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +12%, Gold -6% · Middle living standards +3"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [School Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[School Law Statute]))] <hidden from users>",
+          "Set [School Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Public Schools Act",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Public Schools Act",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +12%, Gold -6% · Middle living standards +3"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [School Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Health Law",
+    "text": "Health Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Private Clinics",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Private Clinics",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +3%, growth +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Health Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Health Law Statute]))] <hidden from users>",
+          "Set [Health Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Private Clinics",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Private Clinics",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +3%, growth +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Health Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Local Hospitals",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Local Hospitals",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +8%, Gold -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Health Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Health Law Statute]))] <hidden from users>",
+          "Set [Health Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Local Hospitals",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Local Hospitals",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +8%, Gold -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Health Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "National Health Service",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/National Health Service",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +14%, Gold -8%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Health Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Health Law Statute]))] <hidden from users>",
+          "Set [Health Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · National Health Service",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/National Health Service",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +14%, Gold -8%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Health Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Child Labor Law",
+    "text": "Child Labor Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Child Employment",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Child Employment",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +7%, Science -6%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Child Labor Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Child Labor Law Statute]))] <hidden from users>",
+          "Set [Child Labor Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Child Employment",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Child Employment",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +7%, Science -6%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Child Labor Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Restricted Child Labor",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Restricted Child Labor",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +2%, Science +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Child Labor Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Child Labor Law Statute]))] <hidden from users>",
+          "Set [Child Labor Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Restricted Child Labor",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Restricted Child Labor",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +2%, Science +2%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Child Labor Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Compulsory Schooling",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Compulsory Schooling",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +10%, Production -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Child Labor Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Child Labor Law Statute]))] <hidden from users>",
+          "Set [Child Labor Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Compulsory Schooling",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Compulsory Schooling",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +10%, Production -4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Child Labor Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Rights of Women",
+    "text": "Rights of Women · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Property Rights",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Property Rights",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Rights of Women Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Rights of Women Statute]))] <hidden from users>",
+          "Set [Rights of Women Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Property Rights",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Property Rights",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Rights of Women Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Equal Employment",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Equal Employment",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5% · One extra worker per five people"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Rights of Women Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Rights of Women Statute]))] <hidden from users>",
+          "Set [Rights of Women Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Equal Employment",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Equal Employment",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +5% · One extra worker per five people"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Rights of Women Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Equal Suffrage",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Equal Suffrage",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +8%, Science +3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Rights of Women Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Rights of Women Statute]))] <hidden from users>",
+          "Set [Rights of Women Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Equal Suffrage",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Equal Suffrage",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +8%, Science +3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Rights of Women Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Land Tenure",
+    "text": "Land Tenure · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Tenant Farming",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Tenant Farming",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +6%, growth -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Land Tenure Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Land Tenure Statute]))] <hidden from users>",
+          "Set [Land Tenure Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Tenant Farming",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Tenant Farming",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +6%, growth -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Land Tenure Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Smallholdings",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Smallholdings",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +7%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Land Tenure Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Land Tenure Statute]))] <hidden from users>",
+          "Set [Land Tenure Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Smallholdings",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Smallholdings",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +7%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Land Tenure Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Land Reform",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Land Reform",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +4%, growth +6%, Gold -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [0]>",
+          "Unavailable <when number of [Land Tenure Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Land Tenure Statute]))] <hidden from users>",
+          "Set [Land Tenure Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Land Reform",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Land Reform",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +4%, growth +6%, Gold -3%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Land Tenure Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Migration Law",
+    "text": "Migration Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Border Controls",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Border Controls",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Migration Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Migration Law Statute]))] <hidden from users>",
+          "Set [Migration Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Border Controls",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Border Controls",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Culture +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Migration Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Skilled Migration",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Skilled Migration",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Migration Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Migration Law Statute]))] <hidden from users>",
+          "Set [Migration Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Skilled Migration",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Skilled Migration",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Science +5%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Migration Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Open Immigration",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Open Immigration",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +10%, Gold -4% · One extra worker per five people"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [2]>",
+          "Unavailable <when number of [Migration Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Migration Law Statute]))] <hidden from users>",
+          "Set [Migration Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Open Immigration",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Open Immigration",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "growth +10%, Gold -4% · One extra worker per five people"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Migration Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vote on Mobilization Law",
+    "text": "Mobilization Law · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Volunteer Service",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Volunteer Service",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +4% · War fatigue grows 1 slower per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Mobilization Law Statute] is between [1] and [1]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Mobilization Law Statute]))] <hidden from users>",
+          "Set [Mobilization Law Statute] to [1] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Volunteer Service",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Volunteer Service",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Gold +4% · War fatigue grows 1 slower per turn"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Mobilization Law Statute] is between [1] and [1]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Reserve Duty",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Reserve Duty",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Mobilization Law Statute] is between [2] and [2]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Mobilization Law Statute]))] <hidden from users>",
+          "Set [Mobilization Law Statute] to [2] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Reserve Duty",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Reserve Duty",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +4%"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Mobilization Law Statute] is between [2] and [2]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Mass Mobilization",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Mass Mobilization",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +9%, growth -7% · War fatigue grows 1 faster and wartime labor losses double"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Political Power] is more than [29]>",
+          "Only available <when number of [Era number] is more than [3]>",
+          "Unavailable <when number of [Mobilization Law Statute] is between [3] and [3]>",
+          "Instantly consumes [30] [Political Power] <hidden from users>",
+          "Set [Social Unrest] to [min(100,[Social Unrest]+5*min(1,[Mobilization Law Statute]))] <hidden from users>",
+          "Set [Mobilization Law Statute] to [3] <hidden from users>",
+          "Set [Recess] to [10] <hidden from users>"
+        ]
+      },
+      {
+        "text": "In force · Mass Mobilization",
+        "civilopediaText": [
+          {
+            "extraImage": "LawIcons/Mass Mobilization",
+            "imageSize": 32,
+            "centered": true
+          },
+          {
+            "text": "Production +9%, growth -7% · War fatigue grows 1 faster and wartime labor losses double"
+          }
+        ],
+        "uniques": [
+          "Only available <when number of [Mobilization Law Statute] is between [3] and [3]>",
+          "Set [Recess] to [10] <hidden from users>",
+          "[-100]% weight to this choice for AI decisions"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Economy and Finance",
+    "text": "Select a field · Economy and Finance",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Economic Order",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [0]>",
+          "Triggers a [Vote on Economic Order] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Economic Order",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Revenue Code",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [0]>",
+          "Triggers a [Vote on Revenue Code] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Revenue Code",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Tax Burden",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [1]>",
+          "Triggers a [Vote on Tax Burden] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Tax Burden",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Trade Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [1]>",
+          "Triggers a [Vote on Trade Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Trade Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Banking Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [2]>",
+          "Triggers a [Vote on Banking Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Banking Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Labor and Society",
+    "text": "Select a field · Labor and Society",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Labor Code",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [3]>",
+          "Triggers a [Vote on Labor Code] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Labor Code",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Social Insurance",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [3]>",
+          "Triggers a [Vote on Social Insurance] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Social Insurance",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "School Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [2]>",
+          "Triggers a [Vote on School Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/School Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Health Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [3]>",
+          "Triggers a [Vote on Health Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Health Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Child Labor Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [3]>",
+          "Triggers a [Vote on Child Labor Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Child Labor Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rights and Defense",
+    "text": "Select a field · Rights and Defense",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Rights of Women",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [2]>",
+          "Triggers a [Vote on Rights of Women] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Rights of Women",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Land Tenure",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [0]>",
+          "Triggers a [Vote on Land Tenure] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Land Tenure",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Migration Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [2]>",
+          "Triggers a [Vote on Migration Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Migration Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Mobilization Law",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [3]>",
+          "Triggers a [Vote on Mobilization Law] event <hidden from users>"
+        ],
+        "civilopediaText": [
+          {
+            "extraImage": "DepartmentIcons/Mobilization Law",
+            "imageSize": 32,
+            "centered": true
+          }
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Legislative Session",
+    "text": "Choose an agenda. Only enacting a law costs 30 Political Power. Culture is unaffected.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Economy and Finance",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [0]>",
+          "Triggers a [Economy and Finance] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Labor and Society",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [2]>",
+          "Triggers a [Labor and Society] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Rights and Defense",
+        "uniques": [
+          "Only available <when number of [Era number] is more than [0]>",
+          "Triggers a [Rights and Defense] event <hidden from users>"
+        ]
+      },
+      {
+        "text": "Adjourn for 10 turns",
+        "uniques": [
+          "Set [Recess] to [10] <hidden from users>",
+          "[-95]% weight to this choice for AI decisions"
+        ]
+      }
+    ],
+    "civilopediaText": [
+      {
+        "extraImage": "LedgerEvents/Session",
+        "imageSize": 52,
+        "centered": true
+      }
+    ]
+  }
+]

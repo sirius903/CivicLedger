@@ -27,9 +27,20 @@ val = (
 )
 for obj in [cache.get("CivicLedger"), rs]:
     err = val.create(obj, False).getErrorList()
+    if obj != rs:
+        # The standalone checker lacks G&K unit types. Only permit those option-only warnings.
+        optional = [
+            e
+            for e in err
+            if str(e.getErrorSeverityToReport()) == "WarningOptionsOnly"
+            and "mapUnitFilter" in e.getText()
+            and "% Strength" in e.getText()
+        ]
+        print("Standalone unit type warnings", len(optional))
+        err = [e for e in err if e not in optional]
     print("rules", len(err))
     for e in list(err)[:6]:
-        print(e)
+        print(e.getText())
     assert len(err) == 0
 if "check" in sys.argv:
     sys.exit()
@@ -45,7 +56,13 @@ def report():
         g.getTurns(),
         [
             c.getResourceAmount(x)
-            for x in ["Furniture Demand", "Furniture Supply", "Furniture Price", "Industrial Coal Supply", "Steel Supply"]
+            for x in [
+                "Furniture Demand",
+                "Furniture Supply",
+                "Furniture Price",
+                "Industrial Coal Supply",
+                "Steel Supply",
+            ]
         ],
     )
 
@@ -54,4 +71,7 @@ report()
 city.sellBuilding("Tool Workshop")
 g.nextTurn(None, False)
 report()
-assert c.getResourceAmount("Furniture Price") == 175 and c.getResourceAmount("Furniture Supply") == 1
+assert (
+    c.getResourceAmount("Furniture Price") == 175
+    and c.getResourceAmount("Furniture Supply") == 1
+)

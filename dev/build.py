@@ -13,9 +13,27 @@ def save(name, obj):
     )
 
 
-goods = ['Foodstuffs', 'Timber', 'Industrial Iron', 'Tools', 'Industrial Coal', 'Steel', 'Clothing', 'Furniture']
+goods = [
+    "Foodstuffs",
+    "Timber",
+    "Industrial Iron",
+    "Tools",
+    "Industrial Coal",
+    "Steel",
+    "Clothing",
+    "Furniture",
+]
 F, W, I, T, C, S, L, H = goods
-shops = ['Food Cooperative', 'Logging Cooperative', 'Iron Foundry', 'Tool Workshop', 'Coal Mining Cooperative', 'Steel Mill', 'Textile Workshop', 'Furniture Workshop']
+shops = [
+    "Food Cooperative",
+    "Logging Cooperative",
+    "Iron Foundry",
+    "Tool Workshop",
+    "Coal Mining Cooperative",
+    "Steel Mill",
+    "Textile Workshop",
+    "Furniture Workshop",
+]
 
 
 def b(s):
@@ -59,19 +77,7 @@ def setval(name, expr, visible=False):
             "Stockpiled",
             "Cannot be traded",
             "Not shown on world screen " + low(b("Market Price Board")[1:-1], 1),
-            "Comment [Each citizen and each Shared Industrial Facilities building provide 2 units of labor.]",
-        ]
-    if name == "Standard of Living":
-        u += [
-            "Comment [Foodstuffs, clothing and furniture prices change living standards by up to 3 per turn. Growth falls by 10% at 34 or below and rises by 10% at 70 or above.]"
-        ]
-    if name == "Industrial Value Added":
-        u += [
-            "Comment [Domestic supply value minus the value of intermediate demand. This does not measure treasury income.]"
-        ]
-    if name == "Private Capital":
-        u += [
-            "Comment [Each Market adds 1 per turn, each Bank 2 and each Stock Exchange 3. Living standards of 70 or higher add 1 more. Maximum 999.]"
+            "Comment [Each citizen and each Shared Industrial Facilities building provide 2 labor before laws and mobilization.]",
         ]
     if not visible:
         u += ["Not shown on world screen", "Will not be displayed in Civilopedia"]
@@ -97,112 +103,6 @@ def effect(s, cond):
     return f"[{s}] {cond} <hidden from users>"
 
 
-pop = "[Domestic Population]"
-setval("Domestic Population", "[[Population] in [in all cities] Cities]")
-a, w, i, q, c, s, l, h = map(b, shops)
-# Raw materials, intermediate products, then finished goods. No feedback within a tick.
-D = [
-    pop,
-    f'{q}+2*{h}+{b("Workshop")}',
-    f'{q}+2*{s}+{b("Factory")}',
-    f'{c}+{h}+{b("Workshop")}+{b("Factory")}',
-    f'2*{s}+{b("Factory")}',
-    f'{b("Factory")}+{b("Hydro Plant")}+{b("Shared Industrial Facilities")}',
-    f"floor({pop}/2)",
-    f"floor({pop}/3)",
-]
-Q = [
-    f'3*[Cities]+{t("Farm")}+2*{b("Granary")}+5*{a}+2*{b("Shared Logistics Network")}',
-    f'[Cities]+2*{t("Lumber mill")}+4*{w}+2*{b("Shared Logistics Network")}',
-    f'{t("Mine")}+3*{i}',
-    None,
-    None,
-    None,
-    f'[Cities]+{b("Market")}+4*{l}',
-    None,
-]
-
-
-# Allocate scarce inputs in proportion to nationwide demand.
-def capacity(count, extra, *inputs):
-    terms = [f"{extra}*{count}"]
-    for x in inputs:
-        terms.append(f"floor({extra}*{count}*[{supply(x)}]/max(1,[{demand(x)}]))")
-    return "min(" + ",".join(terms) + ")"
-
-
-Q[3] = b("Workshop") + "+2*" + q + "+" + capacity(q, 1, W, I)
-Q[4] = c + "+" + capacity(c, 3, T)
-Q[5] = s + "+" + capacity(s, 3, I, C)
-Q[7] = h + "+" + capacity(h, 3, W, T)
-for x, dem in zip(goods, D):
-    setval(demand(x), dem)
-for x, out in zip(goods, Q):
-    # Each producer reserves one unit for its owner's domestic market or bilateral trade.
-    contract = x + " Trade Quota"
-    resources.append(
-        dict(
-            name=contract,
-            resourceType="Strategic",
-            uniques=[
-                "Not shown on world screen",
-                "AI will buy at [12] Gold " + high(price(x), 119),
-                "AI will buy at [1] Gold " + low(price(x), 120),
-                "AI will sell at [18] Gold " + low(price(x), 100),
-                "AI will sell at [55] Gold " + high(price(x), 99),
-            ],
-        )
-    )
-    setval(supply(x), f"max(0,{out}+[{contract}]-{b(shops[goods.index(x)])})")
-# price = 100 + 75 * imbalance / smaller volume, clamped; idle markets neutral
-for x in goods:
-    v, z = r(demand(x)), r(supply(x))
-    setval(
-        price(x), f"max(40,min(175,100+floor(75*({v}-{z})/max(1,min({v},{z})))))", True
-    )
-setval(
-    "Target Standard of Living",
-    "max(10,min(90,60+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)))",
-)
-setval(
-    "Standard of Living",
-    "max(10,min(90,max(48-100*[Standard of Living],[Standard of Living])+max(-3,min(3,[Target Standard of Living]-max(48-100*[Standard of Living],[Standard of Living])))))",
-    True,
-)
-setval(
-    "Labor Shortage",
-    f'max(0,{a}+{w}+{i}+2*{q}+2*{c}+3*{s}+{l}+2*{h}-2*[Domestic Population]-2*{b("Shared Industrial Facilities")})',
-    True,
-)
-setval(
-    "Private Capital",
-    f'min(999,[Private Capital]+{b("Market")}+2*{b("Bank")}+3*{b("Stock Exchange")}+floor([Standard of Living]/70))',
-    True,
-)
-# Gross output less intermediate purchases, excluding final household consumption from deductions.
-setval(
-    "Industrial Value Added",
-    "max(0,floor(("
-    + "+".join(
-        f"({r(supply(x))}"
-        + ("" if x in [F, L, H] else "-" + r(demand(x)))
-        + f")*{r(price(x))}"
-        for x in goods
-    )
-    + ")/100))",
-    True,
-)
-rules.extend(
-    [
-        "[-10]% growth [in all cities] " + between("Standard of Living", 1, 34),
-        "[+10]% growth [in all cities] " + high("Standard of Living", 69),
-        "[-1 Gold] [in all cities] " + high("Foodstuffs Price", 149),
-        "[+1 Gold] [in all cities] "
-        + low("Clothing Price", 66)
-        + " "
-        + high("Clothing Demand", 0),
-    ]
-)
 tech = [
     "Pottery",
     "Mining",
@@ -345,13 +245,14 @@ for shop, x in zip(buildings, goods):
 buildings[10]["civilopediaText"] = [
     {"text": line}
     for line in [
-        "The heart shows living standards, the coins show private capital and the rising graph shows industrial value added.",
+        "The heart shows living standards, the coins show private capital and the graph shows real GDP.",
         "Bread, logs, ore, tools, coal, ingots, a shirt and a chair mark the eight prices. Two arrows below an icon mark a trade quota.",
         "A price above 100 indicates a shortage. Foodstuffs at 150 or higher cost 1 Gold per city. Clothing below 66 earns 1 Gold per city if demand is positive.",
         "The worker with a minus sign indicates a labor shortage. Any shortage costs each CivicLedger production facility 1 Gold.",
         "Households demand 1 foodstuff per citizen, 1 clothing per 2 citizens and 1 furniture per 3 citizens.",
     ]
 ]
+exec(Path(__file__).with_name("economy.py").read_text(encoding="utf-8"))
 save("ModOptions", {})
 save("GlobalUniques", dict(name="Global Uniques", uniques=rules))
 save("TileResources", resources)

@@ -1,6 +1,528 @@
 [
   {
+    "name": "Economic Order Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Revenue Code Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tax Burden Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Trade Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Banking Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Labor Code Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Social Insurance Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "School Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Health Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Child Labor Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Rights of Women Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Land Tenure Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Migration Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Mobilization Law Statute",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Foodstuffs Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Foodstuffs Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Foodstuffs Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Timber Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Timber Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Timber Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Timber Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Industrial Iron Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Industrial Iron Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Industrial Iron Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Industrial Iron Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Tools Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Tools Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Tools Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Tools Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Industrial Coal Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Industrial Coal Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Industrial Coal Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Industrial Coal Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Steel Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Steel Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Steel Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Steel Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Clothing Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Clothing Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Clothing Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Clothing Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Furniture Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Furniture Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Furniture Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Furniture Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Paper Goods Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Paper Goods Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Paper Goods Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Paper Goods Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Paper Goods Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Industrial Chemicals Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Industrial Chemicals Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Industrial Chemicals Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Industrial Chemicals Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Farm Fertilizer Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Farm Fertilizer Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Farm Fertilizer Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Farm Fertilizer Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Machinery Parts Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Machinery Parts Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Machinery Parts Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Machinery Parts Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Machinery Parts Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Ammunition Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Ammunition Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Ammunition Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Ammunition Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Ammunition Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Electric Power Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Electric Power Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Electric Power Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Electric Power Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Electric Power Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Motor Vehicles Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Motor Vehicles Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Motor Vehicles Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Motor Vehicles Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Medical Supplies Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Medical Supplies Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Medical Supplies Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Medical Supplies Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Medical Supplies Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Consumer Electronics Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Consumer Electronics Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Consumer Electronics Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Consumer Electronics Price] is more than [99]>"
+    ]
+  },
+  {
+    "name": "Computing Equipment Trade Quota",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Not shown on world screen",
+      "AI will buy at [12] Gold <when number of [Computing Equipment Price] is more than [119]>",
+      "AI will buy at [1] Gold <when number of [Computing Equipment Price] is less than [120]>",
+      "AI will sell at [18] Gold <when number of [Computing Equipment Price] is less than [100]>",
+      "AI will sell at [55] Gold <when number of [Computing Equipment Price] is more than [99]>"
+    ]
+  },
+  {
     "name": "Domestic Population",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Previous War",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Wartime",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "War Fatigue",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Demobilization",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Labor Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Workforce",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Labor Shortage",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
+      "Comment [Each citizen and each Shared Industrial Facilities building provide 2 labor before laws and mobilization.]"
+    ]
+  },
+  {
+    "name": "Spare Labor",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Lost Jobs",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Previous Jobs",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Displaced Workers",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Staffing Ratio",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Output Efficiency",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Grace",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Modern Grace",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ground Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Armor Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fleet Requisitions",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Air Requisitions",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -90,165 +612,136 @@
     ]
   },
   {
-    "name": "Foodstuffs Trade Quota",
+    "name": "Paper Goods Demand",
     "resourceType": "Strategic",
     "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
       "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Foodstuffs Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Foodstuffs Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Foodstuffs Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>"
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Demand",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Trade Exposure",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foreign Partners",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Foodstuffs Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
     "name": "Foodstuffs Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Timber Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Timber Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Timber Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Timber Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Timber Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Industrial Iron Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Industrial Iron Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Industrial Iron Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Industrial Iron Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Industrial Iron Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Tools Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Tools Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Tools Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Tools Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Tools Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Industrial Coal Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Industrial Coal Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Industrial Coal Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Industrial Coal Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Industrial Coal Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Steel Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Steel Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Steel Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Steel Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Steel Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Clothing Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Clothing Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Clothing Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Clothing Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Clothing Supply",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Stockpiled",
-      "Cannot be traded",
-      "Not shown on world screen",
-      "Will not be displayed in Civilopedia"
-    ]
-  },
-  {
-    "name": "Furniture Trade Quota",
-    "resourceType": "Strategic",
-    "uniques": [
-      "Not shown on world screen",
-      "AI will buy at [12] Gold <when number of [Furniture Price] is more than [119]>",
-      "AI will buy at [1] Gold <when number of [Furniture Price] is less than [120]>",
-      "AI will sell at [18] Gold <when number of [Furniture Price] is less than [100]>",
-      "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>"
-    ]
-  },
-  {
-    "name": "Furniture Supply",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -268,6 +761,26 @@
     ]
   },
   {
+    "name": "Timber Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Timber Price",
     "resourceType": "Strategic",
     "uniques": [
@@ -275,6 +788,26 @@
       "Cannot be traded",
       "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Industrial Iron Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
@@ -288,6 +821,26 @@
     ]
   },
   {
+    "name": "Tools Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Tools Price",
     "resourceType": "Strategic",
     "uniques": [
@@ -295,6 +848,26 @@
       "Cannot be traded",
       "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Industrial Coal Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
@@ -308,6 +881,26 @@
     ]
   },
   {
+    "name": "Steel Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Steel Price",
     "resourceType": "Strategic",
     "uniques": [
@@ -315,6 +908,26 @@
       "Cannot be traded",
       "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Clothing Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
@@ -328,6 +941,26 @@
     ]
   },
   {
+    "name": "Furniture Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Furniture Price",
     "resourceType": "Strategic",
     "uniques": [
@@ -335,6 +968,494 @@
       "Cannot be traded",
       "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]"
+    ]
+  },
+  {
+    "name": "Paper Goods Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Paper Goods Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Industrial Chemicals Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Farm Fertilizer Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Machinery Parts Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Machinery Parts Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Ammunition Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Ammunition Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Electric Power Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Electric Power Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Motor Vehicles Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Medical Supplies Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Medical Supplies Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Consumer Electronics Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Computing Equipment Output",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Unlocked",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Not shown on world screen <when number of [Computing Equipment Unlocked] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Ground Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 3 needs 1 Ammunition. A shortage reduces strength by 10 percent.]"
+    ]
+  },
+  {
+    "name": "Armor Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 2 needs 1 Machinery Parts. A shortage reduces strength by 15 percent.]"
+    ]
+  },
+  {
+    "name": "Fleet Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 3 needs 1 Steel. A shortage reduces strength by 12 percent.]"
+    ]
+  },
+  {
+    "name": "Air Deficit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>",
+      "Comment [During war each group of 2 needs 1 Consumer Electronics. A shortage reduces strength by 15 percent.]"
+    ]
+  },
+  {
+    "name": "Supply Reserve",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Depression Turns",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Relief Turns",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Event Delay",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Crisis Immunity",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   },
   {
@@ -353,17 +1474,64 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Comment [Foodstuffs, clothing and furniture prices change living standards by up to 3 per turn. Growth falls by 10% at 34 or below and rises by 10% at 70 or above.]"
+      "Comment [Living standards move by up to 3 each turn. Basic shortages limit the target. Below 40 growth slows. At 60 or higher growth accelerates.]"
     ]
   },
   {
-    "name": "Labor Shortage",
+    "name": "Upper Households",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Not shown on world screen <when number of [[Market Price Board] Buildings] is less than [1]>",
-      "Comment [Each citizen and each Shared Industrial Facilities building provide 2 units of labor.]"
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Middle Households",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Working Households",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Working Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Food prices and job losses matter most. Below 30, unrest gains 2 extra points each turn.]"
+    ]
+  },
+  {
+    "name": "Middle Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Clothing, furniture and public schools affect this group. At 70 or higher, science rises by 3 percent.]"
+    ]
+  },
+  {
+    "name": "Upper Living Standards",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Household Census] Buildings] is less than [1]>",
+      "Comment [Private capital, taxes and depressions affect this group. At 80 or higher, gold rises by 3 percent.]"
     ]
   },
   {
@@ -372,16 +1540,322 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Comment [Each Market adds 1 per turn, each Bank 2 and each Stock Exchange 3. Living standards of 70 or higher add 1 more. Maximum 999.]"
+      "Comment [Market +1, Bank +2, Stock Exchange +3. Living standards of 70 or higher, laissez faire and public banking each add 1. Depression cuts inflows by 75%.]"
     ]
   },
   {
-    "name": "Industrial Value Added",
+    "name": "GDP Lag 10",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
-      "Comment [Domestic supply value minus the value of intermediate demand. This does not measure treasury income.]"
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 9",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 8",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 7",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 6",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 5",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "GDP Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Real GDP",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Comment [Domestic output at fixed prices less available intermediate inputs. Reach 10000 with living standards of 70 or higher to win when Economic victory is enabled.]"
+    ]
+  },
+  {
+    "name": "GDP Index",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Territory Shock",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Previous Cities",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Contraction",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Business Confidence",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Market Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Social Unrest",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Speculation",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [[Economic Observatory] Buildings] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Next Incident",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Food Stress",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Pressure",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Prosperity",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Credit Stress",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Crisis Risk",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Default Grace",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Insolvent Turns",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fiscal Crisis",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Incident Roll",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Political Power",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen <when number of [Era number] is less than [1]>",
+      "Comment [Earn 2 per turn from the Classical era and 1 extra with a Legislative Hall. Passing a law costs 30. Maximum 120.]"
+    ]
+  },
+  {
+    "name": "Recess",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Agenda Conflict",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
     ]
   }
 ]
