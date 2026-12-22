@@ -8,9 +8,11 @@
       "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
       "[+2 Gold] <when number of [Foodstuffs Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Foodstuffs Price] is between [66] and [119]> <hidden from users>",
-      "Provides [1] [Foodstuffs Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Foodstuffs Price] is more than [124]> <when number of [Foodstuffs Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Foodstuffs Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
     ],
     "food": 1,
     "civilopediaText": [
@@ -34,9 +36,11 @@
       "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
       "[+2 Gold] <when number of [Timber Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Timber Price] is between [66] and [119]> <hidden from users>",
-      "Provides [1] [Timber Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Timber Price] is more than [124]> <when number of [Timber Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Timber Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
     ],
     "production": 1,
     "civilopediaText": [
@@ -60,9 +64,11 @@
       "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
       "[+2 Gold] <when number of [Industrial Iron Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Industrial Iron Price] is between [66] and [119]> <hidden from users>",
-      "Provides [1] [Industrial Iron Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Industrial Iron Price] is more than [124]> <when number of [Industrial Iron Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Industrial Iron Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
     ],
     "production": 1,
     "civilopediaText": [
@@ -88,9 +94,13 @@
       "[+1 Gold] <when number of [Tools Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Iron Price] is more than [149]> <hidden from users>",
-      "Provides [1] [Tools Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Tools Price] is more than [124]> <when number of [Tools Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Tools Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Iron Supply] is less than [1]>"
     ],
     "production": 2,
     "maintenance": 1,
@@ -116,9 +126,12 @@
       "[+2 Gold] <when number of [Industrial Coal Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Industrial Coal Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>",
-      "Provides [1] [Industrial Coal Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Industrial Coal Price] is more than [124]> <when number of [Industrial Coal Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Industrial Coal Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Tools Supply] is less than [1]>"
     ],
     "production": 1,
     "maintenance": 1,
@@ -139,15 +152,19 @@
     "cost": 165,
     "requiredTech": "Industrialization",
     "uniques": [
-      "Comment [Uses 2 industrial iron and 2 industrial coal to supply 1–4 steel]",
+      "Comment [Uses 2 industrial iron and 2 industrial coal to supply 0–4 steel]",
       "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
       "[+2 Gold] <when number of [Steel Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Steel Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Iron Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>",
-      "Provides [1] [Steel Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 3 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 3 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Steel Price] is more than [124]> <when number of [Steel Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Steel Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Iron Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Coal Supply] is less than [1]>"
     ],
     "production": 3,
     "maintenance": 1,
@@ -172,9 +189,11 @@
       "Comment [Earns 2 Gold at prices of 120 or higher and 1 Gold at 66–119. Loses 1 Gold for each input priced at 150 or higher.]",
       "[+2 Gold] <when number of [Clothing Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Clothing Price] is between [66] and [119]> <hidden from users>",
-      "Provides [1] [Clothing Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 1 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Clothing Price] is more than [124]> <when number of [Clothing Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Clothing Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
     ],
     "culture": 1,
     "civilopediaText": [
@@ -200,9 +219,13 @@
       "[+1 Gold] <when number of [Furniture Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>",
-      "Provides [1] [Furniture Trade Quota]",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]"
+      "Comment [Labor demand 2 · Loses 1 Gold during a national labor shortage]",
+      "[+80]% weight to this choice for AI decisions <when number of [Furniture Price] is more than [124]> <when number of [Furniture Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Furniture Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Tools Supply] is less than [1]>"
     ],
     "culture": 1,
     "maintenance": 1,
@@ -291,11 +314,14 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Timber and 2 labor. Supplies up to 4 Paper Goods.]",
-      "Provides [1] [Paper Goods Trade Quota]",
       "[+2 Gold] <when number of [Paper Goods Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Paper Goods Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Paper Goods Price] is more than [124]> <when number of [Paper Goods Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Paper Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>"
     ]
   },
   {
@@ -306,11 +332,14 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Industrial Coal and 2 labor. Supplies up to 4 Industrial Chemicals.]",
-      "Provides [1] [Industrial Chemicals Trade Quota]",
       "[+2 Gold] <when number of [Industrial Chemicals Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Industrial Chemicals Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Industrial Chemicals Price] is more than [124]> <when number of [Industrial Chemicals Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Industrial Chemicals Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Coal Supply] is less than [1]>"
     ]
   },
   {
@@ -321,11 +350,14 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Industrial Chemicals and 2 labor. Supplies up to 4 Farm Fertilizer.]",
-      "Provides [1] [Farm Fertilizer Trade Quota]",
       "[+2 Gold] <when number of [Farm Fertilizer Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Farm Fertilizer Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Farm Fertilizer Price] is more than [124]> <when number of [Farm Fertilizer Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Farm Fertilizer Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>"
     ]
   },
   {
@@ -336,12 +368,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Steel, 1 Tools and 2 labor. Supplies up to 4 Machinery Parts.]",
-      "Provides [1] [Machinery Parts Trade Quota]",
       "[+2 Gold] <when number of [Machinery Parts Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Machinery Parts Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Machinery Parts Price] is more than [124]> <when number of [Machinery Parts Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Machinery Parts Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Tools Supply] is less than [1]>"
     ]
   },
   {
@@ -352,12 +388,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Steel, 1 Industrial Chemicals and 2 labor. Supplies up to 4 Ammunition.]",
-      "Provides [1] [Ammunition Trade Quota]",
       "[+2 Gold] <when number of [Ammunition Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Ammunition Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Ammunition Price] is more than [124]> <when number of [Ammunition Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Ammunition Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>"
     ]
   },
   {
@@ -368,11 +408,14 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 2 Industrial Coal and 2 labor. Supplies up to 6 Electric Power.]",
-      "Provides [1] [Electric Power Trade Quota]",
       "[+2 Gold] <when number of [Electric Power Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Electric Power Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
-      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Electric Power Price] is more than [124]> <when number of [Electric Power Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Electric Power Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Coal Supply] is less than [1]>"
     ]
   },
   {
@@ -383,12 +426,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Machinery Parts, 1 Steel and 2 labor. Supplies up to 4 Motor Vehicles.]",
-      "Provides [1] [Motor Vehicles Trade Quota]",
       "[+2 Gold] <when number of [Motor Vehicles Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Motor Vehicles Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Motor Vehicles Price] is more than [124]> <when number of [Motor Vehicles Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Motor Vehicles Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Machinery Parts Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>"
     ]
   },
   {
@@ -399,12 +446,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Industrial Chemicals, 1 Paper Goods and 2 labor. Supplies up to 4 Medical Supplies.]",
-      "Provides [1] [Medical Supplies Trade Quota]",
       "[+2 Gold] <when number of [Medical Supplies Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Medical Supplies Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Paper Goods Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Paper Goods Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Medical Supplies Price] is more than [124]> <when number of [Medical Supplies Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Medical Supplies Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Paper Goods Supply] is less than [1]>"
     ]
   },
   {
@@ -415,12 +466,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 2 Electric Power, 1 Machinery Parts and 2 labor. Supplies up to 4 Consumer Electronics.]",
-      "Provides [1] [Consumer Electronics Trade Quota]",
       "[+2 Gold] <when number of [Consumer Electronics Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Consumer Electronics Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Consumer Electronics Price] is more than [124]> <when number of [Consumer Electronics Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Consumer Electronics Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Electric Power Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Machinery Parts Supply] is less than [1]>"
     ]
   },
   {
@@ -431,12 +486,16 @@
     "production": 2,
     "uniques": [
       "Comment [Needs 1 Consumer Electronics, 1 Electric Power and 2 labor. Supplies up to 3 Computing Equipment.]",
-      "Provides [1] [Computing Equipment Trade Quota]",
       "[+2 Gold] <when number of [Computing Equipment Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Computing Equipment Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Consumer Electronics Price] is more than [149]> <hidden from users>",
-      "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>"
+      "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>",
+      "[+80]% weight to this choice for AI decisions <when number of [Computing Equipment Price] is more than [124]> <when number of [Computing Equipment Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Computing Equipment Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Consumer Electronics Supply] is less than [1]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Electric Power Supply] is less than [1]>"
     ]
   },
   {
@@ -455,7 +514,7 @@
     "production": 2,
     "uniques": [
       "Costs [40] [Private Capital]",
-      "Comment [Adds 2 labor and 1 timber per turn.]"
+      "Comment [Adds 2 labor, 1 timber and 5 storage per staple (maximum 30).]"
     ]
   },
   {
@@ -628,13 +687,12 @@
     "name": "National Economic Report",
     "cost": 0,
     "uniques": [
-      "Unbuildable",
-      "Can be purchased for [0] [Gold] [in capital]",
-      "Only available <for [Human player] Civilizations> <when number of [Ledger Pending] is less than [1]>",
+      "Unbuildable <hidden from users>",
+      "Can be purchased for [0] [Gold] [in capital] <hidden from users>",
+      "Only available <for [Human player] Civilizations> <when number of [Ledger Pending] is less than [1]> <hidden from users>",
       "Triggers a [Reserve Ledger] event <for [Human player] Civilizations> <hidden from users>",
       "Triggers a [Ledger Home] event <for [Human player] Civilizations> <hidden from users>",
-      "Remove [National Economic Report] [in this city] <hidden from users>",
-      "Comment [Buy for zero gold, then return to the map. Does not replace current production.]"
+      "Remove [National Economic Report] [in this city] <hidden from users>"
     ]
   },
   {
