@@ -24,10 +24,11 @@ cuts() {
  }print w
  }'
 }
-for z in 0 1 2 3;do
+for z in 0 1 2 3 4;do
  file="dev/sheet$z.png"
  mapfile -t xs < <(cuts "$file" "$(identify -format %w "$file")x1!" 6)
  mapfile -t ys < <(cuts "$file" "1x$(identify -format %h "$file")!" 5)
+ if [[ $z == 4 ]]; then xs=(0 235 446 685 904 1134 1374); ys=(0 262 498 724 956 1145); fi
  echo "$z  x ${xs[*]}   y ${ys[*]}"
  for ((i=0;i<30;i++));do
  x=$((i%6));y=$((i/6))
@@ -36,7 +37,7 @@ for z in 0 1 2 3;do
  done
 done
 n=0
-printf '\nLedger.png\nsize: 1664, 1664\nformat: RGBA8888\nfilter: Linear, Linear\nrepeat: none\n' >"$tmp/Ledger.atlas"
+printf '\nLedger.png\nsize: 1920, 1920\nformat: RGBA8888\nfilter: Linear, Linear\nrepeat: none\n' >"$tmp/Ledger.atlas"
 while IFS='|' read -r source mode name;do
  dst="$tmp/slot$(printf '%03d' "$n").png"
  if [[ $source = base* ]];then
@@ -52,11 +53,11 @@ while IFS='|' read -r source mode name;do
  keep) args=();;
  esac
  convert "$src" "${args[@]}" "PNG32:$dst"
- printf '%s\n  rotate: false\n  xy: %d, %d\n  size: 124, 124\n  orig: 124, 124\n  offset: 0, 0\n  index: -1\n' "$name" "$((128*(n%13)+2))" "$((128*(n/13)+2))" >>"$tmp/Ledger.atlas"
+ printf '%s\n  rotate: false\n  xy: %d, %d\n  size: 124, 124\n  orig: 124, 124\n  offset: 0, 0\n  index: -1\n' "$name" "$((128*(n%15)+2))" "$((128*(n/15)+2))" >>"$tmp/Ledger.atlas"
  n=$((n+1))
 done <dev/atlas.txt
-test "$n" -gt 156 && test "$n" -le 169
-montage "$tmp"/slot*.png -tile 13x13 -geometry 128x128+0+0 -background none PNG32:Ledger.png
+test "$n" -gt 156 && test "$n" -le 225
+montage "$tmp"/slot*.png -tile 15x15 -geometry 128x128+0+0 -background none PNG32:Ledger.png
 mv "$tmp/Ledger.atlas" Ledger.atlas
 echo "$n icons"
 python dev/aliases.py

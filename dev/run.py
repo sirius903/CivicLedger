@@ -195,10 +195,9 @@ assert before >= 60
 add("Investment Office")
 tick()
 print("test auto", before, v("Private Capital"), cc.isBuilt("Shared Logistics Network"))
-assert (
-    cc.isBuilt("Shared Logistics Network")
-    and before - 57 <= v("Private Capital") <= before - 56
-)
+assert cc.isBuilt("Shared Logistics Network") and v(
+    "Private Capital"
+) == before - 57 + min(3, v("High Returns") // 3) + int(v("Standard of Living") >= 70)
 after = v("Private Capital")
 tick()
 assert v("Private Capital") >= after + 3

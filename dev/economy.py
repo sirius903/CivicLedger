@@ -1,4 +1,4 @@
-"""CivicLedger 0.2.2. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.3.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -325,6 +325,7 @@ extra = [
         3,
     ),
 ]
+exec(Path(__file__).with_name("industry.py").read_text(encoding="utf-8"))
 for x, kr, shop, sk, req, recipe, weight, volume in extra:
     goods.append(x)
     labels.append(kr)
@@ -336,6 +337,8 @@ for x, kr, shop, sk, req, recipe, weight, volume in extra:
     volumes.append(volume)
     en = ", ".join(str(n) + " " + goods[i] for i, n in recipe.items())
     local = ", ".join(labels[i] + " " + str(n) for i, n in recipe.items())
+    if x == "Fuel":
+        en, local = "1 available Oil", "가용 석유 1"
     buildings.append(
         dict(
             name=shop,
@@ -345,8 +348,8 @@ for x, kr, shop, sk, req, recipe, weight, volume in extra:
             production=2,
             uniques=[
                 comment(
-                    f"Needs {en} and 2 labor. Supplies up to {volume} {x}.",
-                    f"{local}, 노동 2 필요. {kr} 최대 {volume} 공급.",
+                    f"Needs {en} and 2 labor. Base capacity: {volume} {x}.",
+                    f"{local}, 노동 2 필요. {kr} 기본 생산 한도 {volume}.",
                 ),
                 effect("+2 Gold", high(price(x), 119)),
                 effect("+1 Gold", between(price(x), 66, 119)),
@@ -414,6 +417,16 @@ buildings.extend(
         ),
     ]
 )
+for title, kr, req, en, local in facilities:
+    buildings.append(
+        dict(
+            name=tr(title, kr),
+            requiredTech=req,
+            cost=160 if req in ("Combustion", "Plastics") else 75,
+            maintenance=1,
+            uniques=[comment(en, local)],
+        )
+    )
 plants = []
 for j, shop in enumerate(shops):
     if j >= 8:
@@ -564,12 +577,36 @@ for key, kr, types, j, per, penalty in arms:
         f"[Wartime]*{techflag(tech[j])}*ceil(({count})/{per})",
     )
     house[j] += f"+[{orders}]"
+
+
+def census(key, kr, expr):
+    metric(key, kr, expr, True)
+    resources[-1]["uniques"][-1] = "Not shown on world screen " + low(
+        "[Household Census] Buildings", 1
+    )
+
+
+census(
+    "Upper Households",
+    "상류층 인구",
+    f"min(floor({pop}/8),{b('Bank')}+{b('Stock Exchange')})",
+)
+census(
+    "Middle Households",
+    "중산층 인구",
+    f"min(floor({pop}/2),floor({pop}/6)+{b('Market')}+{b('University')}+{b('Workshop')})",
+)
+census(
+    "Working Households", "하류층 인구", pop + "-[Middle Households]-[Upper Households]"
+)
+land()
 base = ["0"] * len(goods)
 base[1] = b("Workshop")
 base[2] = b("Factory")
 base[3] = b("Workshop") + "+" + b("Factory")
 base[4] = b("Factory")
 base[5] = "+".join(map(b, ["Factory", "Hydro Plant", "Shared Industrial Facilities"]))
+extend_orders()
 for j, x in enumerate(goods):
     orders = [
         f"{recipe[j]}*{plant}" for recipe, plant in zip(recipes, plants) if j in recipe
@@ -597,9 +634,20 @@ other[2] = t("Mine") + "+" + t("Iron")
 other[3] = b("Workshop")
 other[4] = t("Coal")
 other[6] = "[Cities]+" + b("Market")
-stored = {0, 2, 3, 4, 5}
-metric("Depot Limit", "품목별 재고 한도", f"min(30,5*{b('Freight Terminal')})")
-for j, x in enumerate(goods):
+production()
+stored = {0, 2, 3, 4, 5, 20}
+metric(
+    "Depot Limit",
+    "품목별 재고 한도",
+    f"min(30,5*{b('Freight Terminal')}+5*{law('State Depots')})",
+)
+metric(
+    "Food Storage",
+    "식료품 저장 한도",
+    "min(30,[Depot Limit]+2*min(2,[Available Salt]))",
+)
+for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
+    x = goods[j]
     # Upstream shortages constrain the marginal part of production.
     limits = ["1"] + [
         f"[{supply(goods[k])}]/max(1,[{demand(goods[k])}])" for k in recipes[j]
@@ -610,12 +658,20 @@ for j, x in enumerate(goods):
     if minimum == 0:
         # Round fractional batches to nearest. Missing essential inputs still yield zero.
         expr = f"{other[j]}+floor(0.5+{plants[j]}*{volumes[j]}*{fraction}*[Output Efficiency]/100)"
+    expr = adjust_batch(j, expr, fraction)
+    metric(x + " Support", labels[j] + " 보조금 기간", f"max(0,[{x} Support]-1)")
+    if j >= 8:
+        expr = f"max(0,({expr})-{yes('['+x+' Loss]-2')}*{yes('1-['+x+' Support]')}*{yes(plants[j])})"
     setval(x + " Output", expr)
     # Separate last settlement's domestic quota from imports and exports.
     cap = x + " Export Capacity"
     stock(cap, labels[j] + " 수출 한도")
-    rules.append(f"Provides [1] [{x} Trade Quota] <for every [{cap}]> <hidden from users>")
-    metric(x + " Net Imports", labels[j] + " 순수입", f"max(0,[{x} Trade Quota]-[{cap}])")
+    rules.append(
+        f"Provides [1] [{x} Trade Quota] <for every [{cap}]> <hidden from users>"
+    )
+    metric(
+        x + " Net Imports", labels[j] + " 순수입", f"max(0,[{x} Trade Quota]-[{cap}])"
+    )
     metric(x + " Exports", labels[j] + " 순수출", f"max(0,[{cap}]-[{x} Trade Quota])")
     debt = x + " Delivery Debt"
     stock(debt, labels[j] + " 미납량")
@@ -623,30 +679,65 @@ for j, x in enumerate(goods):
     v, z = r(demand(x)), r(supply(x))
     if j in stored:
         inv = x + " Inventory"
+        limit = "[Depot Limit]" if j else "[Food Storage]"
         stock(inv, labels[j] + " 재고")
         # Draw from yesterday's stock only for shortfalls. Surplus still signals price pressure.
-        metric(x + " Draw", labels[j] + " 방출", f"min([{inv}],[Depot Limit],max(0,{v}-({raw})))")
+        metric(
+            x + " Draw", labels[j] + " 방출", f"min([{inv}],{limit},max(0,{v}-({raw})))"
+        )
         raw += f"+[{x} Draw]"
     setval(supply(x), f"max(0,{raw})")
-    assign(cap, f"min(max(0,[{x} Output]-[{debt}]),{b(shops[j])})")
+    quota = b(shops[j]) + ("+" + b("Synthetic Fuel Works") if j == 20 else "")
+    if j in (2, 4, 5, 12, 20):
+        quota = f"max(0,{quota}-{law('Export Licensing')})"
+    assign(cap, f"min(max(0,[{x} Output]-[{debt}]),{quota})")
     assign(debt, f"max(0,0-({raw}))")
     if j in stored:
-        assign(inv, f"min([Depot Limit],[{inv}]-[{x} Draw]+max(0,{z}-{v}))")
+        assign(inv, f"min({limit},[{inv}]-[{x} Draw]+max(0,{z}-{v}))")
     metric(x + " Surplus", labels[j] + " 초과", f"max(0,{z}-{v})")
     metric(x + " Shortfall", labels[j] + " 부족", f"max(0,{v}-{z})")
-    metric(x + " Coverage", labels[j] + " 충족률", f"min(100,floor(100*{z}/max(1,{v})))")
-    metric(x + " Idle Turns", labels[j] + " 무수요 생산 기간",
-           f"min(3,([{x} Idle Turns]+1)*{yes('1-'+v)}*{yes(b(shops[j]))}*{yes('['+x+' Output]')}*{yes(z)})")
-    metric(x + " Warn Surplus", labels[j] + " 과잉 경고 대상",
-           f"{yes('['+x+' Output]')}*min(1,{v}+max(0,[{x} Idle Turns]-2))")
+    metric(
+        x + " Coverage", labels[j] + " 충족률", f"min(100,floor(100*{z}/max(1,{v})))"
+    )
+    metric(
+        x + " Idle Turns",
+        labels[j] + " 무수요 생산 기간",
+        f"min(3,([{x} Idle Turns]+1)*{yes('1-'+v)}*{yes(b(shops[j]))}*{yes('['+x+' Output]')}*{yes(z)})",
+    )
+    metric(
+        x + " Warn Surplus",
+        labels[j] + " 과잉 경고 대상",
+        f"{yes('['+x+' Output]')}*min(1,{v}+max(0,[{x} Idle Turns]-2))",
+    )
     facility = next(o for o in buildings if o["name"] == shops[j])
-    facility["uniques"].extend([
-        "[+80]% weight to this choice for AI decisions " + high(price(x), 124) + " " + high(demand(x), 0),
-        "[-80]% weight to this choice for AI decisions " + low(price(x), 51) + " " + high("Market Age", 0),
-        "[-50]% weight to this choice for AI decisions " + low("Staffing Ratio", 80) + " " + high("Labor Demand", 0),
-    ])
+    if j == 20:
+        facility["uniques"].append(
+            "[-95]% weight to this choice for AI decisions " + low("Oil", 1)
+        )
+    if j >= 8:
+        facility["uniques"].append(
+            "[-90]% weight to this choice for AI decisions " + high(x + " Loss", 2)
+        )
+    facility["uniques"].extend(
+        [
+            "[+80]% weight to this choice for AI decisions "
+            + high(price(x), 124)
+            + " "
+            + high(demand(x), 0),
+            "[-80]% weight to this choice for AI decisions "
+            + low(price(x), 51)
+            + " "
+            + high("Market Age", 0),
+            "[-50]% weight to this choice for AI decisions "
+            + low("Staffing Ratio", 80)
+            + " "
+            + high("Labor Demand", 0),
+        ]
+    )
     for k in recipes[j]:
-        facility["uniques"].append("[-60]% weight to this choice for AI decisions " + low(supply(goods[k]), 1))
+        facility["uniques"].append(
+            "[-60]% weight to this choice for AI decisions " + low(supply(goods[k]), 1)
+        )
     foreign = "0"
     if j in [0, 3, 5, 6]:
         foreign = f"max(-20,min(20,5*[Trade Exposure]*([[{demand(x)}] resource of [Open Borders] Civilizations]-[[{supply(x)}] resource of [Open Borders] Civilizations])/max(1,[Foreign Partners])))"
@@ -661,6 +752,8 @@ for j, x in enumerate(goods):
         )
         assign(price(x), expr)
 
+    earnings(j, x)
+market_results()
 # Stockpiles, living costs and purchasing power
 effects(high("Paper Goods Supply", 0) + " " + low("Paper Goods Price", 101), Culture=3)
 effects(
@@ -722,6 +815,7 @@ caps = [
     "100-20*" + yes("[Modern Grace]-14") + "*" + unmet(16, 50),
 ]
 cost = f"60+min(8,2*{b('Housing Trust')})+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)+5*{law('Universal Welfare')}+3*{law('Poor Relief')}-4*{law('Consumption Levy')}-5*{law('Heavy Taxation')}+4*{law('Light Taxation')}-floor([War Fatigue]/10)-10*{yes('[Depression Turns]')}+6*{yes('[Relief Turns]')}+min(5,[Medical Supplies Supply])"
+cost += "+[Basic Variety]+[Food Benefit]-3*[Rationing]"
 setval("Target Standard of Living", "max(1,min(" + ",".join(caps + [cost]) + "))")
 initial = "max(48-100*[Standard of Living],[Standard of Living])"
 setval(
@@ -752,26 +846,6 @@ buildings.append(
 )
 
 
-def census(key, kr, expr):
-    metric(key, kr, expr, True)
-    resources[-1]["uniques"][-1] = "Not shown on world screen " + low(
-        "[Household Census] Buildings", 1
-    )
-
-
-census(
-    "Upper Households",
-    "상류층 인구",
-    f"min(floor({pop}/8),{b('Bank')}+{b('Stock Exchange')})",
-)
-census(
-    "Middle Households",
-    "중산층 인구",
-    f"min(floor({pop}/2),floor({pop}/6)+{b('Market')}+{b('University')}+{b('Workshop')})",
-)
-census(
-    "Working Households", "하류층 인구", pop + "-[Middle Households]-[Upper Households]"
-)
 for group, label, term in [
     (
         "Working",
@@ -789,6 +863,10 @@ for group, label, term in [
         f"5+min(10,floor([Private Capital]/20))-5*{law('Graduated Income Tax')}-10*{yes('[Depression Turns]')}",
     ),
 ]:
+    if group == "Middle":
+        term += "+[Middle Variety]+[Premium Consumption]"
+    if group == "Upper":
+        term += f"+[Elite Variety]+2*[Premium Consumption]-2*{law('Luxury Excise')}-4*{law('Progressive Duties')}-6*{law('Sumptuary Code')}"
     census(
         group + " Living Standards",
         label + " 생활 수준",
@@ -864,9 +942,10 @@ effects(
 )
 effects(high("Relief Turns", 0), growth=10, Production=10, Gold=-10)
 invest = f"{b('Market')}+2*{b('Bank')}+3*{b('Stock Exchange')}+min(1,floor([Standard of Living]/70))+{law('Laissez Faire')}+{law('Public Banking')}"
+invest += f"+min(3,floor([High Returns]/3))+{law('Private Concessions')}-{law('Nationalized Mines')}"
 setval(
     "Private Capital",
-    f"min(999,[Private Capital]+floor(({invest})*(4-3*{yes('[Depression Turns]')})/4))",
+    f"max(0,min(999,[Private Capital]+floor(({invest})*(4-3*{yes('[Depression Turns]')})/4)))",
     True,
 )
 resources[-1]["uniques"] += [
@@ -896,8 +975,14 @@ resources[-1]["uniques"] = [
         "고정 가격 기준 국내 생산에서 공급 가능한 중간재 사용액을 뺍니다. 경제 승리 활성화 시 GDP 10000과 생활 수준 70을 동시에 달성하면 승리합니다.",
     ),
 ]
-metric("GDP per Person", "1인당 실질 GDP", "floor([Real GDP]/max(1,[Domestic Population]))")
-metric("Economic Progress", "경제 승리 달성률", "min(100,floor([Real GDP]/100),floor(100*[Standard of Living]/70))")
+metric(
+    "GDP per Person", "1인당 실질 GDP", "floor([Real GDP]/max(1,[Domestic Population]))"
+)
+metric(
+    "Economic Progress",
+    "경제 승리 달성률",
+    "min(100,floor([Real GDP]/100),floor(100*[Standard of Living]/70))",
+)
 metric(
     "GDP Index",
     "GDP 지수",
@@ -925,7 +1010,7 @@ metric("Market Age", "시장 운영 기간", "min(9999,[Market Age]+1)")
 metric(
     "Social Unrest",
     "사회 불만",
-    f"min(100,max(0,[Social Unrest]-2+2*{yes('30-[Working Living Standards]')}+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}))",
+    f"min(100,max(0,[Social Unrest]-2+2*{yes('30-[Working Living Standards]')}+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}-{law('Progressive Duties')}))",
     True,
 )
 metric(
@@ -1032,7 +1117,7 @@ def event(i, en, kr, body, kbody, *options):
     )
     cond = (
         between("Next Incident", i, i)
-        if i > 9
+        if 9 < i < 60 or i >= 71
         else low("Next Incident", 1) + " " + between("Incident Roll", i, i)
     )
     rules.append(
@@ -1370,6 +1455,7 @@ event(
         {"Demobilization": 0},
     ),
 )
+exec(Path(__file__).with_name("shocks.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("assembly.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("reports.py").read_text(encoding="utf-8"))
 (d / "Events.json").write_text(

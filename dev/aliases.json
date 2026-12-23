@@ -27,6 +27,12 @@
   "Ledger Alert Medical Supplies Shortage": "ResourceIcons/Medical Supplies Price",
   "Ledger Alert Consumer Electronics Shortage": "ResourceIcons/Consumer Electronics Price",
   "Ledger Alert Computing Equipment Shortage": "ResourceIcons/Computing Equipment Price",
+  "Ledger Alert Construction Materials Shortage": "ResourceIcons/Construction Materials Price",
+  "Ledger Alert Processed Food Shortage": "ResourceIcons/Processed Food Price",
+  "Ledger Alert Fuel Shortage": "ResourceIcons/Fuel Price",
+  "Ledger Alert Luxury Clothes Shortage": "ResourceIcons/Luxury Clothes Price",
+  "Ledger Alert Pleasure Goods Shortage": "ResourceIcons/Pleasure Goods Price",
+  "Ledger Alert Luxury Goods Shortage": "ResourceIcons/Luxury Goods Price",
   "Ledger Alert Foodstuffs Surplus": "ResourceIcons/Foodstuffs Price",
   "Ledger Alert Timber Surplus": "ResourceIcons/Timber Price",
   "Ledger Alert Industrial Iron Surplus": "ResourceIcons/Industrial Iron Price",
@@ -44,5 +50,11 @@
   "Ledger Alert Motor Vehicles Surplus": "ResourceIcons/Motor Vehicles Price",
   "Ledger Alert Medical Supplies Surplus": "ResourceIcons/Medical Supplies Price",
   "Ledger Alert Consumer Electronics Surplus": "ResourceIcons/Consumer Electronics Price",
-  "Ledger Alert Computing Equipment Surplus": "ResourceIcons/Computing Equipment Price"
+  "Ledger Alert Computing Equipment Surplus": "ResourceIcons/Computing Equipment Price",
+  "Ledger Alert Construction Materials Surplus": "ResourceIcons/Construction Materials Price",
+  "Ledger Alert Processed Food Surplus": "ResourceIcons/Processed Food Price",
+  "Ledger Alert Fuel Surplus": "ResourceIcons/Fuel Price",
+  "Ledger Alert Luxury Clothes Surplus": "ResourceIcons/Luxury Clothes Price",
+  "Ledger Alert Pleasure Goods Surplus": "ResourceIcons/Pleasure Goods Price",
+  "Ledger Alert Luxury Goods Surplus": "ResourceIcons/Luxury Goods Price"
 }

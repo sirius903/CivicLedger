@@ -132,6 +132,31 @@ stats_kr = {
     "Production": "생산력",
 }
 notes = {
+    "Private Concessions": (
+        "Iron and coal bonus, private capital +1",
+        "철·석탄 증산, 민간 자본 +1",
+    ),
+    "Public Mining": ("Iron and coal bonus", "철·석탄 증산"),
+    "Nationalized Mines": ("Private capital inflow −1", "민간 자본 유입 −1"),
+    "Duty Free Luxuries": ("Premium orders +1", "고급품 주문 +1"),
+    "Luxury Excise": ("Upper living standards −2", "상류층 생활 수준 −2"),
+    "Progressive Duties": (
+        "Upper living standards −4, unrest −1",
+        "상류층 생활 수준 −4, 불만 −1",
+    ),
+    "Sumptuary Code": (
+        "Premium orders −1 and upper living standards −6",
+        "고급품 주문 −1, 상류층 생활 수준 −6",
+    ),
+    "State Depots": ("Storage +5 per staple and fuel", "저장 품목별 한도 +5"),
+    "Export Licensing": (
+        "Strategic commodity quotas −1",
+        "산업철·산업탄·강재·탄약·연료의 수출 한도 −1",
+    ),
+    "War Rations": (
+        "At war, civilian fuel orders −1 and living target −3",
+        "전시 민간 연료 수요 −1, 생활 목표 −3",
+    ),
     "Laissez Faire": ("Private capital inflow +1", "민간 자본 유입 +1"),
     "Consumption Levy": ("Living target −4", "생활 목표 −4"),
     "Graduated Income Tax": ("Upper living standards −5", "상류층 생활 수준 −5"),
@@ -228,6 +253,7 @@ sections = [
     ("Economy and Finance", "경제와 재정", [0, 1, 2, 3, 4]),
     ("Labor and Society", "노동과 사회", [5, 6, 7, 8, 9]),
     ("Rights and Defense", "권리와 국방", [10, 11, 12, 13]),
+    ("Resource Governance", "자원과 산업", [14, 15, 16]),
 ]
 for group, kr, ids in sections:
     items = [

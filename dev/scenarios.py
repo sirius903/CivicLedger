@@ -142,8 +142,8 @@ for row in json.loads((dev.parent / "jsons/Events.json").read_text()):
         assert policy.triggerChoice(c, None)
         assert value(row["name"][8:] + " Statute") == i
         total += 1
-assert total == 45
-print("PASS 45 laws")
+assert total == 57
+print("PASS 57 laws")
 reset()
 for row in json.loads((dev.parent / "jsons/Buildings.json").read_text())[13:]:
     if any(u.startswith("Unbuildable") for u in row.get("uniques", [])):
