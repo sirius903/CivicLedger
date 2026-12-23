@@ -202,6 +202,26 @@ buildings[-1]["civilopediaText"] = [
         )
     )
 ]
+sections = [
+    ("Economy and Finance", "경제와 재정", [0, 1, 2, 3, 4]),
+    ("Labor and Society", "노동과 사회", [5, 6, 7, 8, 9]),
+    ("Rights and Defense", "권리와 국방", [10, 11, 12, 13]),
+    ("Resource Governance", "자원과 산업", [14, 15, 16]),
+]
+parent_group = {branches[i][0]: group for group, _, ids in sections for i in ids}
+
+
+def assembly_back(en, kr, target):
+    # Human-only navigation. No changes to laws, resources or recess.
+    return dict(
+        text=tr(en, kr),
+        uniques=[
+            "Only available <for [Human player] Civilizations>",
+            f"Triggers a [{target}] event <for [Human player] Civilizations> <hidden from users>",
+        ],
+    )
+
+
 for name, key, era_id, options in branches:
     choices = []
     for i, (title, label, stats) in enumerate(options, 1):
@@ -244,28 +264,22 @@ for name, key, era_id, options in branches:
         "Vote on " + name,
         ko[name] + " 표결",
         name
-        + " · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law is free.",
+        + " · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law ends the session at no cost.",
         ko[name]
-        + " · 정치력 30 소모. 개정 시 불만 5 증가. 시행 중인 법률을 선택하면 비용 없이 유지합니다.",
-        choices + [later()],
+        + " · 정치력 30 소모. 개정 시 불만 5 증가. 시행 중인 법률을 누르면 무료로 유지하고 10턴 휴회합니다.",
+        choices + [assembly_back("Back to fields", "분야 목록으로", parent_group[name])],
     )
-sections = [
-    ("Economy and Finance", "경제와 재정", [0, 1, 2, 3, 4]),
-    ("Labor and Society", "노동과 사회", [5, 6, 7, 8, 9]),
-    ("Rights and Defense", "권리와 국방", [10, 11, 12, 13]),
-    ("Resource Governance", "자원과 산업", [14, 15, 16]),
-]
 for group, kr, ids in sections:
     items = [
         go(name, ko[name], "Vote on " + name, era_id, "DepartmentIcons/" + name)
         for name, _, era_id, _ in [branches[i] for i in ids]
     ]
-    menu(group, kr, "Select a field · " + group, "분야 선택 · " + kr, items + [later()])
+    menu(group, kr, "Select a field · " + group, "분야 선택 · " + kr, items + [assembly_back("Back to agendas", "의제 목록으로", "Legislative Session")])
 menu(
     "Legislative Session",
     "의회 개회",
-    "Choose an agenda. Only enacting a law costs 30 Political Power. Culture is unaffected.",
-    "의제를 선택하세요. 법률을 제정하거나 개정할 때만 정치력 30을 씁니다. 문화는 소모되지 않습니다.",
+    "Browse freely without ending the session. Passing a law costs 30 Political Power.",
+    "휴회 없이 여러 분야를 살펴볼 수 있습니다. 제정·개정할 때만 정치력 30을 씁니다.",
     [
         go(group, kr, group, min(branches[i][2] for i in ids))
         for group, kr, ids in sections

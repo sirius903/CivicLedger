@@ -112,11 +112,35 @@ def choose(key):
 put("Political Power", 30)
 turn()
 assert "Legislative Session" in alerts(), alerts()
+# Visit all unlocked fields in a single session, then pass a law.
+def session_state():
+    return (g.getTurns(), c.getPolicies().getStoredCulture(),
+            *(value(k) for k in ("Political Power", "Recess", "Social Unrest")),
+            *(value(row["name"][8:] + " Statute") for row in votes))
+
+
+votes = [r for r in json.loads((dev.parent / "jsons/Events.json").read_text())
+         if r["name"].startswith("Vote on ")]
+start = session_state()
+visited = set()
+for group in [x.getText() for x in available("Legislative Session") if x.getText() != "Adjourn for 10 turns"]:
+    choose(group)
+    for field in [x.getText() for x in available(group) if x.getText() != "Back to agendas"]:
+        choose(field)
+        assert alerts() == ["Vote on " + field]
+        visited.add(field)
+        choose("Back to fields")
+        assert alerts() == [group] and session_state() == start
+    choose("Back to agendas")
+    assert alerts() == ["Legislative Session"] and session_state() == start
+assert len(visited) == len(votes) == 17
+print("PASS 17 fields and 4 agendas without recess or cost")
 for name in ["Economy and Finance", "Tax Burden"]:
     choose(name)
 before = c.getPolicies().getStoredCulture()
 power = value("Political Power")
 choose("Heavy Taxation")
+assert value("Recess") == 10 and not alerts()
 assert value("Tax Burden Statute") == 3
 assert (
     c.getPolicies().getStoredCulture() == before
