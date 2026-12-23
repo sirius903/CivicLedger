@@ -1,6 +1,6 @@
 
 Ledger.png
-size: 1664, 1664
+size: 1920, 1920
 format: RGBA8888
 filter: Linear, Linear
 repeat: none
@@ -97,455 +97,539 @@ ResourceIcons/Clothing Price
   index: -1
 ResourceIcons/Clothing Trade Quota
   rotate: false
-  xy: 2, 130
+  xy: 1666, 2
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Furniture Price
   rotate: false
-  xy: 130, 130
+  xy: 1794, 2
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Furniture Trade Quota
   rotate: false
-  xy: 258, 130
+  xy: 2, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Paper Goods Price
   rotate: false
-  xy: 386, 130
+  xy: 130, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Paper Goods Trade Quota
   rotate: false
-  xy: 514, 130
+  xy: 258, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Industrial Chemicals Price
   rotate: false
-  xy: 642, 130
+  xy: 386, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Industrial Chemicals Trade Quota
   rotate: false
-  xy: 770, 130
+  xy: 514, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Farm Fertilizer Price
   rotate: false
-  xy: 898, 130
+  xy: 642, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Farm Fertilizer Trade Quota
   rotate: false
-  xy: 1026, 130
+  xy: 770, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Machinery Parts Price
   rotate: false
-  xy: 1154, 130
+  xy: 898, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Machinery Parts Trade Quota
   rotate: false
-  xy: 1282, 130
+  xy: 1026, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Ammunition Price
   rotate: false
-  xy: 1410, 130
+  xy: 1154, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Ammunition Trade Quota
   rotate: false
-  xy: 1538, 130
+  xy: 1282, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Electric Power Price
   rotate: false
-  xy: 2, 258
+  xy: 1410, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Electric Power Trade Quota
   rotate: false
-  xy: 130, 258
+  xy: 1538, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Motor Vehicles Price
   rotate: false
-  xy: 258, 258
+  xy: 1666, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Motor Vehicles Trade Quota
   rotate: false
-  xy: 386, 258
+  xy: 1794, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Medical Supplies Price
   rotate: false
-  xy: 514, 258
+  xy: 2, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Medical Supplies Trade Quota
   rotate: false
-  xy: 642, 258
+  xy: 130, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Consumer Electronics Price
   rotate: false
-  xy: 770, 258
+  xy: 258, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Consumer Electronics Trade Quota
   rotate: false
-  xy: 898, 258
+  xy: 386, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Computing Equipment Price
   rotate: false
-  xy: 1026, 258
+  xy: 514, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 ResourceIcons/Computing Equipment Trade Quota
   rotate: false
+  xy: 642, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Construction Materials Price
+  rotate: false
+  xy: 770, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Construction Materials Trade Quota
+  rotate: false
+  xy: 898, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Processed Food Price
+  rotate: false
+  xy: 1026, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Processed Food Trade Quota
+  rotate: false
   xy: 1154, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Standard of Living
+ResourceIcons/Fuel Price
   rotate: false
   xy: 1282, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Private Capital
+ResourceIcons/Fuel Trade Quota
   rotate: false
   xy: 1410, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Labor Shortage
+ResourceIcons/Luxury Clothes Price
   rotate: false
   xy: 1538, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/War Fatigue
+ResourceIcons/Luxury Clothes Trade Quota
+  rotate: false
+  xy: 1666, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Pleasure Goods Price
+  rotate: false
+  xy: 1794, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Pleasure Goods Trade Quota
   rotate: false
   xy: 2, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Labor Demand
+ResourceIcons/Luxury Goods Price
   rotate: false
   xy: 130, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Workforce
+ResourceIcons/Luxury Goods Trade Quota
   rotate: false
   xy: 258, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Spare Labor
+ResourceIcons/Standard of Living
   rotate: false
   xy: 386, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Displaced Workers
+ResourceIcons/Private Capital
   rotate: false
   xy: 514, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Staffing Ratio
+ResourceIcons/Labor Shortage
   rotate: false
   xy: 642, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Foreign Partners
+ResourceIcons/War Fatigue
   rotate: false
   xy: 770, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Supply Reserve
+ResourceIcons/Labor Demand
   rotate: false
   xy: 898, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Depression Turns
+ResourceIcons/Workforce
   rotate: false
   xy: 1026, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Real GDP
+ResourceIcons/Spare Labor
   rotate: false
   xy: 1154, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/GDP Index
+ResourceIcons/Displaced Workers
   rotate: false
   xy: 1282, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Business Confidence
+ResourceIcons/Staffing Ratio
   rotate: false
   xy: 1410, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Social Unrest
+ResourceIcons/Foreign Partners
   rotate: false
   xy: 1538, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Speculation
+ResourceIcons/Supply Reserve
+  rotate: false
+  xy: 1666, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Depression Turns
+  rotate: false
+  xy: 1794, 386
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Real GDP
   rotate: false
   xy: 2, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Political Power
+ResourceIcons/GDP Index
   rotate: false
   xy: 130, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Working Households
+ResourceIcons/Business Confidence
   rotate: false
   xy: 258, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Middle Households
+ResourceIcons/Social Unrest
   rotate: false
   xy: 386, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Upper Households
+ResourceIcons/Speculation
   rotate: false
   xy: 514, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Working Living Standards
+ResourceIcons/Political Power
   rotate: false
   xy: 642, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Middle Living Standards
+ResourceIcons/Working Households
   rotate: false
   xy: 770, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Upper Living Standards
+ResourceIcons/Middle Households
   rotate: false
   xy: 898, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Ground Deficit
+ResourceIcons/Upper Households
   rotate: false
   xy: 1026, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Armor Deficit
+ResourceIcons/Working Living Standards
   rotate: false
   xy: 1154, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Fleet Deficit
+ResourceIcons/Middle Living Standards
   rotate: false
   xy: 1282, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-ResourceIcons/Air Deficit
+ResourceIcons/Upper Living Standards
   rotate: false
   xy: 1410, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Food Cooperative
+ResourceIcons/Ground Deficit
   rotate: false
   xy: 1538, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Logging Cooperative
+ResourceIcons/Armor Deficit
+  rotate: false
+  xy: 1666, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Fleet Deficit
+  rotate: false
+  xy: 1794, 514
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+ResourceIcons/Air Deficit
   rotate: false
   xy: 2, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Iron Foundry
+BuildingIcons/Food Cooperative
   rotate: false
   xy: 130, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Tool Workshop
+BuildingIcons/Logging Cooperative
   rotate: false
   xy: 258, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Coal Mining Cooperative
+BuildingIcons/Iron Foundry
   rotate: false
   xy: 386, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Steel Mill
+BuildingIcons/Tool Workshop
   rotate: false
   xy: 514, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Textile Workshop
+BuildingIcons/Coal Mining Cooperative
   rotate: false
   xy: 642, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Furniture Workshop
+BuildingIcons/Steel Mill
   rotate: false
   xy: 770, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Shared Industrial Facilities
+BuildingIcons/Textile Workshop
   rotate: false
   xy: 898, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Consumer Cooperative
+BuildingIcons/Furniture Workshop
   rotate: false
   xy: 1026, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Market Price Board
+BuildingIcons/Shared Industrial Facilities
   rotate: false
   xy: 1154, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Investment Office
+BuildingIcons/Consumer Cooperative
   rotate: false
   xy: 1282, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Shared Logistics Network
+BuildingIcons/Market Price Board
   rotate: false
   xy: 1410, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Paper Mill
+BuildingIcons/Investment Office
   rotate: false
   xy: 1538, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Shared Logistics Network
+  rotate: false
+  xy: 1666, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Paper Mill
+  rotate: false
+  xy: 1794, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
@@ -613,485 +697,569 @@ BuildingIcons/Computer Plant
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Economic Observatory
+BuildingIcons/Brickworks
   rotate: false
   xy: 1154, 770
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Freight Terminal
+BuildingIcons/Cannery
   rotate: false
   xy: 1282, 770
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Housing Trust
+BuildingIcons/Oil Refinery
   rotate: false
   xy: 1410, 770
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Research Fund
+BuildingIcons/Tailor House
   rotate: false
   xy: 1538, 770
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Food Cooperative Expansion
+BuildingIcons/Roastery
+  rotate: false
+  xy: 1666, 770
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Artisan Guild
+  rotate: false
+  xy: 1794, 770
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Economic Observatory
   rotate: false
   xy: 2, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Logging Cooperative Expansion
+BuildingIcons/Freight Terminal
   rotate: false
   xy: 130, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Iron Foundry Expansion
+BuildingIcons/Housing Trust
   rotate: false
   xy: 258, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Tool Workshop Expansion
+BuildingIcons/Research Fund
   rotate: false
   xy: 386, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Coal Mining Cooperative Expansion
+BuildingIcons/Synthetic Fuel Works
   rotate: false
   xy: 514, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Steel Mill Expansion
+BuildingIcons/Oil Generator
   rotate: false
   xy: 642, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Textile Workshop Expansion
+BuildingIcons/Fishing Pier
   rotate: false
   xy: 770, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Furniture Workshop Expansion
+BuildingIcons/Livestock Market
   rotate: false
   xy: 898, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Household Census
+BuildingIcons/Grain Mill
   rotate: false
   xy: 1026, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-BuildingIcons/Legislative Hall
+BuildingIcons/Tannery
   rotate: false
   xy: 1154, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-VictoryTypeIcons/Economic
+BuildingIcons/Food Cooperative Expansion
   rotate: false
   xy: 1282, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Economic Order
+BuildingIcons/Logging Cooperative Expansion
   rotate: false
   xy: 1410, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Agrarian Economy
+BuildingIcons/Iron Foundry Expansion
   rotate: false
   xy: 1538, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Commercial Economy
+BuildingIcons/Tool Workshop Expansion
+  rotate: false
+  xy: 1666, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Coal Mining Cooperative Expansion
+  rotate: false
+  xy: 1794, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Steel Mill Expansion
   rotate: false
   xy: 2, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/State Intervention
+BuildingIcons/Textile Workshop Expansion
   rotate: false
   xy: 130, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Laissez Faire
+BuildingIcons/Furniture Workshop Expansion
   rotate: false
   xy: 258, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Central Planning
+BuildingIcons/Household Census
   rotate: false
   xy: 386, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Cooperative Economy
+BuildingIcons/Legislative Hall
   rotate: false
   xy: 514, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Revenue Code
+VictoryTypeIcons/Economic
   rotate: false
   xy: 642, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Land Levy
+DepartmentIcons/Economic Order
   rotate: false
   xy: 770, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Consumption Levy
+LawIcons/Agrarian Economy
   rotate: false
   xy: 898, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Graduated Income Tax
+LawIcons/Commercial Economy
   rotate: false
   xy: 1026, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Tax Burden
+LawIcons/State Intervention
   rotate: false
   xy: 1154, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Light Taxation
+LawIcons/Laissez Faire
   rotate: false
   xy: 1282, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Moderate Taxation
+LawIcons/Central Planning
   rotate: false
   xy: 1410, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Heavy Taxation
+LawIcons/Cooperative Economy
   rotate: false
   xy: 1538, 1026
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Trade Law
+DepartmentIcons/Revenue Code
+  rotate: false
+  xy: 1666, 1026
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Land Levy
+  rotate: false
+  xy: 1794, 1026
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Consumption Levy
   rotate: false
   xy: 2, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Closed Markets
+LawIcons/Graduated Income Tax
   rotate: false
   xy: 130, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Protective Tariffs
+DepartmentIcons/Tax Burden
   rotate: false
   xy: 258, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Open Markets
+LawIcons/Light Taxation
   rotate: false
   xy: 386, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Banking Law
+LawIcons/Moderate Taxation
   rotate: false
   xy: 514, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Reserve Banking
+LawIcons/Heavy Taxation
   rotate: false
   xy: 642, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Credit Expansion
+DepartmentIcons/Trade Law
   rotate: false
   xy: 770, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Public Banking
+LawIcons/Closed Markets
   rotate: false
   xy: 898, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Labor Code
+LawIcons/Protective Tariffs
   rotate: false
   xy: 1026, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Factory Discipline
+LawIcons/Open Markets
   rotate: false
   xy: 1154, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Limited Hours
+DepartmentIcons/Banking Law
   rotate: false
   xy: 1282, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Collective Bargaining
+LawIcons/Reserve Banking
   rotate: false
   xy: 1410, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Social Insurance
+LawIcons/Credit Expansion
   rotate: false
   xy: 1538, 1154
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Private Charity
+LawIcons/Public Banking
+  rotate: false
+  xy: 1666, 1154
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+DepartmentIcons/Labor Code
+  rotate: false
+  xy: 1794, 1154
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Factory Discipline
   rotate: false
   xy: 2, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Poor Relief
+LawIcons/Limited Hours
   rotate: false
   xy: 130, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Universal Welfare
+LawIcons/Collective Bargaining
   rotate: false
   xy: 258, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/School Law
+DepartmentIcons/Social Insurance
   rotate: false
   xy: 386, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Apprenticeships
+LawIcons/Private Charity
   rotate: false
   xy: 514, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Parish Schools
+LawIcons/Poor Relief
   rotate: false
   xy: 642, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Public Schools Act
+LawIcons/Universal Welfare
   rotate: false
   xy: 770, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Health Law
+DepartmentIcons/School Law
   rotate: false
   xy: 898, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Private Clinics
+LawIcons/Apprenticeships
   rotate: false
   xy: 1026, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Local Hospitals
+LawIcons/Parish Schools
   rotate: false
   xy: 1154, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/National Health Service
+LawIcons/Public Schools Act
   rotate: false
   xy: 1282, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Child Labor Law
+DepartmentIcons/Health Law
   rotate: false
   xy: 1410, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Child Employment
+LawIcons/Private Clinics
   rotate: false
   xy: 1538, 1282
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Restricted Child Labor
+LawIcons/Local Hospitals
+  rotate: false
+  xy: 1666, 1282
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/National Health Service
+  rotate: false
+  xy: 1794, 1282
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+DepartmentIcons/Child Labor Law
   rotate: false
   xy: 2, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Compulsory Schooling
+LawIcons/Child Employment
   rotate: false
   xy: 130, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Rights of Women
+LawIcons/Restricted Child Labor
   rotate: false
   xy: 258, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Property Rights
+LawIcons/Compulsory Schooling
   rotate: false
   xy: 386, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Equal Employment
+DepartmentIcons/Rights of Women
   rotate: false
   xy: 514, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Equal Suffrage
+LawIcons/Property Rights
   rotate: false
   xy: 642, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Land Tenure
+LawIcons/Equal Employment
   rotate: false
   xy: 770, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Tenant Farming
+LawIcons/Equal Suffrage
   rotate: false
   xy: 898, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Smallholdings
+DepartmentIcons/Land Tenure
   rotate: false
   xy: 1026, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Land Reform
+LawIcons/Tenant Farming
   rotate: false
   xy: 1154, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-DepartmentIcons/Migration Law
+LawIcons/Smallholdings
   rotate: false
   xy: 1282, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Border Controls
+LawIcons/Land Reform
   rotate: false
   xy: 1410, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LawIcons/Skilled Migration
+DepartmentIcons/Migration Law
   rotate: false
   xy: 1538, 1410
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Border Controls
+  rotate: false
+  xy: 1666, 1410
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Skilled Migration
+  rotate: false
+  xy: 1794, 1410
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
@@ -1131,58 +1299,163 @@ LawIcons/Mass Mobilization
   orig: 124, 124
   offset: 0, 0
   index: -1
-LedgerEvents/Default
+DepartmentIcons/Extraction Policy
   rotate: false
   xy: 642, 1538
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
-LedgerEvents/Session
+LawIcons/Village Holdings
   rotate: false
   xy: 770, 1538
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
+LawIcons/Private Concessions
+  rotate: false
+  xy: 898, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Public Mining
+  rotate: false
+  xy: 1026, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Nationalized Mines
+  rotate: false
+  xy: 1154, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+DepartmentIcons/Luxury Duties
+  rotate: false
+  xy: 1282, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Duty Free Luxuries
+  rotate: false
+  xy: 1410, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Luxury Excise
+  rotate: false
+  xy: 1538, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Progressive Duties
+  rotate: false
+  xy: 1666, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Sumptuary Code
+  rotate: false
+  xy: 1794, 1538
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+DepartmentIcons/Reserve Policy
+  rotate: false
+  xy: 2, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Free Circulation
+  rotate: false
+  xy: 130, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/State Depots
+  rotate: false
+  xy: 258, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/Export Licensing
+  rotate: false
+  xy: 386, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LawIcons/War Rations
+  rotate: false
+  xy: 514, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LedgerEvents/Default
+  rotate: false
+  xy: 642, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+LedgerEvents/Session
+  rotate: false
+  xy: 770, 1666
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
 BuildingIcons/National Economic Report
   rotate: false
-  xy: 1538, 770
+  xy: 386, 898
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Standard of Living
   rotate: false
-  xy: 1282, 258
+  xy: 386, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Ground Deficit
   rotate: false
-  xy: 1026, 514
+  xy: 1538, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Armor Deficit
   rotate: false
-  xy: 1154, 514
+  xy: 1666, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Fleet Deficit
   rotate: false
-  xy: 1282, 514
+  xy: 1794, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Air Deficit
   rotate: false
-  xy: 1410, 514
+  xy: 2, 642
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
@@ -1203,28 +1476,28 @@ BuildingIcons/Ledger Alert Clothing Shortage
   index: -1
 BuildingIcons/Ledger Alert Social Unrest
   rotate: false
-  xy: 1538, 386
+  xy: 386, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Business Confidence
   rotate: false
-  xy: 1410, 386
+  xy: 258, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Speculation
   rotate: false
-  xy: 2, 514
+  xy: 514, 514
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Staffing
   rotate: false
-  xy: 642, 386
+  xy: 1410, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
@@ -1266,77 +1539,119 @@ BuildingIcons/Ledger Alert Steel Shortage
   index: -1
 BuildingIcons/Ledger Alert Furniture Shortage
   rotate: false
-  xy: 130, 130
+  xy: 1794, 2
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Paper Goods Shortage
   rotate: false
-  xy: 386, 130
+  xy: 130, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Industrial Chemicals Shortage
   rotate: false
-  xy: 642, 130
+  xy: 386, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Farm Fertilizer Shortage
   rotate: false
-  xy: 898, 130
+  xy: 642, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Machinery Parts Shortage
   rotate: false
-  xy: 1154, 130
+  xy: 898, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Ammunition Shortage
   rotate: false
-  xy: 1410, 130
+  xy: 1154, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Electric Power Shortage
   rotate: false
-  xy: 2, 258
+  xy: 1410, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Motor Vehicles Shortage
   rotate: false
-  xy: 258, 258
+  xy: 1666, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Medical Supplies Shortage
   rotate: false
-  xy: 514, 258
+  xy: 2, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Consumer Electronics Shortage
   rotate: false
-  xy: 770, 258
+  xy: 258, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Computing Equipment Shortage
   rotate: false
+  xy: 514, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Construction Materials Shortage
+  rotate: false
+  xy: 770, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Processed Food Shortage
+  rotate: false
   xy: 1026, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Fuel Shortage
+  rotate: false
+  xy: 1282, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Luxury Clothes Shortage
+  rotate: false
+  xy: 1538, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Pleasure Goods Shortage
+  rotate: false
+  xy: 1794, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Luxury Goods Shortage
+  rotate: false
+  xy: 130, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
@@ -1392,77 +1707,119 @@ BuildingIcons/Ledger Alert Clothing Surplus
   index: -1
 BuildingIcons/Ledger Alert Furniture Surplus
   rotate: false
-  xy: 130, 130
+  xy: 1794, 2
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Paper Goods Surplus
   rotate: false
-  xy: 386, 130
+  xy: 130, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Industrial Chemicals Surplus
   rotate: false
-  xy: 642, 130
+  xy: 386, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Farm Fertilizer Surplus
   rotate: false
-  xy: 898, 130
+  xy: 642, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Machinery Parts Surplus
   rotate: false
-  xy: 1154, 130
+  xy: 898, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Ammunition Surplus
   rotate: false
-  xy: 1410, 130
+  xy: 1154, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Electric Power Surplus
   rotate: false
-  xy: 2, 258
+  xy: 1410, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Motor Vehicles Surplus
   rotate: false
-  xy: 258, 258
+  xy: 1666, 130
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Medical Supplies Surplus
   rotate: false
-  xy: 514, 258
+  xy: 2, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Consumer Electronics Surplus
   rotate: false
-  xy: 770, 258
+  xy: 258, 258
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
   index: -1
 BuildingIcons/Ledger Alert Computing Equipment Surplus
   rotate: false
+  xy: 514, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Construction Materials Surplus
+  rotate: false
+  xy: 770, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Processed Food Surplus
+  rotate: false
   xy: 1026, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Fuel Surplus
+  rotate: false
+  xy: 1282, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Luxury Clothes Surplus
+  rotate: false
+  xy: 1538, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Pleasure Goods Surplus
+  rotate: false
+  xy: 1794, 258
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ledger Alert Luxury Goods Surplus
+  rotate: false
+  xy: 130, 386
   size: 124, 124
   orig: 124, 124
   offset: 0, 0
