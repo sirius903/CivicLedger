@@ -32,7 +32,11 @@ for i, x in enumerate(goods):
     for j, suffix in enumerate([" Price", " Trade Quota"]):
         put(
             "ResourceIcons/" + x + suffix,
-            "base" + str(2 * i + j) if i < 8 else "0-" + str(i - 8),
+            (
+                "base" + str(2 * i + j)
+                if i < 8
+                else ("0-" + str(i - 8) if i < 18 else "4-" + str(i - 18))
+            ),
             "keep" if i < 8 else ("trade" if j else "std"),
         )
 for idx, item in enumerate(
@@ -76,6 +80,13 @@ for i, name in enumerate(buildings):
         continue
     if i < 13:
         put("BuildingIcons/" + name, "base" + str(i + 20), "keep")
+    elif 23 <= i <= 28:
+        put("BuildingIcons/" + name, "4-" + str(i - 17))
+    elif 33 <= i <= 38:
+        put(
+            "BuildingIcons/" + name,
+            ["4-27", "4-28", "4-29", "4-15", "4-7", "4-9"][i - 33],
+        )
     elif name.endswith(" Expansion"):
         put(
             "BuildingIcons/" + name,
@@ -87,20 +98,28 @@ for i, name in enumerate(buildings):
     elif name == "Household Census":
         put("BuildingIcons/" + name, "0-27")
     else:
-        put("BuildingIcons/" + name, "0-" + str(i - 3))
+        put("BuildingIcons/" + name, "0-" + str(i - (9 if i >= 29 else 3)))
 put("VictoryTypeIcons/Economic", "0-24", "white")
 laws = [x for x in load("Events") if x["name"].startswith("Vote on ")]
 idx = 0
 for i, row in enumerate(laws):
-    put("DepartmentIcons/" + row["name"][8:], "3-" + str(15 + i), "white")
+    put(
+        "DepartmentIcons/" + row["name"][8:],
+        "3-" + str(15 + i) if i < 14 else "4-" + str(i - 2),
+        "white",
+    )
     for option in row["choices"][:-1:2]:
         put(
             "LawIcons/" + option["text"],
-            str(2 + idx // 30) + "-" + str(idx % 30),
+            (
+                str(2 + idx // 30) + "-" + str(idx % 30)
+                if idx < 45
+                else "4-" + str(idx - 30)
+            ),
             "white",
         )
         idx += 1
-assert idx == 45
+assert idx == 57
 put("LedgerEvents/Default", "0-29", "white")
 put("LedgerEvents/Session", "0-26", "white")
 for event in load("Events"):

@@ -55,6 +55,7 @@ for i, target in enumerate(
         "Ledger Laws",
         "Ledger War",
         "Ledger Risks",
+        "Ledger Resources",
     ]
 ):
     assert check() and book.getStatBuyCost(city, gold) == 0
@@ -74,12 +75,12 @@ for i, target in enumerate(
         click(page, -2)
     print(target, len(rows(target)))
     if target == "Ledger Laws":
-        assert len(rows(target)) == 16
+        assert len(rows(target)) == 19
     click(target, -2)
     click(home, -1)
     assert check() and not alerts() and not c.getGold() and turn == g.getTurns()
     assert cc.currentConstructionName() == "Warrior" and cc.getWorkDone("Warrior") == 7
-print("PASS seven sections, nested pages, repeat purchases, no cost or queue loss")
+print("PASS eight sections, nested pages, repeat purchases, no cost or queue loss")
 for page in rs.getEvents().values():
     if not page.getName().startswith("Ledger "):
         continue
@@ -91,7 +92,7 @@ print("PASS report rows and building hide all mechanics")
 
 res = json.loads((dev.parent / "jsons/TileResources.json").read_text())
 items = [x["name"] for x in res if x["name"].endswith(" Price")]
-assert len(items) == 18
+assert len(items) == 24
 for x in items[8:]:
     put(x[:-6] + " Unlocked", 1)
 tabs = ["Ledger " + x.getText() for x in rows("Ledger Markets")[:-2]]
@@ -99,10 +100,10 @@ for n in range(136):
     for i, x in enumerate(items):
         put(x, 40 + (n + i) % 136)
     actual = [r.getText() for page in tabs for r in rows(page)[:-2]]
-    assert len(actual) == 18 and all(
+    assert len(actual) == 24 and all(
         f"{x[:-6]} · {40+(n+i)%136}" in actual for i, x in enumerate(items)
     ), actual
-print("PASS 2448 price values")
+print("PASS 3264 price values")
 assert {x["name"] for x in res if "Not shown on world screen" not in x["uniques"]} == {
     "Political Power",
     "Real GDP",
@@ -164,7 +165,7 @@ for alert in list(defs)[1:]:
     put(alert + " Flag", 0)
     step()
     assert len(notices(c)) == 2
-print("PASS 45 personal warning triggers, recovery, rearm and cap")
+print("PASS 57 personal warning triggers, recovery, rearm and cap")
 
 # Simulate real settlements in the demo, including the recovery between two spikes.
 g = files.gameInfoFromString((dev.parent / "DEMO.txt").read_text())

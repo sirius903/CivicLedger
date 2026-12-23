@@ -9,6 +9,19 @@ buildings = json.loads((dev.parent / "jsons/Buildings.json").read_text())
 for row in buildings:
     if "requiredTech" in row:
         c.getTech().addTechnology(row["requiredTech"], False)
+# Exclude pillaging in this production fixture. The industry test covers
+# deliberate loss of a deposit and the long game keeps barbarians enabled.
+g.getGameParameters().setNoBarbarians(True)
+barbarians = next(p for p in g.getCivilizations() if p.isBarbarian())
+
+
+def clear_raiders():
+    # The demo was created with active camps, which can still spawn units.
+    for unit in list(barbarians.getUnits().getCivUnits().iterator()):
+        unit.destroy(True)
+
+
+clear_raiders()
 sites = [city]
 for tile in sorted(
     g.getTileMap().getValues(), key=lambda t: t.aerialDistanceTo(city.getCenterTile())
@@ -30,12 +43,14 @@ for x in sites:
         row["name"]
         for row in buildings
         if row["name"] != "Shared Logistics Network"
-        and "Unbuildable" not in row.get("uniques", [])
+        and not any(u.startswith("Unbuildable") for u in row.get("uniques", []))
     ]:
         if not cc.isBuilt(name):
             cc.addBuilding(name)
 v = c.getResourceAmount
+assert len(sites) == 6
 won = False
+wheat_farms = []
 for step, pop in enumerate((24, 18, 18, 18, 18)):
     if step == 2:
         for x in sites:
@@ -43,7 +58,7 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
             for tile in g.getTileMap().getValues():
                 if farms >= 3:
                     break
-                if tile.getCity() != x:
+                if tile.getCity() != x or tile.aerialDistanceTo(x.getCenterTile()) > 2:
                     continue
                 if (
                     tile.isCityCenter()
@@ -51,21 +66,32 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
                     or tile.getBaseTerrain() in ("Mountain", "Snow")
                 ):
                     continue
+                tile.setTileResource("Wheat", True)
                 tile.setImprovement("Farm")
 
+                wheat_farms.append((x, tile))
                 farms += 1
     for _ in range(5):
+        clear_raiders()
         for x in sites:
             x.getPopulation().setPopulation(pop)
             x.getPopulation().setFoodStored(40)
-        for tile in g.getTileMap().getValues():
-            if (
-                tile.getOwner() == c
-                and tile.getImprovement() == "Farm"
-                and not tile.isCityCenter()
-            ):
-                tile.getCity().workTile(tile)
+        # Work and lock the same plots a human player would select. Reallocate
+        # other citizens normally so the test never assigns more than population.
+        for owner, tile in wheat_farms:
+            worker = tile.getWorkingCity()
+            if worker is not None and worker != owner:
+                worker.stopWorkingTile(tile)
+            owner.workTile(tile)
+            owner.lockTile(tile)
+        for x in sites:
+            x.reassignPopulation(False)
         g.nextTurn(None, False)
+        if wheat_farms:
+            for owner, tile in wheat_farms:
+                if not owner.isWorked(tile) or not tile.matchesFilter("{Wheat} {improved}", c):
+                    print("changed", tile, owner.getName(), owner.isWorked(tile), tile.isLocked(), tile.isPillaged())
+            assert v("Available Wheat") >= len(wheat_farms), (v("Available Wheat"), len(wheat_farms))
     print(
         len(sites),
         pop,
@@ -74,6 +100,7 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
             for n in [
                 "Domestic Population",
                 "Staffing Ratio",
+                "Available Wheat",
                 "Foodstuffs Supply",
                 "Foodstuffs Price",
                 "Clothing Price",

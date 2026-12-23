@@ -34,6 +34,18 @@ base15|keep|ResourceIcons/Furniture Trade Quota
 0-8|trade|ResourceIcons/Consumer Electronics Trade Quota
 0-9|std|ResourceIcons/Computing Equipment Price
 0-9|trade|ResourceIcons/Computing Equipment Trade Quota
+4-0|std|ResourceIcons/Construction Materials Price
+4-0|trade|ResourceIcons/Construction Materials Trade Quota
+4-1|std|ResourceIcons/Processed Food Price
+4-1|trade|ResourceIcons/Processed Food Trade Quota
+4-2|std|ResourceIcons/Fuel Price
+4-2|trade|ResourceIcons/Fuel Trade Quota
+4-3|std|ResourceIcons/Luxury Clothes Price
+4-3|trade|ResourceIcons/Luxury Clothes Trade Quota
+4-4|std|ResourceIcons/Pleasure Goods Price
+4-4|trade|ResourceIcons/Pleasure Goods Trade Quota
+4-5|std|ResourceIcons/Luxury Goods Price
+4-5|trade|ResourceIcons/Luxury Goods Trade Quota
 base16|keep|ResourceIcons/Standard of Living
 base17|keep|ResourceIcons/Private Capital
 base19|keep|ResourceIcons/Labor Shortage
@@ -85,10 +97,22 @@ base32|keep|BuildingIcons/Shared Logistics Network
 0-17|std|BuildingIcons/Medical Laboratory
 0-18|std|BuildingIcons/Electronics Plant
 0-19|std|BuildingIcons/Computer Plant
+4-6|std|BuildingIcons/Brickworks
+4-7|std|BuildingIcons/Cannery
+4-8|std|BuildingIcons/Oil Refinery
+4-9|std|BuildingIcons/Tailor House
+4-10|std|BuildingIcons/Roastery
+4-11|std|BuildingIcons/Artisan Guild
 0-20|std|BuildingIcons/Economic Observatory
 0-21|std|BuildingIcons/Freight Terminal
 0-22|std|BuildingIcons/Housing Trust
 0-23|std|BuildingIcons/Research Fund
+4-27|std|BuildingIcons/Synthetic Fuel Works
+4-28|std|BuildingIcons/Oil Generator
+4-29|std|BuildingIcons/Fishing Pier
+4-15|std|BuildingIcons/Livestock Market
+4-7|std|BuildingIcons/Grain Mill
+4-9|std|BuildingIcons/Tannery
 base20|expand|BuildingIcons/Food Cooperative Expansion
 base21|expand|BuildingIcons/Logging Cooperative Expansion
 base22|expand|BuildingIcons/Iron Foundry Expansion
@@ -159,5 +183,20 @@ base27|expand|BuildingIcons/Furniture Workshop Expansion
 3-12|white|LawIcons/Volunteer Service
 3-13|white|LawIcons/Reserve Duty
 3-14|white|LawIcons/Mass Mobilization
+4-12|white|DepartmentIcons/Extraction Policy
+4-15|white|LawIcons/Village Holdings
+4-16|white|LawIcons/Private Concessions
+4-17|white|LawIcons/Public Mining
+4-18|white|LawIcons/Nationalized Mines
+4-13|white|DepartmentIcons/Luxury Duties
+4-19|white|LawIcons/Duty Free Luxuries
+4-20|white|LawIcons/Luxury Excise
+4-21|white|LawIcons/Progressive Duties
+4-22|white|LawIcons/Sumptuary Code
+4-14|white|DepartmentIcons/Reserve Policy
+4-23|white|LawIcons/Free Circulation
+4-24|white|LawIcons/State Depots
+4-25|white|LawIcons/Export Licensing
+4-26|white|LawIcons/War Rations
 0-29|white|LedgerEvents/Default
 0-26|white|LedgerEvents/Session

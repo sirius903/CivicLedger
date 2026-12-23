@@ -1,4 +1,4 @@
-"""CivicLedger 0.2.2. Executed by economy.py after the last market calculation."""
+"""CivicLedger 0.3.0. Executed by economy.py after the last market calculation."""
 
 core = {"Real GDP", "Standard of Living", "Political Power", "Private Capital"}
 for obj in resources:
@@ -121,7 +121,9 @@ def series(key, cap, suffix="", parent=home):
 def panel(key, en, kr, fields):
     rows = []
     for field, cap in fields:
-        rows += series(field, cap, "%" if field in ("Staffing Ratio", "Economic Progress") else "")
+        rows += series(
+            field, cap, "%" if field in ("Staffing Ratio", "Economic Progress") else ""
+        )
     page(key, en, kr, rows)
 
 
@@ -188,6 +190,8 @@ groups = [
     ("Household goods", "생활 소비재", [0, 6, 7, 8, 15]),
     ("Raw materials", "원재료와 공구", [1, 2, 3, 4, 5]),
     ("Industrial products", "산업재와 군수품", [9, 10, 11, 12, 13]),
+    ("Resource industries", "자원 가공과 연료", [18, 19, 20]),
+    ("Premium products", "고급 소비재", [21, 22, 23]),
     ("Advanced products", "첨단 소비재", [14, 16, 17]),
 ]
 tabs = []
@@ -218,23 +222,58 @@ for en, kr, ids in groups:
         details = []
         for suffix in (" Output", " Demand", " Supply"):
             details += series(x + suffix, 120 if i in (0, 1, 3, 6) else 60, parent=key)
-        for suffix, sign, local in [(" Surplus", "+", "초과"), (" Shortfall", "-", "부족")]:
+        for suffix, sign, local in [
+            (" Surplus", "+", "초과"),
+            (" Shortfall", "-", "부족"),
+        ]:
             field = x + suffix
             for n in range(1, 32):
                 label = str(n) if n <= 30 else "31+"
-                details.append(nav("Balance · " + sign + label, local + " · " + label, key,
-                                   between(field, n, n) if n <= 30 else high(field, 30)))
-        details.append(nav("Balanced", "수급 균형", key, low(x + " Shortfall", 1) + " " + low(x + " Surplus", 1)))
+                details.append(
+                    nav(
+                        "Balance · " + sign + label,
+                        local + " · " + label,
+                        key,
+                        between(field, n, n) if n <= 30 else high(field, 30),
+                    )
+                )
+        details.append(
+            nav(
+                "Balanced",
+                "수급 균형",
+                key,
+                low(x + " Shortfall", 1) + " " + low(x + " Surplus", 1),
+            )
+        )
         for n in range(0, 101, 10):
             label = f"{n}–{n+9}%" if n < 100 else "100%"
-            details.append(nav("Coverage · " + label, "수요 충족률 · " + label, key,
-                               high(demand(x), 0) + " " + between(x + " Coverage", n, min(n+9,100))))
+            details.append(
+                nav(
+                    "Coverage · " + label,
+                    "수요 충족률 · " + label,
+                    key,
+                    high(demand(x), 0)
+                    + " "
+                    + between(x + " Coverage", n, min(n + 9, 100)),
+                )
+            )
         details.append(nav("No demand", "수요 없음", key, low(demand(x), 1)))
         if i in stored:
             for row in series(x + " Inventory", 30, parent=key):
-                row["uniques"].insert(0, "Only available " + high("Depot Limit", 0))
+                row["uniques"].insert(
+                    0,
+                    "Only available "
+                    + high("Food Storage" if not i else "Depot Limit", 0),
+                )
                 details.append(row)
-        details.append(nav("Delivery debt", "이전 수출 미납분 발생", key, high(x + " Delivery Debt", 0)))
+        details.append(
+            nav(
+                "Delivery debt",
+                "이전 수출 미납분 발생",
+                key,
+                high(x + " Delivery Debt", 0),
+            )
+        )
         page(
             "Ledger Details " + x,
             x,
@@ -311,7 +350,14 @@ def warning(key, kr, source, trigger, reset, guard=""):
         )
     )
     check = "Check " + alert
-    risk_rows.append(nav("Risk · " + key, kr.removesuffix(" 보고서"), home, (trigger + " " + guard).strip()))
+    risk_rows.append(
+        nav(
+            "Risk · " + key,
+            kr.removesuffix(" 보고서"),
+            home,
+            (trigger + " " + guard).strip(),
+        )
+    )
     show = " ".join([trigger, low(flag, 1), low(budget, 2), guard]).strip()
     silent(
         check,
@@ -349,11 +395,7 @@ def commodity(i, rising):
     x = goods[i]
     key = price(x)
     hi, lo = {0: (125, 110), 6: (140, 115)}.get(i, (150, 120))
-    guard = (
-        high(demand(x), 0)
-        if rising
-        else high(x + " Warn Surplus", 0)
-    )
+    guard = high(demand(x), 0) if rising else high(x + " Warn Surplus", 0)
     if i >= 8:
         guard += " " + high(x + " Unlocked", 0)
     warning(
@@ -384,12 +426,22 @@ for i in range(len(goods)):
         commodity(i, True)
 for i in range(len(goods)):
     commodity(i, False)
-page("Ledger Risks", "Current risks", "위험 현황", risk_rows, home,
-     "All active thresholds, including alerts beyond the turn limit.",
-     "알림 한도를 넘은 위험도 표시합니다. 항목이 없으면 현재 경고 기준에 해당하지 않습니다.")
-next(e for e in events if e["name"] == home)["choices"].insert(-1, nav("Current risks", "위험 현황", "Ledger Risks"))
+page(
+    "Ledger Risks",
+    "Current risks",
+    "위험 현황",
+    risk_rows,
+    home,
+    "All active thresholds, including alerts beyond the turn limit.",
+    "알림 한도를 넘은 위험도 표시합니다. 항목이 없으면 현재 경고 기준에 해당하지 않습니다.",
+)
+next(e for e in events if e["name"] == home)["choices"].insert(
+    -1, nav("Current risks", "위험 현황", "Ledger Risks")
+)
+exec(Path(__file__).with_name("resources_ui.py").read_text(encoding="utf-8"))
 # Reuse existing sprites; aliases do not consume extra texture memory.
 Path(__file__).with_name("aliases.json").write_text(json.dumps(icons, indent=2) + "\n")
+
 
 # Hide internal requirements and actions, including the close and back rows.
 def hidden(u):
