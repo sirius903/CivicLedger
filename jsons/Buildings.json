@@ -313,11 +313,12 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Timber and 2 labor. Supplies up to 4 Paper Goods.]",
+      "Comment [Needs 1 Timber and 2 labor. Base capacity: 4 Paper Goods.]",
       "[+2 Gold] <when number of [Paper Goods Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Paper Goods Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Paper Goods Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Paper Goods Price] is more than [124]> <when number of [Paper Goods Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Paper Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -331,11 +332,12 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Industrial Coal and 2 labor. Supplies up to 4 Industrial Chemicals.]",
+      "Comment [Needs 1 Industrial Coal and 2 labor. Base capacity: 4 Industrial Chemicals.]",
       "[+2 Gold] <when number of [Industrial Chemicals Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Industrial Chemicals Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Industrial Chemicals Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Industrial Chemicals Price] is more than [124]> <when number of [Industrial Chemicals Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Industrial Chemicals Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -349,11 +351,12 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Industrial Chemicals and 2 labor. Supplies up to 4 Farm Fertilizer.]",
+      "Comment [Needs 1 Industrial Chemicals and 2 labor. Base capacity: 4 Farm Fertilizer.]",
       "[+2 Gold] <when number of [Farm Fertilizer Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Farm Fertilizer Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Farm Fertilizer Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Farm Fertilizer Price] is more than [124]> <when number of [Farm Fertilizer Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Farm Fertilizer Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -367,12 +370,13 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Steel, 1 Tools and 2 labor. Supplies up to 4 Machinery Parts.]",
+      "Comment [Needs 1 Steel, 1 Tools and 2 labor. Base capacity: 4 Machinery Parts.]",
       "[+2 Gold] <when number of [Machinery Parts Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Machinery Parts Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Tools Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Machinery Parts Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Machinery Parts Price] is more than [124]> <when number of [Machinery Parts Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Machinery Parts Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -387,12 +391,13 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Steel, 1 Industrial Chemicals and 2 labor. Supplies up to 4 Ammunition.]",
+      "Comment [Needs 1 Steel, 1 Industrial Chemicals and 2 labor. Base capacity: 4 Ammunition.]",
       "[+2 Gold] <when number of [Ammunition Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Ammunition Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Ammunition Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Ammunition Price] is more than [124]> <when number of [Ammunition Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Ammunition Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -407,11 +412,12 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 2 Industrial Coal and 2 labor. Supplies up to 6 Electric Power.]",
+      "Comment [Needs 2 Industrial Coal and 2 labor. Base capacity: 6 Electric Power.]",
       "[+2 Gold] <when number of [Electric Power Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Electric Power Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Coal Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Electric Power Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Electric Power Price] is more than [124]> <when number of [Electric Power Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Electric Power Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -425,12 +431,13 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Machinery Parts, 1 Steel and 2 labor. Supplies up to 4 Motor Vehicles.]",
+      "Comment [Needs 1 Machinery Parts, 1 Steel and 2 labor. Base capacity: 4 Motor Vehicles.]",
       "[+2 Gold] <when number of [Motor Vehicles Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Motor Vehicles Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Steel Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Motor Vehicles Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Motor Vehicles Price] is more than [124]> <when number of [Motor Vehicles Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Motor Vehicles Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -445,12 +452,13 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Industrial Chemicals, 1 Paper Goods and 2 labor. Supplies up to 4 Medical Supplies.]",
+      "Comment [Needs 1 Industrial Chemicals, 1 Paper Goods and 2 labor. Base capacity: 4 Medical Supplies.]",
       "[+2 Gold] <when number of [Medical Supplies Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Medical Supplies Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Industrial Chemicals Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Paper Goods Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Medical Supplies Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Medical Supplies Price] is more than [124]> <when number of [Medical Supplies Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Medical Supplies Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -465,12 +473,13 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 2 Electric Power, 1 Machinery Parts and 2 labor. Supplies up to 4 Consumer Electronics.]",
+      "Comment [Needs 2 Electric Power, 1 Machinery Parts and 2 labor. Base capacity: 4 Consumer Electronics.]",
       "[+2 Gold] <when number of [Consumer Electronics Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Consumer Electronics Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Machinery Parts Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Consumer Electronics Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Consumer Electronics Price] is more than [124]> <when number of [Consumer Electronics Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Consumer Electronics Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
@@ -485,17 +494,131 @@
     "maintenance": 1,
     "production": 2,
     "uniques": [
-      "Comment [Needs 1 Consumer Electronics, 1 Electric Power and 2 labor. Supplies up to 3 Computing Equipment.]",
+      "Comment [Needs 1 Consumer Electronics, 1 Electric Power and 2 labor. Base capacity: 3 Computing Equipment.]",
       "[+2 Gold] <when number of [Computing Equipment Price] is more than [119]> <hidden from users>",
       "[+1 Gold] <when number of [Computing Equipment Price] is between [66] and [119]> <hidden from users>",
       "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
       "[-1 Gold] <when number of [Consumer Electronics Price] is more than [149]> <hidden from users>",
       "[-1 Gold] <when number of [Electric Power Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Computing Equipment Loss] is more than [2]>",
       "[+80]% weight to this choice for AI decisions <when number of [Computing Equipment Price] is more than [124]> <when number of [Computing Equipment Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Computing Equipment Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Consumer Electronics Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Electric Power Supply] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Brickworks",
+    "requiredTech": "Masonry",
+    "cost": 205,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Timber and 2 labor. Base capacity: 3 Construction Materials.]",
+      "[+2 Gold] <when number of [Construction Materials Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Construction Materials Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Timber Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Construction Materials Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Construction Materials Price] is more than [124]> <when number of [Construction Materials Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Construction Materials Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Cannery",
+    "requiredTech": "Economics",
+    "cost": 210,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 2 Foodstuffs and 2 labor. Base capacity: 3 Processed Food.]",
+      "[+2 Gold] <when number of [Processed Food Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Processed Food Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Foodstuffs Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Processed Food Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Processed Food Price] is more than [124]> <when number of [Processed Food Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Processed Food Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Foodstuffs Supply] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Oil Refinery",
+    "requiredTech": "Biology",
+    "cost": 215,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 available Oil and 2 labor. Base capacity: 5 Fuel.]",
+      "[+2 Gold] <when number of [Fuel Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Fuel Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-95]% weight to this choice for AI decisions <when number of [Oil] is less than [1]>",
+      "[-90]% weight to this choice for AI decisions <when number of [Fuel Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Fuel Price] is more than [124]> <when number of [Fuel Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Fuel Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
+    ]
+  },
+  {
+    "name": "Tailor House",
+    "requiredTech": "Guilds",
+    "cost": 220,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Clothing and 2 labor. Base capacity: 2 Luxury Clothes.]",
+      "[+2 Gold] <when number of [Luxury Clothes Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Luxury Clothes Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Clothing Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Luxury Clothes Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Luxury Clothes Price] is more than [124]> <when number of [Luxury Clothes Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Luxury Clothes Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Clothing Supply] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Roastery",
+    "requiredTech": "Currency",
+    "cost": 225,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Foodstuffs and 2 labor. Base capacity: 2 Pleasure Goods.]",
+      "[+2 Gold] <when number of [Pleasure Goods Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Pleasure Goods Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Foodstuffs Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Pleasure Goods Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Pleasure Goods Price] is more than [124]> <when number of [Pleasure Goods Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Pleasure Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Foodstuffs Supply] is less than [1]>"
+    ]
+  },
+  {
+    "name": "Artisan Guild",
+    "requiredTech": "Banking",
+    "cost": 230,
+    "maintenance": 1,
+    "production": 2,
+    "uniques": [
+      "Comment [Needs 1 Furniture and 2 labor. Base capacity: 2 Luxury Goods.]",
+      "[+2 Gold] <when number of [Luxury Goods Price] is more than [119]> <hidden from users>",
+      "[+1 Gold] <when number of [Luxury Goods Price] is between [66] and [119]> <hidden from users>",
+      "[-1 Gold] <when number of [Labor Shortage] is more than [0]> <hidden from users>",
+      "[-1 Gold] <when number of [Furniture Price] is more than [149]> <hidden from users>",
+      "[-90]% weight to this choice for AI decisions <when number of [Luxury Goods Loss] is more than [2]>",
+      "[+80]% weight to this choice for AI decisions <when number of [Luxury Goods Price] is more than [124]> <when number of [Luxury Goods Demand] is more than [0]>",
+      "[-80]% weight to this choice for AI decisions <when number of [Luxury Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
+      "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
+      "[-60]% weight to this choice for AI decisions <when number of [Furniture Supply] is less than [1]>"
     ]
   },
   {
@@ -536,6 +659,60 @@
       "Costs [50] [Private Capital]",
       "[+4 Science] <when number of [Computing Equipment Supply] is more than [0]> <hidden from users>",
       "Comment [Adds 4 more Science if computers are available.]"
+    ]
+  },
+  {
+    "name": "Synthetic Fuel Works",
+    "requiredTech": "Plastics",
+    "cost": 160,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Uses 2 industrial coal and 1 industrial chemicals for up to 2 fuel.]"
+    ]
+  },
+  {
+    "name": "Oil Generator",
+    "requiredTech": "Combustion",
+    "cost": 160,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Uses 2 fuel for up to 8 power.]"
+    ]
+  },
+  {
+    "name": "Fishing Pier",
+    "requiredTech": "Sailing",
+    "cost": 75,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Adds 1 foodstuff per worked fish, crab or whale up to 2 per pier.]"
+    ]
+  },
+  {
+    "name": "Livestock Market",
+    "requiredTech": "Animal Husbandry",
+    "cost": 75,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Adds up to 2 foodstuffs from worked cattle and sheep.]"
+    ]
+  },
+  {
+    "name": "Grain Mill",
+    "requiredTech": "Engineering",
+    "cost": 75,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Adds up to 2 foodstuffs from worked wheat.]"
+    ]
+  },
+  {
+    "name": "Tannery",
+    "requiredTech": "Trapping",
+    "cost": 75,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Adds up to 2 clothing from worked cattle and deer.]"
     ]
   },
   {
@@ -993,6 +1170,72 @@
     ]
   },
   {
+    "name": "Ledger Alert Construction Materials Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Processed Food Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Fuel Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Luxury Clothes Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Pleasure Goods Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Luxury Goods Shortage",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
     "name": "Ledger Alert Foodstuffs Surplus",
     "cost": 0,
     "uniques": [
@@ -1181,6 +1424,72 @@
   },
   {
     "name": "Ledger Alert Computing Equipment Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Construction Materials Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Processed Food Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Fuel Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Luxury Clothes Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Pleasure Goods Surplus",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Unsellable",
+      "Will not be displayed in Civilopedia",
+      "Suppress warning [is both granted free and could possibly be removed by triggers]"
+    ]
+  },
+  {
+    "name": "Ledger Alert Luxury Goods Surplus",
     "cost": 0,
     "uniques": [
       "Unbuildable",
