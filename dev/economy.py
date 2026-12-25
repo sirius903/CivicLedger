@@ -1,4 +1,4 @@
-"""CivicLedger 0.4.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.6.1. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -480,54 +480,7 @@ for j, x in enumerate(goods):
     assign(x + " Shifts", f"min([{x} Shifts],3*{b(shops[j])})")
     assign(x + " Open Slots", f"3*{b(shops[j])}-[{x} Shifts]")
     plants[j] = f"({plants[j]}+[{x} Shifts])"
-# AI market orders use yesterday's shortfall. Spend at most once per turn.
-metric("Auto Line", "자동 증설 대기", 0)
-for j in [
-    0,
-    6,
-    1,
-    2,
-    3,
-    4,
-    5,
-    7,
-    9,
-    20,
-    13,
-    11,
-    12,
-    16,
-    10,
-    8,
-    15,
-    14,
-    17,
-    18,
-    19,
-    21,
-    22,
-    23,
-]:
-    x = goods[j]
-    guard = " ".join(
-        [
-            "<for [AI player] Civilizations>",
-            high("[Researched [Industrialization] Technologies]", 0),
-            high(x + " Open Slots", 0),
-            high("Private Capital", 39),
-            low("Auto Line", 1),
-            high(x + " Shortfall", 1),
-            high("Staffing Ratio", 94),
-            high("Spare Labor", labor[j] - 1),
-            *[low(goods[k] + " Shortfall", 1) for k in recipes[j]],
-        ]
-    )
-    if j == 20:
-        guard += " " + high("Available Oil", 0)
-    assign("Auto Line", j + 1, guard)
-    assign(x + " Shifts", f"[{x} Shifts]+1", between("Auto Line", j + 1, j + 1))
-    assign(x + " Open Slots", f"[{x} Open Slots]-1", between("Auto Line", j + 1, j + 1))
-assign("Private Capital", "max(0,[Private Capital]-20)", high("Auto Line", 0))
+stock("Auto Line", "최근 자동 증설")
 pop = "[Domestic Population]"
 setval("Domestic Population", "[[Population] in [in all cities] Cities]")
 metric("Previous War", "직전 전시 상태", "[Wartime]")
@@ -546,10 +499,11 @@ metric(
     + yes("[War Fatigue]-15")
     + ")*(1-[Wartime])",
 )
+exec(Path(__file__).with_name("operations.py").read_text(encoding="utf-8"))
 metric(
     "Labor Demand",
     "노동 수요",
-    "+".join(f"{n}*{plant}" for n, plant in zip(labor, plants))
+    "+".join(start_cost(j, n) for j, n in enumerate(labor))
     + "+2*"
     + b("Synthetic Fuel Works")
     + "+"
@@ -559,7 +513,7 @@ metric(
 metric(
     "Workforce",
     "노동 인력",
-    f"max(0,2*{pop}+2*{b('Shared Industrial Facilities')}+2*{b('Freight Terminal')}+floor({pop}*({law('Equal Employment')}+{law('Open Immigration')})/5)-[Wartime]*floor({pop}*(1+{law('Mass Mobilization')})/5))",
+    f"max(0,2*{pop}+min([Census Service]*floor({pop}/10),{b('Household Census')})+2*{b('Shared Industrial Facilities')}+2*{b('Freight Terminal')}+floor({pop}*({law('Equal Employment')}+{law('Open Immigration')})/5)-[Wartime]*floor({pop}*(1+{law('Mass Mobilization')})/5))",
     True,
 )
 setval("Labor Shortage", "max(0,[Labor Demand]-[Workforce])", True)
@@ -666,12 +620,13 @@ base[3] = b("Workshop") + "+" + b("Factory")
 base[4] = b("Factory")
 base[5] = "+".join(map(b, ["Factory", "Hydro Plant", "Shared Industrial Facilities"]))
 extend_orders()
-base[20] = f"2*{b('Oil Generator')}+{plants[14]}"
+base[20] = f"2*{b('Oil Generator')}+{start_cost(14,1)}"
 for j, x in enumerate(goods):
     orders = [
-        f"{recipe[j]}*{plant}" for recipe, plant in zip(recipes, plants) if j in recipe
+        start_cost(i, recipe[j]) for i, recipe in enumerate(recipes) if j in recipe
     ]
     setval(demand(x), "+".join([house[j], base[j]] + orders))
+split_orders()
 metric(
     "Trade Exposure",
     "무역 개방도",
@@ -709,9 +664,7 @@ metric(
 for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     x = goods[j]
     # Upstream shortages constrain the marginal part of production.
-    limits = ["1"] + [
-        f"[{supply(goods[k])}]/max(1,[{demand(goods[k])}])" for k in recipes[j]
-    ]
+    limits = ["1"] + [delivered(k) for k in recipes[j]]
     fraction = "min(" + ",".join(limits) + ")" if recipes[j] else "1"
     minimum = 2 if j == 3 else (1 if j < 5 or j in (6, 7) else 0)
     expr = f"{other[j]}+floor({plants[j]}*({minimum}+{volumes[j]-minimum}*{fraction})*[Output Efficiency]/100)"
@@ -751,6 +704,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         inv = x + " Inventory"
         limit = "[Depot Limit]" if j else "[Food Storage]"
         stock(inv, labels[j] + " 재고")
+        metric(x + " Opening Stock", labels[j] + " 기초 재고", f"[{inv}]")
         # Draw from yesterday's stock only for shortfalls. Surplus still signals price pressure.
         metric(
             x + " Draw", labels[j] + " 방출", f"min([{inv}],{limit},max(0,{v}-({raw})))"
@@ -758,6 +712,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         raw += f"+[{x} Draw]"
     setval(supply(x), f"max(0,{raw})")
     quota = b(shops[j]) + ("+" + b("Synthetic Fuel Works") if j == 20 else "")
+    quota = f"({quota}+[Export Allocation]*{yes(quota)})"
     if j in (2, 4, 5, 12, 20):
         quota = f"max(0,{quota}-{law('Export Licensing')})"
     assign(cap, f"min(max(0,[{x} Output]-[{debt}]),{quota})")
@@ -812,6 +767,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     if j in [0, 3, 5, 6]:
         foreign = f"max(-20,min(20,5*[Trade Exposure]*([[{demand(x)}] resource of [Open Borders] Civilizations]-[[{supply(x)}] resource of [Open Borders] Civilizations])/max(1,[Foreign Partners])))"
     expr = f"max(40,min(175,100+floor(75*({v}-{z})/max(1,min({v},{z}))+{foreign})))"
+    expr = f"100+floor((({expr})-100)*(100-5*[Price Service])/100)"
     if j < 8:
         setval(price(x), expr, True)
     else:
@@ -822,8 +778,11 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         )
         assign(price(x), expr)
 
+    surplus_account(j, x)
     earnings(j, x)
 market_results()
+forecast()
+accounts()
 # Stockpiles, living costs and purchasing power
 effects(high("Paper Goods Supply", 0) + " " + low("Paper Goods Price", 101), Culture=3)
 effects(
@@ -840,7 +799,7 @@ for key, kr, types, j, per, penalty in arms:
     metric(
         flag,
         kr + " 보급 부족",
-        f"min([{key} Requisitions],max(0,[{demand(x)}]-({available})))",
+        f"min([{key} Requisitions],max(0,[{demand(x)}]-[Military Allocation]*([{demand(x)}]-[{key} Requisitions])-({available})))",
         True,
     )
     resources[-1]["uniques"].append(
@@ -873,7 +832,10 @@ for name, kr in [
 
 def unmet(j, pct):
     x = goods[j]
-    return yes(f"{pct}*[{demand(x)}]-100*[{supply(x)}]")
+    # Household orders can be protected or served only from residual supply.
+    needed = f"[{demand(x)}]-min(1,[Civil Allocation]+[Factory Allocation])*[{x} Industry Orders]"
+    allotted = f"max(0,[{supply(x)}]-[Factory Allocation]*[{x} Industry Orders])"
+    return yes(f"{pct}*({needed})-100*{allotted}")
 
 
 caps = [
@@ -885,7 +847,7 @@ caps = [
     "100-20*" + yes("[Modern Grace]-14") + "*" + unmet(16, 50),
 ]
 cost = f"60+min(8,2*{b('Housing Trust')})+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)+5*{law('Universal Welfare')}+3*{law('Poor Relief')}-4*{law('Consumption Levy')}-5*{law('Heavy Taxation')}+4*{law('Light Taxation')}-floor([War Fatigue]/10)-10*{yes('[Depression Turns]')}+6*{yes('[Relief Turns]')}+min(5,[Medical Supplies Supply])"
-cost += "+3*[National Welfare]+[Basic Variety]+[Food Benefit]-3*[Rationing]"
+cost += "+3*[Safety Net]-3*[Military Allocation]+3*[National Welfare]+[Basic Variety]+[Food Benefit]-3*min(1,[Rationing])"
 setval("Target Standard of Living", "max(1,min(" + ",".join(caps + [cost]) + "))")
 initial = "max(48-100*[Standard of Living],[Standard of Living])"
 setval(
@@ -920,7 +882,7 @@ for group, label, term in [
     (
         "Working",
         "하류층",
-        f"floor((100-[Foodstuffs Price])/6)-2*[Displaced Workers]+5*{law('Poor Relief')}+5*{law('Universal Welfare')}",
+        f"5*[Safety Net]+floor((100-[Foodstuffs Price])/6)-2*[Displaced Workers]+5*{law('Poor Relief')}+5*{law('Universal Welfare')}",
     ),
     (
         "Middle",
@@ -1012,7 +974,7 @@ effects(
 )
 effects(high("Relief Turns", 0), growth=10, Production=10, Gold=-10)
 invest = f"{b('Market')}+2*{b('Bank')}+3*{b('Stock Exchange')}+min(1,floor([Standard of Living]/70))+{law('Laissez Faire')}+{law('Public Banking')}"
-invest += f"+min(3,floor([High Returns]/3))+{law('Private Concessions')}-{law('Nationalized Mines')}"
+invest += f"+2*[Easy Credit]+min(3,floor([High Returns]/3))+{law('Private Concessions')}-{law('Nationalized Mines')}"
 setval(
     "Private Capital",
     f"max(0,min(999,[Private Capital]+floor(({invest})*(4-3*{yes('[Depression Turns]')})/4)))",
@@ -1036,13 +998,18 @@ for n in range(10, 0, -1):
         f"{n}턴 전 GDP",
         "[Real GDP]" if n == 1 else f"[GDP Lag {n-1}]",
     )
-metric("Real GDP", "실질 GDP", "max(0," + "+".join(terms) + ")")
+metric("Gross Domestic Output", "차감 전 부가가치", "+".join(terms))
+metric(
+    "Real GDP",
+    "실질 GDP",
+    "max(0,[Gross Domestic Output]-floor((9*[Unsold Value]+2*[Stored Value])/10))",
+)
 resources[-1]["uniques"] = [
     "Stockpiled",
     "Cannot be traded",
     comment(
-        "Domestic output at fixed prices less available intermediate inputs. Reach 10000 with living standards of 70 or higher to win when Economic victory is enabled.",
-        "고정 가격 기준 국내 생산에서 공급 가능한 중간재 사용액을 뺍니다. 경제 승리 활성화 시 GDP 10000과 생활 수준 70을 동시에 달성하면 승리합니다.",
+        "Domestic value added at fixed prices. New stocks count 80%, unsold excess 10%. Reach 10000 with living standards of 70 or higher to win when Economic victory is enabled.",
+        "고정 가격 기준 국내 부가가치입니다. 신규 재고는 80%, 미판매 잉여는 10%만 반영합니다. 경제 승리 활성화 시 GDP 10000과 생활 수준 70을 동시에 달성하면 승리합니다.",
     ),
 ]
 metric(
@@ -1065,6 +1032,7 @@ metric(
     "max(0,[Territory Shock]-1,10*" + yes("[Previous Cities]-[Cities]") + ")",
 )
 metric("Previous Cities", "직전 도시 수", "[Cities]")
+metric("Crisis Watch", "침체 예비 경보", "[Forecast Service]*" + yes("96-[GDP Index]"))
 metric(
     "Contraction",
     "침체 지속 기간",
@@ -1073,20 +1041,20 @@ metric(
 metric(
     "Business Confidence",
     "기업 신뢰도",
-    f"min(100,max(0,max([Business Confidence],50-50*[Market Age])+max(-3,min(3,floor(([Standard of Living]-45)/10)+{yes('[GDP Index]-105')}-3*{yes('[Contraction]')}-[Wartime]))))",
+    f"min(100,max(0,max([Business Confidence],50-50*[Market Age])+max(-3,min(3,floor(([Standard of Living]-45)/10)+[Forecast Service]*{yes('50-[Business Confidence]')}+{yes('[GDP Index]-105')}-3*{yes('[Contraction]')}-[Wartime]))))",
     True,
 )
 metric("Market Age", "시장 운영 기간", "min(9999,[Market Age]+1)")
 metric(
     "Social Unrest",
     "사회 불만",
-    f"min(100,max(0,[Social Unrest]-2+2*{yes('30-[Working Living Standards]')}+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}-{law('Progressive Duties')}))",
+    f"min(100,max(0,[Social Unrest]-2+[Overtime Burden]-[Labor Accord]-[Census Service]*{yes('[Displaced Workers]')}+2*{yes('30-[Working Living Standards]')}+4*{yes('40-[Standard of Living]')}+2*{yes('[Labor Shortage]')}+3*{yes('[Displaced Workers]')}+[Wartime]+{law('Factory Discipline')}+{law('Heavy Taxation')}-{law('Collective Bargaining')}-{law('Limited Hours')}-{law('Universal Welfare')}-{law('Progressive Duties')}))",
     True,
 )
 metric(
     "Speculation",
     "투기 열기",
-    f"min(100,max(0,[Speculation]-2+4*{yes('[Business Confidence]-74')}*{yes(b('Bank'))}+2*{law('Credit Expansion')}-2*{law('Reserve Banking')}))",
+    f"min(100,max(0,[Speculation]-2+2*[Easy Credit]+4*{yes('[Business Confidence]-74')}*{yes(b('Bank'))}+2*{law('Credit Expansion')}-2*{law('Reserve Banking')}))",
     True,
 )
 save(
@@ -1529,6 +1497,12 @@ exec(Path(__file__).with_name("shocks.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("assembly.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("nations.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("reports.py").read_text(encoding="utf-8"))
+for group in (events, resources, buildings):
+    names = [o["name"] for o in group]
+    if len(names) != len(set(names)):
+        raise ValueError(
+            "Duplicate keys: " + str({n for n in names if names.count(n) > 1})
+        )
 (d / "Events.json").write_text(
     "[\n"
     + ",\n".join(

@@ -53,6 +53,27 @@ won = False
 wheat_farms = []
 for step, pop in enumerate((24, 18, 18, 18, 18)):
     if step == 1:
+        # Free staff before funding new lines. Confirm downsizing through report choices.
+        for product in (
+            "Ammunition",
+            "Fuel",
+            "Luxury Clothes",
+            "Pleasure Goods",
+            "Luxury Goods",
+            "Construction Materials",
+            "Motor Vehicles",
+        ):
+            menu = g.getRuleset().getEvents().get("Ledger Schedule " + product)
+            assert next(
+                o
+                for o in menu.getMatchingChoices(c.getState())
+                if o.getText() == "Stop 0%"
+            ).triggerChoice(c, None)
+            c.getPopupAlerts().clear()
+        for x in sites:
+            x.getPopulation().setPopulation(24)
+        g.nextTurn(None, False)
+        print("released", v("Hiring Pool"))
         # Competing chemical and power sites now share coal. Finance the missing
         # upstream capacity using capital accumulated over the first eighteen turns.
         for product, count in [
@@ -66,9 +87,20 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
                 add = next(
                     o
                     for o in market.getMatchingChoices(c.getState())
-                    if o.getText().startswith("Add one line")
+                    if o.getText().startswith(
+                        ("Add one line", "Plan ahead despite shortage")
+                    )
                 )
                 assert add.triggerChoice(c, None)
+                if add.getText().startswith("Plan ahead"):
+                    advance = (
+                        g.getRuleset().getEvents().get("Ledger Advance " + product)
+                    )
+                    assert next(
+                        o
+                        for o in advance.getMatchingChoices(c.getState())
+                        if o.getText() == "Spend 20 anyway"
+                    ).triggerChoice(c, None)
                 c.getPopupAlerts().clear()
     if step == 2:
         for x in sites:
@@ -145,7 +177,8 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
         c.getVictoryManager().getVictoryTypeAchieved(),
     )
     if step < 2:
-        assert v("Real GDP") >= 10000 and v("Standard of Living") < 70
+        assert v("Standard of Living") < 70
+        assert v("Real GDP") >= 10000
         assert c.getVictoryManager().getVictoryTypeAchieved() is None
     if c.getVictoryManager().getVictoryTypeAchieved() == "Economic":
         assert v("Real GDP") >= 10000 and v("Standard of Living") >= 70

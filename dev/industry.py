@@ -198,11 +198,13 @@ def land():
     metric(
         "Ore Bonus",
         "광업 증산",
-        f"1+{law('Public Mining')}+{law('Private Concessions')}",
+        f"1+[Resource Autonomy]+{law('Public Mining')}+{law('Private Concessions')}",
     )
     metric("Fuel Relief", "연료 긴급 지원", "max(0,[Fuel Relief]-1)")
     metric("Mine Closure", "광산 복구 기간", "max(0,[Mine Closure]-1)")
-    metric("Rationing", "전시 배급", law("War Rations") + "*[Wartime]")
+    metric(
+        "Rationing", "전시 배급", "(" + law("War Rations") + "+[War Economy])*[Wartime]"
+    )
     metric(
         "Elite Demand",
         "고급품 소비층",
@@ -248,7 +250,7 @@ def production():
     )
     other[6] += f"+min(2*{b('Tannery')},{qty('Cattle','Deer')})"
     other[13] = (
-        f"4*{b('Hydro Plant')}+5*{b('Solar Plant')}+15*{b('Nuclear Plant')}+min(2,{qty('Uranium')})*{techflag('Nuclear Fission')}+floor(8*{b('Oil Generator')}*min(1,[Fuel Supply]/max(1,[Fuel Demand]))*[Output Efficiency]/100)"
+        f"4*{b('Hydro Plant')}+5*{b('Solar Plant')}+15*{b('Nuclear Plant')}+min(2,{qty('Uranium')})*{techflag('Nuclear Fission')}+floor(8*{b('Oil Generator')}*{delivered(20)}*[Output Efficiency]/100)"
     )
     other[20] = (
         f"floor(0.5+2*{b('Synthetic Fuel Works')}*min(1,[Industrial Coal Supply]/max(1,[Industrial Coal Demand]),[Industrial Chemicals Supply]/max(1,[Industrial Chemicals Demand]))*[Output Efficiency]/100)+{yes('[Fuel Relief]')}"
@@ -277,7 +279,7 @@ def adjust_batch(j, expr, fraction):
     if j in inputs:
         expr += f"+floor(min(2*{plants[j]},{qty(*inputs[j])})*{fraction}*[Output Efficiency]/100)"
     if j == 14:
-        expr = f"floor(({expr})*(0.5+0.5*min(1,[Fuel Supply]/max(1,[Fuel Demand]))))"
+        expr = f"floor(({expr})*(0.5+0.5*{delivered(20)}))"
     return expr
 
 
@@ -287,6 +289,8 @@ def earnings(j, x):
     cost_terms = [f"{labor[j]*10+5}"] + [
         f"{n*weights[k]}*[{price(goods[k])}]/100" for k, n in recipes[j].items()
     ]
+    if j == 14:
+        cost_terms.append("35*[Fuel Price]/100")
     if j == 20:
         cost_terms.append("55")
     sold = f"min([{x} Output],[{x} Demand]+[{x} Exports])"
@@ -298,12 +302,13 @@ def earnings(j, x):
     if j == 13:
         sites = f"({sites}+{b('Oil Generator')})"
         costs += f"+{b('Oil Generator')}*(15+70*[Fuel Price]/100)"
+    costs += f"+2*[{x} Stored Today]"
     if j in (13, 20):
         metric(x + " Active Facilities", kr + " 가동 시설", sites)
     metric(
         x + " Return",
         kr + " 수익률",
-        f"min(300,floor({weights[j]}*[{price(x)}]*{sold}/max(1,{costs})))*{yes(sites)}",
+        f"min(300,floor({weights[j]}*[{price(x)}]*{sold}/max(1,({costs})*(1-0.15*{yes('['+x+' Support]')}))))*{yes(sites)}",
     )
     metric(
         x + " Loss",
