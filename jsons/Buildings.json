@@ -24,6 +24,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Foodstuffs — Supply · Food Cooperative per line 5 (labor 1). Cities 3, worked farms 1, Granary and Shared Logistics Network 2 each. Worked wheat, cattle, sheep, deer, bananas and fish. Grain Mill, Livestock Market, Fishing Pier, fertilizer, early horses, crab, citrus and whales. Demand · 1 per 1 people, Cannery 2, Roastery 1."
       }
     ]
   },
@@ -52,6 +55,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Timber — Supply · Logging Cooperative per line 4 (labor 1). Cities, lumber mills, Freight Terminal and Shared Logistics Network. Demand · Tool Workshop 1, Furniture Workshop 2, Paper Mill 1, Brickworks 1, Workshop 1."
       }
     ]
   },
@@ -80,6 +86,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Industrial Iron — Supply · Iron Foundry per line 3 (labor 1). Worked mines and improved iron, available iron. Demand · Tool Workshop 1, Steel Mill 2, Factory 1."
       }
     ]
   },
@@ -113,6 +122,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Tools — Supply · Tool Workshop per line 3 (Timber 1, Industrial Iron 1, labor 2). Workshop adds 1. Minimum 2 before staffing. Demand · Coal Mining Cooperative 1, Furniture Workshop 1, Machine Works 1, Workshop and Factory 1 each."
       }
     ]
   },
@@ -144,6 +156,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Industrial Coal — Supply · Coal Mining Cooperative per line 4 (Tools 1, labor 2). Worked coal, available coal. Minimum 1 before staffing. Demand · Steel Mill 2, Chemical Works 1, Power Station 2, Factory 1, Synthetic Fuel Works 2."
       }
     ]
   },
@@ -177,6 +192,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Steel — Supply · Steel Mill per line 4 (Industrial Iron 2, Industrial Coal 2, labor 3).  Demand · Machine Works 1, Munitions Works 1, Motor Works 1, Factory, Hydro Plant and Shared Industrial Facilities 1 each, war Fleet 1 per 3 rounded up."
       }
     ]
   },
@@ -205,6 +223,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Clothing — Supply · Textile Workshop per line 4 (labor 1). Cities, Market and Tannery. Sheep, cotton, furs and dyes. Demand · 1 per 2 people, Tailor House 1."
       }
     ]
   },
@@ -238,6 +259,9 @@
       },
       {
         "text": "Maintenance reduces net earnings. Input shortages reduce the extra output of processing facilities."
+      },
+      {
+        "text": "Furniture — Supply · Furniture Workshop per line 4 (Timber 2, Tools 1, labor 2). Ivory. Minimum 1 before staffing. Demand · 1 per 3 people, Artisan Guild 1."
       }
     ]
   },
@@ -323,6 +347,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Paper Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Paper Goods — Supply · Paper Mill per line 4 (Timber 1, labor 2).  Demand · 1 per 5 people, Medical Laboratory 1."
+      }
     ]
   },
   {
@@ -342,6 +371,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Industrial Chemicals Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Industrial Coal Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Chemicals — Supply · Chemical Works per line 4 (Industrial Coal 1, labor 2).  Demand · Fertilizer Works 1, Munitions Works 1, Medical Laboratory 1, Synthetic Fuel Works 1."
+      }
     ]
   },
   {
@@ -361,6 +395,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Farm Fertilizer Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Farm Fertilizer — Supply · Fertilizer Works per line 4 (Industrial Chemicals 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -382,6 +421,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Tools Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Machinery Parts — Supply · Machine Works per line 4 (Steel 1, Tools 1, labor 2). Aluminum. Demand · 1 per 8 people, Motor Works 1, Electronics Plant 1, war Armor 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -403,6 +447,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ammunition — Supply · Munitions Works per line 4 (Steel 1, Industrial Chemicals 1, labor 2).  Demand · war Ground 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -422,6 +471,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Electric Power Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Industrial Coal Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Electric Power — Supply · Power Station per line 6 (Industrial Coal 2, labor 2). Hydro 4, solar 5, nuclear 15. Oil Generator takes 2 fuel and 1 worker for up to 8. Copper and uranium. Demand · 1 per 4 people, Electronics Plant 2, Computer Plant 1."
+      }
     ]
   },
   {
@@ -443,6 +497,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Machinery Parts Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Steel Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Motor Vehicles — Supply · Motor Works per line 4 (Machinery Parts 1, Steel 1, Fuel 1, labor 2). Aluminum. Fuel shortages reduce output by up to half. Demand · 1 per 8 people."
+      }
     ]
   },
   {
@@ -464,6 +523,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Industrial Chemicals Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Paper Goods Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Medical Supplies — Supply · Medical Laboratory per line 4 (Industrial Chemicals 1, Paper Goods 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -485,6 +549,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Electric Power Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Machinery Parts Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Consumer Electronics — Supply · Electronics Plant per line 4 (Electric Power 2, Machinery Parts 1, labor 2). Copper, gold and silver. Demand · 1 per 5 people, Computer Plant 1, war Air 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -506,6 +575,11 @@
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Consumer Electronics Supply] is less than [1]>",
       "[-60]% weight to this choice for AI decisions <when number of [Electric Power Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Computing Equipment — Supply · Computer Plant per line 3 (Consumer Electronics 1, Electric Power 1, labor 2).  Demand · 1 per 10 people."
+      }
     ]
   },
   {
@@ -525,6 +599,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Construction Materials Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Timber Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Construction Materials — Supply · Brickworks per line 3 (Timber 1, labor 2). Stone and marble. Demand · 1 per city."
+      }
     ]
   },
   {
@@ -544,6 +623,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Processed Food Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Foodstuffs Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Processed Food — Supply · Cannery per line 3 (Foodstuffs 2, labor 2). Spices, sugar, salt, citrus and truffles. Demand · 1 per 5 people."
+      }
     ]
   },
   {
@@ -562,6 +646,11 @@
       "[+80]% weight to this choice for AI decisions <when number of [Fuel Price] is more than [124]> <when number of [Fuel Demand] is more than [0]>",
       "[-80]% weight to this choice for AI decisions <when number of [Fuel Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Fuel — Supply · Oil Refinery per line 5 (available Oil 1, labor 2). Synthetic Fuel Works needs 2 industrial coal, 1 industrial chemical and 2 workers for up to 2 fuel. Demand · 1 per 10 people, Oil Generator 2, Motor Works 1. After Combustion, wartime armor, fleet and air orders, rationing cuts civilian demand by 1."
+      }
     ]
   },
   {
@@ -581,6 +670,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Luxury Clothes Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Clothing Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Clothes — Supply · Tailor House per line 2 (Clothing 1, labor 2). Silk, furs and dyes. Demand · Upper class plus 1 per 4 middle class, adjusted by law."
+      }
     ]
   },
   {
@@ -600,6 +694,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Pleasure Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Foodstuffs Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Pleasure Goods — Supply · Roastery per line 2 (Foodstuffs 1, labor 2). Wine and incense. Demand · Luxury clothes consumer base plus 1 per 3 middle class."
+      }
     ]
   },
   {
@@ -619,6 +718,11 @@
       "[-80]% weight to this choice for AI decisions <when number of [Luxury Goods Price] is less than [51]> <when number of [Market Age] is more than [0]>",
       "[-50]% weight to this choice for AI decisions <when number of [Staffing Ratio] is less than [80]> <when number of [Labor Demand] is more than [0]>",
       "[-60]% weight to this choice for AI decisions <when number of [Furniture Supply] is less than [1]>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Goods — Supply · Artisan Guild per line 2 (Furniture 1, labor 2). Gold, silver, pearls, gems, ivory and marble. Jewelry and porcelain after Banking. Demand · Same buyers as luxury clothes."
+      }
     ]
   },
   {
