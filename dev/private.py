@@ -110,9 +110,54 @@ priority = [
 ]
 
 
+metric(
+    "Innovation Streak",
+    "혁신 산업 호황",
+    "min(3,([Innovation Streak]+1)*"
+    + yes("max([Consumer Electronics Return],[Computing Equipment Return])-149")
+    + ")",
+)
+metric(
+    "Investment Style",
+    "민간 투자 성향",
+    f"4*{yes('[Speculation]-59')}+{yes('60-[Speculation]')}*(3*{yes('[Innovation Streak]')}+{yes('1-[Innovation Streak]')}*(2*min(1,{law('Central Planning')}+{law('State Intervention')})+{law('Laissez Faire')}))",
+)
+styles = [
+    ("Stability", "안정 추구"),
+    ("Profit", "수익 추구"),
+    ("Industry", "산업 육성"),
+    ("Research", "기술 혁신"),
+    ("Speculation", "투기형"),
+]
+metric("Failed Bid", "직전 부지 실패", "[Failed Bid]*" + isval("Investment Result", 2))
+
+
+def checks(j):
+    return (
+        [("Hiring Pool", labor[j], "Ledger Jobs")]
+        + [
+            (goods[k] + " Budget", n, "Ledger Details " + goods[k])
+            for k, n in needs(j).items()
+        ]
+        + ([("Spare Crude", 1, "Ledger Resources")] if j == 20 else [])
+    )
+
+
+def constraints(j):
+    return require(
+        match(goods[j] + " Schedule", 0), *[high(key, n - 1) for key, n, _ in checks(j)]
+    )
+
+
+def reserve(j):
+    return [setstock(key, f"max(0,[{key}]-{n})") for key, n, _ in checks(j)]
+
+
 def ready(j):
     return require(
         high(capital, 199),
+        constraints(j),
+        low(goods[j] + " Loss", 3),
         low(build_wait, 1),
         low(mode, 2),
         high("[Researched [" + tech[j] + "] Technologies]", 0),
@@ -123,16 +168,37 @@ def ready(j):
     )
 
 
-for j in priority:
-    room = yes(f"min(16,[Cities])-{b(shops[j])}")
-    if j == 20:
-        room += "*" + yes(f"[Available Oil]-{plants[j]}")
+def bid(j, guard=""):
+    room = (
+        yes(f"min(16,[Cities])-{b(shops[j])}")
+        + "*(1-"
+        + isval("Failed Bid", j + 1)
+        + ")"
+    )
     review.append(
-        setstock(project, f"{j+1}*{room}") + " " + require(low(project, 1), ready(j))
+        setstock(project, f"{j+1}*{room}")
+        + " "
+        + require(low(project, 1), ready(j), guard)
     )
 
+
+# Law and market priorities precede the default essential goods order.
+for j in (12, 11, 5, 16, 20):
+    bid(j, high("Military Allocation", 0))
+for j in (2, 4, 3, 5, 9, 13):
+    bid(j, high("Factory Allocation", 0))
+for j in (0, 6, 7):
+    bid(j, high("Civil Allocation", 0))
+for j in priority:
+    bid(j, require(match("Investment Style", 1), high(goods[j] + " Return", 149)))
+for style, group in [(2, (3, 5, 13, 11)), (3, (16, 17, 15)), (4, (23, 22, 21))]:
+    for j in group:
+        bid(j, match("Investment Style", style))
+for j in priority:
+    bid(j)
 # Turn triggers prefilter conditions before settlement. A nested event reads
 # settled stocks sequentially and stops nomination at the first viable bid.
+review.append(setstock("Failed Bid", 0) + " " + low(build_wait, 1))
 silent("Private Bid Review", [act("", *review)])
 rules.append(
     invoke(
@@ -160,20 +226,24 @@ for j in priority:
         ]
     success = high("Project Delta", 0)
     actions += [
-        "Instantly consumes [60] [Private Capital] " + success,
+        setstock(capital, "max(0,[Private Capital]-60+10*[Investment Service])")
+        + " "
+        + success,
+        *[effect + " " + success for effect in reserve(j)],
+        setstock("Failed Bid", f"{j+1}*max(0,1-[Project Delta])"),
         setstock(last, j + 1) + " " + success,
         setstock("Investment Total", "[Investment Total]+1") + " " + success,
         setstock(
             "Investment Result", "min(1,[Project Delta])+2*max(0,1-[Project Delta])"
         ),
-        setstock(build_wait, 8),
+        setstock(build_wait, "2+6*min(1,[Project Delta])"),
         setstock(project, 0),
     ]
     silent(build, [act(check, *actions)])
     proposals.append(
         deal(
-            "Build " + shop + " for 60 · " + goods[j],
-            ko[shop] + " 건설 · " + labels[j] + " · 민간 자본 60",
+            "Build " + shop + " for 50–60 · " + goods[j],
+            ko[shop] + " 건설 · " + labels[j] + " · 민간 자본 50~60",
             invoke(build),
             guard=check,
         )
@@ -184,8 +254,8 @@ offer = "Private Factory Proposal"
 menu(
     offer,
     "대기업의 공장 건설 제안",
-    "A shortage drew a private bid. Build one facility in the first available city among the first 16. Pay 60 private capital only on completion. Supply updates next turn.",
-    "부족한 상품에 투자 제안이 왔습니다. 앞선 16개 도시 중 처음 가능한 곳에 시설 한 곳을 짓습니다. 준공 시에만 민간 자본 60이 들고 공급은 다음 결산에 반영됩니다.",
+    "A shortage drew a private bid. Build one facility in the first available city among the first 16. Pay 60 on completion, 50 with an Investment Office. Supply updates next turn.",
+    "부족한 상품에 투자 제안이 왔습니다. 앞선 16개 도시 중 처음 가능한 곳에 시설 한 곳을 짓습니다. 준공 시에만 민간 자본 60(투자 위임소 보유 시 50)이 들고 공급은 다음 결산에 반영됩니다.",
     proposals
     + [
         deal("Defer eight turns", "8턴 보류", setstock(build_wait, 8)),
@@ -327,9 +397,10 @@ story5(
     "Investors offer political support if the legislature permits credit expansion. This changes banking law immediately.",
     "기업들이 신용 팽창 시행을 조건으로 정치적 지원을 제의합니다. 수락하면 금융법이 즉시 바뀝니다.",
     deal(
-        "Accept · Credit Expansion, political power +15, unrest +8",
-        "수락 · 신용 팽창 시행, 정치력 +15, 불만 +8",
+        "Accept · Credit Expansion, political power +15, unrest +8, recess 10",
+        "수락 · 신용 팽창 시행, 정치력 +15, 불만 +8, 휴회 10턴",
         setstock("Banking Law Statute", 2),
+        setstock("Recess", 10),
         plus("Political Power", 15, 120),
         unrest(8),
         guard=low("Lobby Aligned", 1),
@@ -343,7 +414,7 @@ story5(
 )
 metric("Lobby Aligned", "신용 팽창 시행", law("Credit Expansion"))
 cases[-1]["uniques"].insert(0, "Only available " + low("Lobby Aligned", 1))
-cases.insert(-2, cases.pop())
+cases.insert(-1, cases.pop())
 story5(
     "Industrial Merger",
     "기업 인수합병",
@@ -396,12 +467,21 @@ story5(
     ),
     deal("Rely on markets · confidence +3", "시장에 맡기기 · 신뢰 +3", trust(3)),
 )
+exec(Path(__file__).with_name("finance.py").read_text(encoding="utf-8"))
 cases.insert(
-    3, act(require(match(mode, 0), high(project, 0), low(build_wait, 1)), invoke(offer))
+    4, act(require(match(mode, 0), high(project, 0), low(build_wait, 1)), invoke(offer))
 )
 silent("Investor Dispatch", cases)
 rules.append(invoke("Investor Dispatch", require("<upon turn end>", free)))
-rows = []
+rows = [
+    nav(
+        "Investor preference · " + en,
+        "투자 성향 · " + kr,
+        desk,
+        match("Investment Style", i),
+    )
+    for i, (en, kr) in enumerate(styles)
+]
 for i, (en, kr) in enumerate(
     [
         ("Ask each time", "건별 승인"),
@@ -450,7 +530,7 @@ page(
     "민간 투자",
     rows,
     home,
-    "Classical era, 200 capital, unmet demand, spare workers and inputs. One facility per eight turns, cost 60 only on success. Switching affects future bids, not logistics.",
-    "고전 시대부터 민간 자본 200 이상, 수요 미충족, 여유 인력과 원료가 있으면 8턴마다 최대 한 곳을 건설합니다. 준공 시 60 차감. 전환은 추후 공장 제안에 적용되며 공동 물류망과 별개입니다.",
+    "Classical era, 200 capital, unmet demand, spare workers and inputs. One facility per eight turns, cost 60 or 50 with an Investment Office. Automatic approval also allows a 20-capital line if no new site qualifies. Switching affects future bids, not logistics.",
+    "고전 시대부터 민간 자본 200 이상, 수요 미충족, 여유 인력과 원료가 있으면 8턴마다 최대 한 곳을 건설합니다. 준공 시 60(투자 위임소 50) 차감. 자동 승인 시 신설 후보가 없으면 20으로 증설합니다. 전환은 추후 공장 제안에 적용되며 공동 물류망과 별개입니다.",
 )
 options(home).insert(-1, nav("Private investment", "민간 투자", desk))

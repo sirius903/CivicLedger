@@ -69,11 +69,19 @@ def report():
     )
 
 
-report()
-city.sellBuilding("Tool Workshop")
-g.nextTurn(None, False)
-report()
-assert (
-    c.getResourceAmount("Furniture Price") == 175
-    and c.getResourceAmount("Furniture Supply") == 1
-)
+# Repeat the same shortage with and without nationwide price stabilization.
+for board in (True, False):
+    g = files.gameInfoFromString(open("mods/CivicLedger/DEMO.txt").read())
+    app.setGameInfo(g)
+    c = g.getCurrentPlayerCiv()
+    city = c.getCapital(True)
+    if not board:
+        city.getCityConstructions().removeBuilding("Market Price Board")
+    city.sellBuilding("Tool Workshop")
+    g.nextTurn(None, False)
+    report()
+    assert c.getResourceAmount("Price Service") == int(board)
+    assert c.getResourceAmount("Furniture Demand") == 2
+    assert c.getResourceAmount("Furniture Supply") == 1
+    assert c.getResourceAmount("Furniture Price") == (171 if board else 175)
+print("PASS market price board and unregulated shortage")

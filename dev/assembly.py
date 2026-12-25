@@ -241,6 +241,50 @@ for name, key, era_id, options in branches:
             setstock(key, i),
             setstock("Recess", 10),
         ]
+        # Immediate constituency reactions are shown in the vote itself.
+        reactions = {
+            "Graduated Income Tax": (
+                "Upper-class opposition · unrest +3 if present",
+                "상류층 존재 시 반발 · 불만 +3",
+                setstock(
+                    "Social Unrest",
+                    "min(100,[Social Unrest]+3*" + yes("[Upper Households]") + ")",
+                ),
+            ),
+            "Open Markets": (
+                "Distressed sectors · up to +5 unrest",
+                "장기 적자 업종당 불만 +1, 최대 5",
+                setstock(
+                    "Social Unrest",
+                    "min(100,[Social Unrest]+min(5,[Distressed Industries]))",
+                ),
+            ),
+            "Nationalized Mines": (
+                "Capital flight · lose 10%",
+                "자본 유출 · 민간 자본 10% 감소",
+                setstock("Private Capital", "floor(0.9*[Private Capital])"),
+            ),
+            "Universal Welfare": (
+                "Worker support · unrest −4",
+                "하류층 지지 · 불만 −4",
+                setstock("Social Unrest", "max(0,[Social Unrest]-4)"),
+            ),
+        }
+        if title in reactions:
+            note, kr_note, reaction = reactions[title]
+            desc += " · " + note
+            local += " · " + kr_note
+            changes.append(reaction)
+        if name == "Labor Code" and title != "Limited Hours":
+            desc += " · Repealing limited hours adds 4 unrest"
+            local += " · 노동시간 제한 폐지 시 불만 +4"
+            changes.insert(
+                2,
+                setstock(
+                    "Social Unrest",
+                    "min(100,[Social Unrest]+4*" + law("Limited Hours") + ")",
+                ),
+            )
         art = dict(extraImage="LawIcons/" + title, imageSize=32, centered=True)
         choices.append(
             dict(
@@ -267,14 +311,22 @@ for name, key, era_id, options in branches:
         + " · Spend 30 Political Power. Replacement adds 5 unrest. Keeping the current law ends the session at no cost.",
         ko[name]
         + " · 정치력 30 소모. 개정 시 불만 5 증가. 시행 중인 법률을 누르면 무료로 유지하고 10턴 휴회합니다.",
-        choices + [assembly_back("Back to fields", "분야 목록으로", parent_group[name])],
+        choices
+        + [assembly_back("Back to fields", "분야 목록으로", parent_group[name])],
     )
 for group, kr, ids in sections:
     items = [
         go(name, ko[name], "Vote on " + name, era_id, "DepartmentIcons/" + name)
         for name, _, era_id, _ in [branches[i] for i in ids]
     ]
-    menu(group, kr, "Select a field · " + group, "분야 선택 · " + kr, items + [assembly_back("Back to agendas", "의제 목록으로", "Legislative Session")])
+    menu(
+        group,
+        kr,
+        "Select a field · " + group,
+        "분야 선택 · " + kr,
+        items
+        + [assembly_back("Back to agendas", "의제 목록으로", "Legislative Session")],
+    )
 menu(
     "Legislative Session",
     "의회 개회",

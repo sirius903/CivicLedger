@@ -145,6 +145,6 @@ print(
     ]
 )
 assert v("Private Project") == 1
-select("Private Factory Proposal", "Build Food Cooperative for 60 · Foodstuffs")
+select("Private Factory Proposal", "Build Food Cooperative for 50–60 · Foodstuffs")
 assert built() == [True, True, False] and v("Investment Total") == 1
 print("PASS pause, nomination and approval")

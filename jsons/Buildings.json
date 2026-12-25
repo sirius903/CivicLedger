@@ -291,7 +291,8 @@
     "cost": 20,
     "requiredTech": "Pottery",
     "uniques": [
-      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]",
+      "Comment [One board moves prices 5% closer to 100 nationwide, rounded down. Does not stack.]"
     ],
     "civilopediaText": [
       {
@@ -317,7 +318,8 @@
     "cost": 55,
     "requiredTech": "Banking",
     "uniques": [
-      "Comment [One office per nation is enough. If you start a turn with at least 60 Private Capital, the office spends 60 to build a Shared Logistics Network in the capital once.]"
+      "Comment [One office per nation is enough. If you start a turn with at least 60 Private Capital, the office spends 60 to build a Shared Logistics Network in the capital once.]",
+      "Comment [Private facility cost 50 instead of 60 from the next settlement. Extra lines still cost 20.]"
     ]
   },
   {
@@ -731,7 +733,8 @@
     "requiredTech": "Currency",
     "gold": 1,
     "uniques": [
-      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]",
+      "Comment [At confidence below 50, recovery pressure +1. Warn of a GDP decline above 4% in the overview. Does not stack.]"
     ]
   },
   {
@@ -921,7 +924,8 @@
     "requiredTech": "Writing",
     "culture": 1,
     "uniques": [
-      "Comment [Use the free National Economic Report in your capital. No extra building is required.]"
+      "Comment [Use the free National Economic Report in your capital. No extra building is required.]",
+      "Comment [One extra worker per office, capped at population divided by ten. Reduces unrest from displacement by one nationwide.]"
     ],
     "civilopediaText": [
       {

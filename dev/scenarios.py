@@ -231,7 +231,7 @@ print(
 )
 print("foreign", value("Foreign Partners"), value("Tools Price"))
 assert value("Foreign Partners") == 1
-assert value("Foodstuffs Price") == max(
+foreign_raw = max(
     40,
     min(
         175,
@@ -253,6 +253,10 @@ assert value("Foodstuffs Price") == max(
             ),
         ),
     ),
+)
+assert (
+    value("Foodstuffs Price")
+    == 100 + (foreign_raw - 100) * (100 - 5 * value("Price Service")) // 100
 )
 reset()
 other, dm = dip()
