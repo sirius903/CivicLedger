@@ -1824,3 +1824,24 @@ BuildingIcons/Ledger Alert Luxury Goods Surplus
   orig: 124, 124
   offset: 0, 0
   index: -1
+BuildingIcons/Trade Exchange
+  rotate: false
+  xy: 1410, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Trade Office
+  rotate: false
+  xy: 1538, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/World Trade Hall
+  rotate: false
+  xy: 130, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
