@@ -248,10 +248,10 @@ def production():
     )
     other[6] += f"+min(2*{b('Tannery')},{qty('Cattle','Deer')})"
     other[13] = (
-        f"4*{b('Hydro Plant')}+5*{b('Solar Plant')}+15*{b('Nuclear Plant')}+min(2,{qty('Uranium')})*{techflag('Nuclear Fission')}+min(8*{b('Oil Generator')},4*[Fuel Supply])"
+        f"4*{b('Hydro Plant')}+5*{b('Solar Plant')}+15*{b('Nuclear Plant')}+min(2,{qty('Uranium')})*{techflag('Nuclear Fission')}+floor(8*{b('Oil Generator')}*min(1,[Fuel Supply]/max(1,[Fuel Demand]))*[Output Efficiency]/100)"
     )
     other[20] = (
-        f"min(2*{b('Synthetic Fuel Works')},[Industrial Coal Supply],2*[Industrial Chemicals Supply])+{yes('[Fuel Relief]')}"
+        f"floor(0.5+2*{b('Synthetic Fuel Works')}*min(1,[Industrial Coal Supply]/max(1,[Industrial Coal Demand]),[Industrial Chemicals Supply]/max(1,[Industrial Chemicals Demand]))*[Output Efficiency]/100)+{yes('[Fuel Relief]')}"
     )
     other[23] = f"min(2,{qty('Jewelry','Porcelain')})*{techflag('Banking')}"
 
@@ -290,15 +290,25 @@ def earnings(j, x):
     if j == 20:
         cost_terms.append("55")
     sold = f"min([{x} Output],[{x} Demand]+[{x} Exports])"
+    sites = plants[j]
+    costs = f"{sites}*({'+'.join(cost_terms)})"
+    if j == 20:
+        sites = f"({sites}+{b('Synthetic Fuel Works')})"
+        costs += f"+{b('Synthetic Fuel Works')}*(25+50*[Industrial Coal Price]/100+40*[Industrial Chemicals Price]/100)"
+    if j == 13:
+        sites = f"({sites}+{b('Oil Generator')})"
+        costs += f"+{b('Oil Generator')}*(15+70*[Fuel Price]/100)"
+    if j in (13, 20):
+        metric(x + " Active Facilities", kr + " 가동 시설", sites)
     metric(
         x + " Return",
         kr + " 수익률",
-        f"min(300,floor({weights[j]}*[{price(x)}]*{sold}/max(1,{plants[j]}*({'+'.join(cost_terms)}))))*{yes(plants[j])}",
+        f"min(300,floor({weights[j]}*[{price(x)}]*{sold}/max(1,{costs})))*{yes(sites)}",
     )
     metric(
         x + " Loss",
         kr + " 연속 적자",
-        f"min(3,([{x} Loss]+1)*{yes('60-['+x+' Return]')}*{yes(plants[j])}*{yes('1-['+x+' Support]')})",
+        f"min(3,([{x} Loss]+1)*{yes('60-['+x+' Return]')}*{yes(sites)}*{yes('1-['+x+' Support]')})",
     )
 
 

@@ -439,6 +439,7 @@ next(e for e in events if e["name"] == home)["choices"].insert(
     -1, nav("Current risks", "위험 현황", "Ledger Risks")
 )
 exec(Path(__file__).with_name("resources_ui.py").read_text(encoding="utf-8"))
+exec(Path(__file__).with_name("guide.py").read_text(encoding="utf-8"))
 # Reuse existing sprites; aliases do not consume extra texture memory.
 Path(__file__).with_name("aliases.json").write_text(json.dumps(icons, indent=2) + "\n")
 

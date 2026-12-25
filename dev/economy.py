@@ -1,4 +1,4 @@
-"""CivicLedger 0.3.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.4.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -473,6 +473,61 @@ for j, x in enumerate(goods):
             ],
         )
     )
+# Additional shifts use real inputs and labor. Capacity tracks surviving sites.
+for j, x in enumerate(goods):
+    for suffix, label in [(" Shifts", " 추가 라인"), (" Open Slots", " 증설 여유")]:
+        stock(x + suffix, labels[j] + label)
+    assign(x + " Shifts", f"min([{x} Shifts],3*{b(shops[j])})")
+    assign(x + " Open Slots", f"3*{b(shops[j])}-[{x} Shifts]")
+    plants[j] = f"({plants[j]}+[{x} Shifts])"
+# AI market orders use yesterday's shortfall. Spend at most once per turn.
+metric("Auto Line", "자동 증설 대기", 0)
+for j in [
+    0,
+    6,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    20,
+    13,
+    11,
+    12,
+    16,
+    10,
+    8,
+    15,
+    14,
+    17,
+    18,
+    19,
+    21,
+    22,
+    23,
+]:
+    x = goods[j]
+    guard = " ".join(
+        [
+            "<for [AI player] Civilizations>",
+            high("[Researched [Industrialization] Technologies]", 0),
+            high(x + " Open Slots", 0),
+            high("Private Capital", 39),
+            low("Auto Line", 1),
+            high(x + " Shortfall", 1),
+            high("Staffing Ratio", 94),
+            high("Spare Labor", labor[j] - 1),
+            *[low(goods[k] + " Shortfall", 1) for k in recipes[j]],
+        ]
+    )
+    if j == 20:
+        guard += " " + high("Available Oil", 0)
+    assign("Auto Line", j + 1, guard)
+    assign(x + " Shifts", f"[{x} Shifts]+1", between("Auto Line", j + 1, j + 1))
+    assign(x + " Open Slots", f"[{x} Open Slots]-1", between("Auto Line", j + 1, j + 1))
+assign("Private Capital", "max(0,[Private Capital]-20)", high("Auto Line", 0))
 pop = "[Domestic Population]"
 setval("Domestic Population", "[[Population] in [in all cities] Cities]")
 metric("Previous War", "직전 전시 상태", "[Wartime]")
@@ -494,7 +549,11 @@ metric(
 metric(
     "Labor Demand",
     "노동 수요",
-    "+".join(f"{n}*{plant}" for n, plant in zip(labor, plants)),
+    "+".join(f"{n}*{plant}" for n, plant in zip(labor, plants))
+    + "+2*"
+    + b("Synthetic Fuel Works")
+    + "+"
+    + b("Oil Generator"),
     True,
 )
 metric(
@@ -607,6 +666,7 @@ base[3] = b("Workshop") + "+" + b("Factory")
 base[4] = b("Factory")
 base[5] = "+".join(map(b, ["Factory", "Hydro Plant", "Shared Industrial Facilities"]))
 extend_orders()
+base[20] = f"2*{b('Oil Generator')}+{plants[14]}"
 for j, x in enumerate(goods):
     orders = [
         f"{recipe[j]}*{plant}" for recipe, plant in zip(recipes, plants) if j in recipe
@@ -661,8 +721,18 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     expr = adjust_batch(j, expr, fraction)
     metric(x + " Support", labels[j] + " 보조금 기간", f"max(0,[{x} Support]-1)")
     if j >= 8:
-        expr = f"max(0,({expr})-{yes('['+x+' Loss]-2')}*{yes('1-['+x+' Support]')}*{yes(plants[j])})"
+        active = plants[j]
+        if j == 20:
+            active = f"({active}+{b('Synthetic Fuel Works')})"
+        if j == 13:
+            active = f"({active}+{b('Oil Generator')})"
+        expr = f"max(0,({expr})-{yes('['+x+' Loss]-2')}*{yes('1-['+x+' Support]')}*{yes(active)})"
     setval(x + " Output", expr)
+    assign(
+        x + " Output",
+        f"[{x} Output]+floor([{x} Output]/5)",
+        between("National Sector", j + 1, j + 1),
+    )
     # Separate last settlement's domestic quota from imports and exports.
     cap = x + " Export Capacity"
     stock(cap, labels[j] + " 수출 한도")
@@ -815,7 +885,7 @@ caps = [
     "100-20*" + yes("[Modern Grace]-14") + "*" + unmet(16, 50),
 ]
 cost = f"60+min(8,2*{b('Housing Trust')})+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)+5*{law('Universal Welfare')}+3*{law('Poor Relief')}-4*{law('Consumption Levy')}-5*{law('Heavy Taxation')}+4*{law('Light Taxation')}-floor([War Fatigue]/10)-10*{yes('[Depression Turns]')}+6*{yes('[Relief Turns]')}+min(5,[Medical Supplies Supply])"
-cost += "+[Basic Variety]+[Food Benefit]-3*[Rationing]"
+cost += "+3*[National Welfare]+[Basic Variety]+[Food Benefit]-3*[Rationing]"
 setval("Target Standard of Living", "max(1,min(" + ",".join(caps + [cost]) + "))")
 initial = "max(48-100*[Standard of Living],[Standard of Living])"
 setval(
@@ -1457,6 +1527,7 @@ event(
 )
 exec(Path(__file__).with_name("shocks.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("assembly.py").read_text(encoding="utf-8"))
+exec(Path(__file__).with_name("nations.py").read_text(encoding="utf-8"))
 exec(Path(__file__).with_name("reports.py").read_text(encoding="utf-8"))
 (d / "Events.json").write_text(
     "[\n"

@@ -178,6 +178,11 @@
       "AI will sell at [18] Gold <when number of [Foodstuffs Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Foodstuffs Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Foodstuffs — Supply · Food Cooperative per line 5 (labor 1). Cities 3, worked farms 1, Granary and Shared Logistics Network 2 each. Worked wheat, cattle, sheep, deer, bananas and fish. Grain Mill, Livestock Market, Fishing Pier, fertilizer, early horses, crab, citrus and whales. Demand · 1 per 1 people, Cannery 2, Roastery 1."
+      }
     ]
   },
   {
@@ -189,6 +194,11 @@
       "AI will sell at [18] Gold <when number of [Timber Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Timber Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Timber — Supply · Logging Cooperative per line 4 (labor 1). Cities, lumber mills, Freight Terminal and Shared Logistics Network. Demand · Tool Workshop 1, Furniture Workshop 2, Paper Mill 1, Brickworks 1, Workshop 1."
+      }
     ]
   },
   {
@@ -200,6 +210,11 @@
       "AI will sell at [18] Gold <when number of [Industrial Iron Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Industrial Iron Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Iron — Supply · Iron Foundry per line 3 (labor 1). Worked mines and improved iron, available iron. Demand · Tool Workshop 1, Steel Mill 2, Factory 1."
+      }
     ]
   },
   {
@@ -211,6 +226,11 @@
       "AI will sell at [18] Gold <when number of [Tools Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Tools Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tools — Supply · Tool Workshop per line 3 (Timber 1, Industrial Iron 1, labor 2). Workshop adds 1. Minimum 2 before staffing. Demand · Coal Mining Cooperative 1, Furniture Workshop 1, Machine Works 1, Workshop and Factory 1 each."
+      }
     ]
   },
   {
@@ -222,6 +242,11 @@
       "AI will sell at [18] Gold <when number of [Industrial Coal Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Industrial Coal Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Coal — Supply · Coal Mining Cooperative per line 4 (Tools 1, labor 2). Worked coal, available coal. Minimum 1 before staffing. Demand · Steel Mill 2, Chemical Works 1, Power Station 2, Factory 1, Synthetic Fuel Works 2."
+      }
     ]
   },
   {
@@ -233,6 +258,11 @@
       "AI will sell at [18] Gold <when number of [Steel Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Steel Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Steel — Supply · Steel Mill per line 4 (Industrial Iron 2, Industrial Coal 2, labor 3).  Demand · Machine Works 1, Munitions Works 1, Motor Works 1, Factory, Hydro Plant and Shared Industrial Facilities 1 each, war Fleet 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -244,6 +274,11 @@
       "AI will sell at [18] Gold <when number of [Clothing Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Clothing Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Clothing — Supply · Textile Workshop per line 4 (labor 1). Cities, Market and Tannery. Sheep, cotton, furs and dyes. Demand · 1 per 2 people, Tailor House 1."
+      }
     ]
   },
   {
@@ -255,6 +290,11 @@
       "AI will sell at [18] Gold <when number of [Furniture Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Furniture Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Furniture — Supply · Furniture Workshop per line 4 (Timber 2, Tools 1, labor 2). Ivory. Minimum 1 before staffing. Demand · 1 per 3 people, Artisan Guild 1."
+      }
     ]
   },
   {
@@ -266,6 +306,11 @@
       "AI will sell at [18] Gold <when number of [Paper Goods Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Paper Goods Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Paper Goods — Supply · Paper Mill per line 4 (Timber 1, labor 2).  Demand · 1 per 5 people, Medical Laboratory 1."
+      }
     ]
   },
   {
@@ -277,6 +322,11 @@
       "AI will sell at [18] Gold <when number of [Industrial Chemicals Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Industrial Chemicals Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Chemicals — Supply · Chemical Works per line 4 (Industrial Coal 1, labor 2).  Demand · Fertilizer Works 1, Munitions Works 1, Medical Laboratory 1, Synthetic Fuel Works 1."
+      }
     ]
   },
   {
@@ -288,6 +338,11 @@
       "AI will sell at [18] Gold <when number of [Farm Fertilizer Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Farm Fertilizer Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Farm Fertilizer — Supply · Fertilizer Works per line 4 (Industrial Chemicals 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -299,6 +354,11 @@
       "AI will sell at [18] Gold <when number of [Machinery Parts Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Machinery Parts Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Machinery Parts — Supply · Machine Works per line 4 (Steel 1, Tools 1, labor 2). Aluminum. Demand · 1 per 8 people, Motor Works 1, Electronics Plant 1, war Armor 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -310,6 +370,11 @@
       "AI will sell at [18] Gold <when number of [Ammunition Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Ammunition Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ammunition — Supply · Munitions Works per line 4 (Steel 1, Industrial Chemicals 1, labor 2).  Demand · war Ground 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -321,6 +386,11 @@
       "AI will sell at [18] Gold <when number of [Electric Power Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Electric Power Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Electric Power — Supply · Power Station per line 6 (Industrial Coal 2, labor 2). Hydro 4, solar 5, nuclear 15. Oil Generator takes 2 fuel and 1 worker for up to 8. Copper and uranium. Demand · 1 per 4 people, Electronics Plant 2, Computer Plant 1."
+      }
     ]
   },
   {
@@ -332,6 +402,11 @@
       "AI will sell at [18] Gold <when number of [Motor Vehicles Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Motor Vehicles Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Motor Vehicles — Supply · Motor Works per line 4 (Machinery Parts 1, Steel 1, Fuel 1, labor 2). Aluminum. Fuel shortages reduce output by up to half. Demand · 1 per 8 people."
+      }
     ]
   },
   {
@@ -343,6 +418,11 @@
       "AI will sell at [18] Gold <when number of [Medical Supplies Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Medical Supplies Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Medical Supplies — Supply · Medical Laboratory per line 4 (Industrial Chemicals 1, Paper Goods 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -354,6 +434,11 @@
       "AI will sell at [18] Gold <when number of [Consumer Electronics Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Consumer Electronics Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Consumer Electronics — Supply · Electronics Plant per line 4 (Electric Power 2, Machinery Parts 1, labor 2). Copper, gold and silver. Demand · 1 per 5 people, Computer Plant 1, war Air 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -365,6 +450,11 @@
       "AI will sell at [18] Gold <when number of [Computing Equipment Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Computing Equipment Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Computing Equipment — Supply · Computer Plant per line 3 (Consumer Electronics 1, Electric Power 1, labor 2).  Demand · 1 per 10 people."
+      }
     ]
   },
   {
@@ -376,6 +466,11 @@
       "AI will sell at [18] Gold <when number of [Construction Materials Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Construction Materials Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Construction Materials — Supply · Brickworks per line 3 (Timber 1, labor 2). Stone and marble. Demand · 1 per city."
+      }
     ]
   },
   {
@@ -387,6 +482,11 @@
       "AI will sell at [18] Gold <when number of [Processed Food Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Processed Food Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Processed Food — Supply · Cannery per line 3 (Foodstuffs 2, labor 2). Spices, sugar, salt, citrus and truffles. Demand · 1 per 5 people."
+      }
     ]
   },
   {
@@ -398,6 +498,11 @@
       "AI will sell at [18] Gold <when number of [Fuel Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Fuel Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Fuel — Supply · Oil Refinery per line 5 (available Oil 1, labor 2). Synthetic Fuel Works needs 2 industrial coal, 1 industrial chemical and 2 workers for up to 2 fuel. Demand · 1 per 10 people, Oil Generator 2, Motor Works 1. After Combustion, wartime armor, fleet and air orders, rationing cuts civilian demand by 1."
+      }
     ]
   },
   {
@@ -409,6 +514,11 @@
       "AI will sell at [18] Gold <when number of [Luxury Clothes Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Luxury Clothes Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Clothes — Supply · Tailor House per line 2 (Clothing 1, labor 2). Silk, furs and dyes. Demand · Upper class plus 1 per 4 middle class, adjusted by law."
+      }
     ]
   },
   {
@@ -420,6 +530,11 @@
       "AI will sell at [18] Gold <when number of [Pleasure Goods Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Pleasure Goods Price] is more than [99]>",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Pleasure Goods — Supply · Roastery per line 2 (Foodstuffs 1, labor 2). Wine and incense. Demand · Luxury clothes consumer base plus 1 per 3 middle class."
+      }
     ]
   },
   {
@@ -430,6 +545,501 @@
       "AI will buy at [1] Gold <when number of [Luxury Goods Price] is less than [120]>",
       "AI will sell at [18] Gold <when number of [Luxury Goods Price] is less than [100]>",
       "AI will sell at [55] Gold <when number of [Luxury Goods Price] is more than [99]>",
+      "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Goods — Supply · Artisan Guild per line 2 (Furniture 1, labor 2). Gold, silver, pearls, gems, ivory and marble. Jewelry and porcelain after Banking. Demand · Same buyers as luxury clothes."
+      }
+    ]
+  },
+  {
+    "name": "Foodstuffs Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Shifts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Open Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Auto Line",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
       "Not shown on world screen"
     ]
   },
@@ -1112,6 +1722,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Foodstuffs — Supply · Food Cooperative per line 5 (labor 1). Cities 3, worked farms 1, Granary and Shared Logistics Network 2 each. Worked wheat, cattle, sheep, deer, bananas and fish. Grain Mill, Livestock Market, Fishing Pier, fertilizer, early horses, crab, citrus and whales. Demand · 1 per 1 people, Cannery 2, Roastery 1."
+      }
     ]
   },
   {
@@ -1122,6 +1737,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Timber — Supply · Logging Cooperative per line 4 (labor 1). Cities, lumber mills, Freight Terminal and Shared Logistics Network. Demand · Tool Workshop 1, Furniture Workshop 2, Paper Mill 1, Brickworks 1, Workshop 1."
+      }
     ]
   },
   {
@@ -1132,6 +1752,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Iron — Supply · Iron Foundry per line 3 (labor 1). Worked mines and improved iron, available iron. Demand · Tool Workshop 1, Steel Mill 2, Factory 1."
+      }
     ]
   },
   {
@@ -1142,6 +1767,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tools — Supply · Tool Workshop per line 3 (Timber 1, Industrial Iron 1, labor 2). Workshop adds 1. Minimum 2 before staffing. Demand · Coal Mining Cooperative 1, Furniture Workshop 1, Machine Works 1, Workshop and Factory 1 each."
+      }
     ]
   },
   {
@@ -1152,6 +1782,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Coal — Supply · Coal Mining Cooperative per line 4 (Tools 1, labor 2). Worked coal, available coal. Minimum 1 before staffing. Demand · Steel Mill 2, Chemical Works 1, Power Station 2, Factory 1, Synthetic Fuel Works 2."
+      }
     ]
   },
   {
@@ -1162,6 +1797,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Steel — Supply · Steel Mill per line 4 (Industrial Iron 2, Industrial Coal 2, labor 3).  Demand · Machine Works 1, Munitions Works 1, Motor Works 1, Factory, Hydro Plant and Shared Industrial Facilities 1 each, war Fleet 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -1172,6 +1812,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Clothing — Supply · Textile Workshop per line 4 (labor 1). Cities, Market and Tannery. Sheep, cotton, furs and dyes. Demand · 1 per 2 people, Tailor House 1."
+      }
     ]
   },
   {
@@ -1182,6 +1827,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Furniture — Supply · Furniture Workshop per line 4 (Timber 2, Tools 1, labor 2). Ivory. Minimum 1 before staffing. Demand · 1 per 3 people, Artisan Guild 1."
+      }
     ]
   },
   {
@@ -1192,6 +1842,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Paper Goods — Supply · Paper Mill per line 4 (Timber 1, labor 2).  Demand · 1 per 5 people, Medical Laboratory 1."
+      }
     ]
   },
   {
@@ -1202,6 +1857,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Chemicals — Supply · Chemical Works per line 4 (Industrial Coal 1, labor 2).  Demand · Fertilizer Works 1, Munitions Works 1, Medical Laboratory 1, Synthetic Fuel Works 1."
+      }
     ]
   },
   {
@@ -1212,6 +1872,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Farm Fertilizer — Supply · Fertilizer Works per line 4 (Industrial Chemicals 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -1222,6 +1887,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Machinery Parts — Supply · Machine Works per line 4 (Steel 1, Tools 1, labor 2). Aluminum. Demand · 1 per 8 people, Motor Works 1, Electronics Plant 1, war Armor 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -1232,6 +1902,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ammunition — Supply · Munitions Works per line 4 (Steel 1, Industrial Chemicals 1, labor 2).  Demand · war Ground 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -1242,6 +1917,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Electric Power — Supply · Power Station per line 6 (Industrial Coal 2, labor 2). Hydro 4, solar 5, nuclear 15. Oil Generator takes 2 fuel and 1 worker for up to 8. Copper and uranium. Demand · 1 per 4 people, Electronics Plant 2, Computer Plant 1."
+      }
     ]
   },
   {
@@ -1252,6 +1932,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Motor Vehicles — Supply · Motor Works per line 4 (Machinery Parts 1, Steel 1, Fuel 1, labor 2). Aluminum. Fuel shortages reduce output by up to half. Demand · 1 per 8 people."
+      }
     ]
   },
   {
@@ -1262,6 +1947,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Medical Supplies — Supply · Medical Laboratory per line 4 (Industrial Chemicals 1, Paper Goods 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -1272,6 +1962,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Consumer Electronics — Supply · Electronics Plant per line 4 (Electric Power 2, Machinery Parts 1, labor 2). Copper, gold and silver. Demand · 1 per 5 people, Computer Plant 1, war Air 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -1282,6 +1977,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Computing Equipment — Supply · Computer Plant per line 3 (Consumer Electronics 1, Electric Power 1, labor 2).  Demand · 1 per 10 people."
+      }
     ]
   },
   {
@@ -1292,6 +1992,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Construction Materials — Supply · Brickworks per line 3 (Timber 1, labor 2). Stone and marble. Demand · 1 per city."
+      }
     ]
   },
   {
@@ -1302,6 +2007,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Processed Food — Supply · Cannery per line 3 (Foodstuffs 2, labor 2). Spices, sugar, salt, citrus and truffles. Demand · 1 per 5 people."
+      }
     ]
   },
   {
@@ -1312,6 +2022,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Fuel — Supply · Oil Refinery per line 5 (available Oil 1, labor 2). Synthetic Fuel Works needs 2 industrial coal, 1 industrial chemical and 2 workers for up to 2 fuel. Demand · 1 per 10 people, Oil Generator 2, Motor Works 1. After Combustion, wartime armor, fleet and air orders, rationing cuts civilian demand by 1."
+      }
     ]
   },
   {
@@ -1322,6 +2037,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Clothes — Supply · Tailor House per line 2 (Clothing 1, labor 2). Silk, furs and dyes. Demand · Upper class plus 1 per 4 middle class, adjusted by law."
+      }
     ]
   },
   {
@@ -1332,6 +2052,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Pleasure Goods — Supply · Roastery per line 2 (Foodstuffs 1, labor 2). Wine and incense. Demand · Luxury clothes consumer base plus 1 per 3 middle class."
+      }
     ]
   },
   {
@@ -1342,6 +2067,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Goods — Supply · Artisan Guild per line 2 (Furniture 1, labor 2). Gold, silver, pearls, gems, ivory and marble. Jewelry and porcelain after Banking. Demand · Same buyers as luxury clothes."
+      }
     ]
   },
   {
@@ -1471,6 +2201,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Foodstuffs — Supply · Food Cooperative per line 5 (labor 1). Cities 3, worked farms 1, Granary and Shared Logistics Network 2 each. Worked wheat, cattle, sheep, deer, bananas and fish. Grain Mill, Livestock Market, Fishing Pier, fertilizer, early horses, crab, citrus and whales. Demand · 1 per 1 people, Cannery 2, Roastery 1."
+      }
     ]
   },
   {
@@ -1531,6 +2266,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Foodstuffs — Supply · Food Cooperative per line 5 (labor 1). Cities 3, worked farms 1, Granary and Shared Logistics Network 2 each. Worked wheat, cattle, sheep, deer, bananas and fish. Grain Mill, Livestock Market, Fishing Pier, fertilizer, early horses, crab, citrus and whales. Demand · 1 per 1 people, Cannery 2, Roastery 1."
+      }
     ]
   },
   {
@@ -1621,6 +2361,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Timber — Supply · Logging Cooperative per line 4 (labor 1). Cities, lumber mills, Freight Terminal and Shared Logistics Network. Demand · Tool Workshop 1, Furniture Workshop 2, Paper Mill 1, Brickworks 1, Workshop 1."
+      }
     ]
   },
   {
@@ -1681,6 +2426,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Timber — Supply · Logging Cooperative per line 4 (labor 1). Cities, lumber mills, Freight Terminal and Shared Logistics Network. Demand · Tool Workshop 1, Furniture Workshop 2, Paper Mill 1, Brickworks 1, Workshop 1."
+      }
     ]
   },
   {
@@ -1791,6 +2541,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Iron — Supply · Iron Foundry per line 3 (labor 1). Worked mines and improved iron, available iron. Demand · Tool Workshop 1, Steel Mill 2, Factory 1."
+      }
     ]
   },
   {
@@ -1851,6 +2606,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Iron — Supply · Iron Foundry per line 3 (labor 1). Worked mines and improved iron, available iron. Demand · Tool Workshop 1, Steel Mill 2, Factory 1."
+      }
     ]
   },
   {
@@ -1961,6 +2721,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tools — Supply · Tool Workshop per line 3 (Timber 1, Industrial Iron 1, labor 2). Workshop adds 1. Minimum 2 before staffing. Demand · Coal Mining Cooperative 1, Furniture Workshop 1, Machine Works 1, Workshop and Factory 1 each."
+      }
     ]
   },
   {
@@ -2021,6 +2786,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Tools — Supply · Tool Workshop per line 3 (Timber 1, Industrial Iron 1, labor 2). Workshop adds 1. Minimum 2 before staffing. Demand · Coal Mining Cooperative 1, Furniture Workshop 1, Machine Works 1, Workshop and Factory 1 each."
+      }
     ]
   },
   {
@@ -2131,6 +2901,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Coal — Supply · Coal Mining Cooperative per line 4 (Tools 1, labor 2). Worked coal, available coal. Minimum 1 before staffing. Demand · Steel Mill 2, Chemical Works 1, Power Station 2, Factory 1, Synthetic Fuel Works 2."
+      }
     ]
   },
   {
@@ -2191,6 +2966,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Coal — Supply · Coal Mining Cooperative per line 4 (Tools 1, labor 2). Worked coal, available coal. Minimum 1 before staffing. Demand · Steel Mill 2, Chemical Works 1, Power Station 2, Factory 1, Synthetic Fuel Works 2."
+      }
     ]
   },
   {
@@ -2301,6 +3081,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Steel — Supply · Steel Mill per line 4 (Industrial Iron 2, Industrial Coal 2, labor 3).  Demand · Machine Works 1, Munitions Works 1, Motor Works 1, Factory, Hydro Plant and Shared Industrial Facilities 1 each, war Fleet 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -2361,6 +3146,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Steel — Supply · Steel Mill per line 4 (Industrial Iron 2, Industrial Coal 2, labor 3).  Demand · Machine Works 1, Munitions Works 1, Motor Works 1, Factory, Hydro Plant and Shared Industrial Facilities 1 each, war Fleet 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -2451,6 +3241,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Clothing — Supply · Textile Workshop per line 4 (labor 1). Cities, Market and Tannery. Sheep, cotton, furs and dyes. Demand · 1 per 2 people, Tailor House 1."
+      }
     ]
   },
   {
@@ -2511,6 +3306,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Clothing — Supply · Textile Workshop per line 4 (labor 1). Cities, Market and Tannery. Sheep, cotton, furs and dyes. Demand · 1 per 2 people, Tailor House 1."
+      }
     ]
   },
   {
@@ -2601,6 +3401,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Furniture — Supply · Furniture Workshop per line 4 (Timber 2, Tools 1, labor 2). Ivory. Minimum 1 before staffing. Demand · 1 per 3 people, Artisan Guild 1."
+      }
     ]
   },
   {
@@ -2661,6 +3466,11 @@
       "Cannot be traded",
       "Comment [A price of 100 means the market is balanced. Prices range from 40 to 175.]",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Furniture — Supply · Furniture Workshop per line 4 (Timber 2, Tools 1, labor 2). Ivory. Minimum 1 before staffing. Demand · 1 per 3 people, Artisan Guild 1."
+      }
     ]
   },
   {
@@ -2751,6 +3561,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Paper Goods — Supply · Paper Mill per line 4 (Timber 1, labor 2).  Demand · 1 per 5 people, Medical Laboratory 1."
+      }
     ]
   },
   {
@@ -2820,6 +3635,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Paper Goods — Supply · Paper Mill per line 4 (Timber 1, labor 2).  Demand · 1 per 5 people, Medical Laboratory 1."
+      }
     ]
   },
   {
@@ -2910,6 +3730,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Chemicals — Supply · Chemical Works per line 4 (Industrial Coal 1, labor 2).  Demand · Fertilizer Works 1, Munitions Works 1, Medical Laboratory 1, Synthetic Fuel Works 1."
+      }
     ]
   },
   {
@@ -2979,6 +3804,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Industrial Chemicals — Supply · Chemical Works per line 4 (Industrial Coal 1, labor 2).  Demand · Fertilizer Works 1, Munitions Works 1, Medical Laboratory 1, Synthetic Fuel Works 1."
+      }
     ]
   },
   {
@@ -3069,6 +3899,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Farm Fertilizer — Supply · Fertilizer Works per line 4 (Industrial Chemicals 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -3138,6 +3973,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Farm Fertilizer — Supply · Fertilizer Works per line 4 (Industrial Chemicals 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -3228,6 +4068,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Machinery Parts — Supply · Machine Works per line 4 (Steel 1, Tools 1, labor 2). Aluminum. Demand · 1 per 8 people, Motor Works 1, Electronics Plant 1, war Armor 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -3297,6 +4142,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Machinery Parts — Supply · Machine Works per line 4 (Steel 1, Tools 1, labor 2). Aluminum. Demand · 1 per 8 people, Motor Works 1, Electronics Plant 1, war Armor 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -3387,6 +4237,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ammunition — Supply · Munitions Works per line 4 (Steel 1, Industrial Chemicals 1, labor 2).  Demand · war Ground 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -3456,6 +4311,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Ammunition — Supply · Munitions Works per line 4 (Steel 1, Industrial Chemicals 1, labor 2).  Demand · war Ground 1 per 3 rounded up."
+      }
     ]
   },
   {
@@ -3566,6 +4426,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Fuel — Supply · Oil Refinery per line 5 (available Oil 1, labor 2). Synthetic Fuel Works needs 2 industrial coal, 1 industrial chemical and 2 workers for up to 2 fuel. Demand · 1 per 10 people, Oil Generator 2, Motor Works 1. After Combustion, wartime armor, fleet and air orders, rationing cuts civilian demand by 1."
+      }
     ]
   },
   {
@@ -3634,6 +4499,21 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
+      "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Fuel — Supply · Oil Refinery per line 5 (available Oil 1, labor 2). Synthetic Fuel Works needs 2 industrial coal, 1 industrial chemical and 2 workers for up to 2 fuel. Demand · 1 per 10 people, Oil Generator 2, Motor Works 1. After Combustion, wartime armor, fleet and air orders, rationing cuts civilian demand by 1."
+      }
+    ]
+  },
+  {
+    "name": "Fuel Active Facilities",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
       "Not shown on world screen"
     ]
   },
@@ -3725,6 +4605,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Electric Power — Supply · Power Station per line 6 (Industrial Coal 2, labor 2). Hydro 4, solar 5, nuclear 15. Oil Generator takes 2 fuel and 1 worker for up to 8. Copper and uranium. Demand · 1 per 4 people, Electronics Plant 2, Computer Plant 1."
+      }
     ]
   },
   {
@@ -3793,6 +4678,21 @@
     "uniques": [
       "Stockpiled",
       "Cannot be traded",
+      "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Electric Power — Supply · Power Station per line 6 (Industrial Coal 2, labor 2). Hydro 4, solar 5, nuclear 15. Oil Generator takes 2 fuel and 1 worker for up to 8. Copper and uranium. Demand · 1 per 4 people, Electronics Plant 2, Computer Plant 1."
+      }
+    ]
+  },
+  {
+    "name": "Electric Power Active Facilities",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
       "Not shown on world screen"
     ]
   },
@@ -3884,6 +4784,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Motor Vehicles — Supply · Motor Works per line 4 (Machinery Parts 1, Steel 1, Fuel 1, labor 2). Aluminum. Fuel shortages reduce output by up to half. Demand · 1 per 8 people."
+      }
     ]
   },
   {
@@ -3953,6 +4858,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Motor Vehicles — Supply · Motor Works per line 4 (Machinery Parts 1, Steel 1, Fuel 1, labor 2). Aluminum. Fuel shortages reduce output by up to half. Demand · 1 per 8 people."
+      }
     ]
   },
   {
@@ -4043,6 +4953,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Medical Supplies — Supply · Medical Laboratory per line 4 (Industrial Chemicals 1, Paper Goods 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -4112,6 +5027,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Medical Supplies — Supply · Medical Laboratory per line 4 (Industrial Chemicals 1, Paper Goods 1, labor 2).  Demand · 1 per 6 people."
+      }
     ]
   },
   {
@@ -4202,6 +5122,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Consumer Electronics — Supply · Electronics Plant per line 4 (Electric Power 2, Machinery Parts 1, labor 2). Copper, gold and silver. Demand · 1 per 5 people, Computer Plant 1, war Air 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -4271,6 +5196,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Consumer Electronics — Supply · Electronics Plant per line 4 (Electric Power 2, Machinery Parts 1, labor 2). Copper, gold and silver. Demand · 1 per 5 people, Computer Plant 1, war Air 1 per 2 rounded up."
+      }
     ]
   },
   {
@@ -4361,6 +5291,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Computing Equipment — Supply · Computer Plant per line 3 (Consumer Electronics 1, Electric Power 1, labor 2).  Demand · 1 per 10 people."
+      }
     ]
   },
   {
@@ -4430,6 +5365,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Computing Equipment — Supply · Computer Plant per line 3 (Consumer Electronics 1, Electric Power 1, labor 2).  Demand · 1 per 10 people."
+      }
     ]
   },
   {
@@ -4520,6 +5460,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Construction Materials — Supply · Brickworks per line 3 (Timber 1, labor 2). Stone and marble. Demand · 1 per city."
+      }
     ]
   },
   {
@@ -4589,6 +5534,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Construction Materials — Supply · Brickworks per line 3 (Timber 1, labor 2). Stone and marble. Demand · 1 per city."
+      }
     ]
   },
   {
@@ -4679,6 +5629,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Processed Food — Supply · Cannery per line 3 (Foodstuffs 2, labor 2). Spices, sugar, salt, citrus and truffles. Demand · 1 per 5 people."
+      }
     ]
   },
   {
@@ -4748,6 +5703,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Processed Food — Supply · Cannery per line 3 (Foodstuffs 2, labor 2). Spices, sugar, salt, citrus and truffles. Demand · 1 per 5 people."
+      }
     ]
   },
   {
@@ -4838,6 +5798,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Clothes — Supply · Tailor House per line 2 (Clothing 1, labor 2). Silk, furs and dyes. Demand · Upper class plus 1 per 4 middle class, adjusted by law."
+      }
     ]
   },
   {
@@ -4907,6 +5872,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Clothes — Supply · Tailor House per line 2 (Clothing 1, labor 2). Silk, furs and dyes. Demand · Upper class plus 1 per 4 middle class, adjusted by law."
+      }
     ]
   },
   {
@@ -4997,6 +5967,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Pleasure Goods — Supply · Roastery per line 2 (Foodstuffs 1, labor 2). Wine and incense. Demand · Luxury clothes consumer base plus 1 per 3 middle class."
+      }
     ]
   },
   {
@@ -5066,6 +6041,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Pleasure Goods — Supply · Roastery per line 2 (Foodstuffs 1, labor 2). Wine and incense. Demand · Luxury clothes consumer base plus 1 per 3 middle class."
+      }
     ]
   },
   {
@@ -5156,6 +6136,11 @@
       "Cannot be traded",
       "Will not be displayed in Civilopedia",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Goods — Supply · Artisan Guild per line 2 (Furniture 1, labor 2). Gold, silver, pearls, gems, ivory and marble. Jewelry and porcelain after Banking. Demand · Same buyers as luxury clothes."
+      }
     ]
   },
   {
@@ -5225,6 +6210,11 @@
       "Stockpiled",
       "Cannot be traded",
       "Not shown on world screen"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Luxury Goods — Supply · Artisan Guild per line 2 (Furniture 1, labor 2). Gold, silver, pearls, gems, ivory and marble. Jewelry and porcelain after Banking. Demand · Same buyers as luxury clothes."
+      }
     ]
   },
   {
@@ -5840,6 +6830,156 @@
   },
   {
     "name": "Agenda Conflict",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Sector",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Welfare",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Path",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Charter",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Stage",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Plan GDP",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Plan Path",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Legacy Choice",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Rescue Path",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Reform Path",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Wait",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Growth",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Risk",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Window",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "National Identity",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",

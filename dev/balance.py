@@ -52,6 +52,24 @@ assert len(sites) == 6
 won = False
 wheat_farms = []
 for step, pop in enumerate((24, 18, 18, 18, 18)):
+    if step == 1:
+        # Competing chemical and power sites now share coal. Finance the missing
+        # upstream capacity using capital accumulated over the first eighteen turns.
+        for product, count in [
+            ("Industrial Coal", 8),
+            ("Tools", 3),
+            ("Industrial Iron", 2),
+        ]:
+            for _ in range(count):
+                print(product, v("Private Capital"), v(product + " Open Slots"))
+                market = g.getRuleset().getEvents().get("Ledger Lines " + product)
+                add = next(
+                    o
+                    for o in market.getMatchingChoices(c.getState())
+                    if o.getText().startswith("Add one line")
+                )
+                assert add.triggerChoice(c, None)
+                c.getPopupAlerts().clear()
     if step == 2:
         for x in sites:
             farms = 0
@@ -71,7 +89,7 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
 
                 wheat_farms.append((x, tile))
                 farms += 1
-    for _ in range(5):
+    for _ in range(18 if step == 0 else 5):
         clear_raiders()
         for x in sites:
             x.getPopulation().setPopulation(pop)
@@ -89,9 +107,21 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
         g.nextTurn(None, False)
         if wheat_farms:
             for owner, tile in wheat_farms:
-                if not owner.isWorked(tile) or not tile.matchesFilter("{Wheat} {improved}", c):
-                    print("changed", tile, owner.getName(), owner.isWorked(tile), tile.isLocked(), tile.isPillaged())
-            assert v("Available Wheat") >= len(wheat_farms), (v("Available Wheat"), len(wheat_farms))
+                if not owner.isWorked(tile) or not tile.matchesFilter(
+                    "{Wheat} {improved}", c
+                ):
+                    print(
+                        "changed",
+                        tile,
+                        owner.getName(),
+                        owner.isWorked(tile),
+                        tile.isLocked(),
+                        tile.isPillaged(),
+                    )
+            assert v("Available Wheat") >= len(wheat_farms), (
+                v("Available Wheat"),
+                len(wheat_farms),
+            )
     print(
         len(sites),
         pop,
@@ -99,6 +129,8 @@ for step, pop in enumerate((24, 18, 18, 18, 18)):
             (n, v(n))
             for n in [
                 "Domestic Population",
+                "Industrial Coal Supply",
+                "Industrial Coal Demand",
                 "Staffing Ratio",
                 "Available Wheat",
                 "Foodstuffs Supply",
