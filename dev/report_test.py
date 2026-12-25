@@ -75,7 +75,7 @@ for i, target in enumerate(
         click(page, -2)
     print(target, len(rows(target)))
     if target == "Ledger Laws":
-        assert len(rows(target)) == 19
+        assert len(rows(target)) == 23
     click(target, -2)
     click(home, -1)
     assert check() and not alerts() and not c.getGold() and turn == g.getTurns()

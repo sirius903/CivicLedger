@@ -193,6 +193,50 @@ notes = {
         "전시 피로도 증가량 +1, 전시 노동 손실 2배",
     ),
 }
+# Reuse existing theme icons without changing atlas coordinates.
+corporate_icons = {row[0]: branches[i][0] for i, row in enumerate(branches[17:])}
+law_icons = {
+    opt[0]: branches[i][3][j % len(branches[i][3])][0]
+    for i, row in enumerate(branches[17:])
+    for j, opt in enumerate(row[3])
+}
+for name, key, _, opts in branches[17:]:
+    for idx, (title, _, _) in enumerate(opts):
+        notes[title] = {
+            "Corporate Ownership": [
+                ("Local firms retain 2 extra", "비그룹 이익 +2"),
+                ("Private earnings +4", "민영 이익 +4"),
+                ("Joint earnings +4", "합작 이익 +4"),
+                ("State earnings +4", "국영 이익 +4"),
+                ("Cooperative earnings +4", "협동조합 이익 +4"),
+            ],
+            "Market Competition": [
+                ("Share +10", "점유율 +10"),
+                ("Share ceiling 65%", "점유율 상한 65%"),
+                ("Share ceiling 50%", "점유율 상한 50%"),
+                ("Group earnings +5", "그룹 이익 +5"),
+                (
+                    "No groups, share capped at 40%",
+                    "그룹 해체 및 금지, 점유율 상한 40%",
+                ),
+            ],
+            "Profit Tax": [
+                (
+                    "Retained profit falls by the tax, revenue paid in gold",
+                    "이익에서 세액 차감 후 국고 수입으로 전환",
+                )
+            ]
+            * 5,
+            "Foreign Equity": [
+                ("No foreign entry", "외자 설립 금지"),
+                ("Two partners required", "교역 상대 2개국 필요"),
+                ("One partner required", "교역 상대 1개국 필요"),
+                (
+                    "Foreign earnings +4, one partner required",
+                    "외자 이익 +4, 교역 상대 1개국 필요",
+                ),
+            ],
+        }[name][idx]
 assert set(notes) <= set(law_ids)
 buildings[-1]["civilopediaText"] = [
     dict(
@@ -203,6 +247,7 @@ buildings[-1]["civilopediaText"] = [
     )
 ]
 sections = [
+    ("Corporate Affairs", "기업과 경쟁", [17, 18, 19, 20]),
     ("Economy and Finance", "경제와 재정", [0, 1, 2, 3, 4]),
     ("Labor and Society", "노동과 사회", [5, 6, 7, 8, 9]),
     ("Rights and Defense", "권리와 국방", [10, 11, 12, 13]),
@@ -228,8 +273,8 @@ for name, key, era_id, options in branches:
         desc = ", ".join(f"{k} {n:+}%" for k, n in stats.items())
         local = ", ".join(f"{stats_kr[k]} {n:+}%" for k, n in stats.items())
         if title in notes:
-            desc += " · " + notes[title][0]
-            local += " · " + notes[title][1]
+            desc += (" · " if desc else "") + notes[title][0]
+            local += (" · " if local else "") + notes[title][1]
         checks = [
             "Only available " + high("Political Power", 29),
             "Only available " + high("Era number", era_id - 1),
@@ -285,7 +330,11 @@ for name, key, era_id, options in branches:
                     "min(100,[Social Unrest]+4*" + law("Limited Hours") + ")",
                 ),
             )
-        art = dict(extraImage="LawIcons/" + title, imageSize=32, centered=True)
+        art = dict(
+            extraImage="LawIcons/" + law_icons.get(title, title),
+            imageSize=32,
+            centered=True,
+        )
         choices.append(
             dict(
                 text=title,
@@ -316,7 +365,13 @@ for name, key, era_id, options in branches:
     )
 for group, kr, ids in sections:
     items = [
-        go(name, ko[name], "Vote on " + name, era_id, "DepartmentIcons/" + name)
+        go(
+            name,
+            ko[name],
+            "Vote on " + name,
+            era_id,
+            "DepartmentIcons/" + corporate_icons.get(name, name),
+        )
         for name, _, era_id, _ in [branches[i] for i in ids]
     ]
     menu(

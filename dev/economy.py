@@ -1,4 +1,4 @@
-"""CivicLedger 0.6.1. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.7.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -326,6 +326,7 @@ extra = [
     ),
 ]
 exec(Path(__file__).with_name("industry.py").read_text(encoding="utf-8"))
+exec(Path(__file__).with_name("enterprise_laws.py").read_text(encoding="utf-8"))
 for x, kr, shop, sk, req, recipe, weight, volume in extra:
     goods.append(x)
     labels.append(kr)
@@ -507,7 +508,8 @@ metric(
     + "+2*"
     + b("Synthetic Fuel Works")
     + "+"
-    + b("Oil Generator"),
+    + b("Oil Generator")
+    + "+[Company Jobs]-[Labor Savings]",
     True,
 )
 metric(
@@ -625,6 +627,10 @@ for j, x in enumerate(goods):
     orders = [
         start_cost(i, recipe[j]) for i, recipe in enumerate(recipes) if j in recipe
     ]
+    if j == 13:
+        base[j] += "+[Robot Power]"
+    if j == 21:
+        house[j] += "+[Wage Orders]"
     setval(demand(x), "+".join([house[j], base[j]] + orders))
 split_orders()
 metric(
@@ -681,6 +687,11 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
             active = f"({active}+{b('Oil Generator')})"
         expr = f"max(0,({expr})-{yes('['+x+' Loss]-2')}*{yes('1-['+x+' Support]')}*{yes(active)})"
     setval(x + " Output", expr)
+    assign(
+        x + " Output",
+        f"[{x} Output]+min(ceil({plants[j]}),floor(([{x} Output]*[{x} Productivity]+50)/100))",
+        high(x + " Productivity", 0),
+    )
     assign(
         x + " Output",
         f"[{x} Output]+floor([{x} Output]/5)",

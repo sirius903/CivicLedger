@@ -172,11 +172,14 @@ for j in priority:
                 match(schedule, idx),
             )
         )
+    manual = switch(controls, schedule, rates, True)
+    for row in manual[1::2]:
+        row["uniques"].insert(-1, setstock(x + " Director", 0))
     page(
         controls,
         x + " schedule",
         labels[j] + " 가동률",
-        switch(controls, schedule, rates, True),
+        manual,
         manager,
         "Next settlement, main production lines only. Labor and inputs round up. Overtime raises unrest. Emergency needs war or central planning without a labor accord. Return to normal before expanding.",
         "다음 결산부터 주 시설과 그 증설분에 적용합니다. 인력·원료는 올림 계산합니다. 초과 근무는 불만을 높입니다. 비상 생산은 전시 또는 계획경제에서 노사 합의가 없을 때만 가능합니다. 증설 전 정상 가동으로 전환하세요.",

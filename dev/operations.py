@@ -57,6 +57,19 @@ effects(high("Factory Allocation", 0), growth=-4)
 for j, x in enumerate(goods):
     stock(x + " Schedule", labels[j] + " 가동 방침")
     k = x + " Schedule"
+    auto = x + " Director"
+    stock(auto, labels[j] + " 자동 운영")
+    for mode_id, expr in enumerate(
+        [
+            f"2*{yes('80-['+x+' Return]')}+3*{yes('['+x+' Return]-149')}",
+            f"3*{yes('['+x+' Shortfall]')}+2*{yes('['+x+' Surplus]-2')}*{yes('1-['+x+' Shortfall]')}",
+            "3*" + yes("[Spare Labor]-2"),
+            "3+[Emergency Authority]",
+        ],
+        1,
+    ):
+        assign(k, expr, between(auto, mode_id, mode_id))
+    stock(x + " Productivity", labels[j] + " 기업 생산성")
     assign(k, f"[{k}]*(1-{isval(k,4)}*(1-[Emergency Authority]))")
     rate = f"4-4*{isval(k,1)}-2*{isval(k,2)}+{isval(k,3)}+2*{isval(k,4)}"
     metric(x + " Load", labels[j] + " 가동량", f"{bases[j]}*({rate})")
