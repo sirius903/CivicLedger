@@ -93,6 +93,9 @@ for j, x in enumerate(goods):
     pane = "Ledger Details " + x
     rows = next(e for e in events if e["name"] == pane)["choices"]
     status = []
+    has_site = high("[" + shops[j] + "] Buildings", 0)
+    if j in (13, 20):
+        has_site = high(x + " Active Facilities", 0)
     for limit, top, en, kr in [
         (0, 59, "Severe loss", "심각한 적자"),
         (60, 89, "Loss", "적자"),
@@ -105,9 +108,7 @@ for j, x in enumerate(goods):
                 "Sector · " + en,
                 "산업 · " + kr,
                 pane,
-                high("[" + shops[j] + "] Buildings", 0)
-                + " "
-                + between(x + " Return", limit, top),
+                has_site + " " + between(x + " Return", limit, top),
             )
         )
     for field, en, kr in [

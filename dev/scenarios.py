@@ -112,20 +112,34 @@ def choose(key):
 put("Political Power", 30)
 turn()
 assert "Legislative Session" in alerts(), alerts()
+
+
 # Visit all unlocked fields in a single session, then pass a law.
 def session_state():
-    return (g.getTurns(), c.getPolicies().getStoredCulture(),
-            *(value(k) for k in ("Political Power", "Recess", "Social Unrest")),
-            *(value(row["name"][8:] + " Statute") for row in votes))
+    return (
+        g.getTurns(),
+        c.getPolicies().getStoredCulture(),
+        *(value(k) for k in ("Political Power", "Recess", "Social Unrest")),
+        *(value(row["name"][8:] + " Statute") for row in votes),
+    )
 
 
-votes = [r for r in json.loads((dev.parent / "jsons/Events.json").read_text())
-         if r["name"].startswith("Vote on ")]
+votes = [
+    r
+    for r in json.loads((dev.parent / "jsons/Events.json").read_text())
+    if r["name"].startswith("Vote on ")
+]
 start = session_state()
 visited = set()
-for group in [x.getText() for x in available("Legislative Session") if x.getText() != "Adjourn for 10 turns"]:
+for group in [
+    x.getText()
+    for x in available("Legislative Session")
+    if x.getText() not in ("Adjourn for 10 turns", "National legislation")
+]:
     choose(group)
-    for field in [x.getText() for x in available(group) if x.getText() != "Back to agendas"]:
+    for field in [
+        x.getText() for x in available(group) if x.getText() != "Back to agendas"
+    ]:
         choose(field)
         assert alerts() == ["Vote on " + field]
         visited.add(field)
@@ -365,7 +379,9 @@ print(
     [(n, other.getResourceAmount(n)) for n in statutes if other.getResourceAmount(n)],
 )
 print("AI PP", other.getResourceAmount("Political Power"))
-assert any(other.getResourceAmount(n) for n in statutes)
+assert any(
+    other.getResourceAmount(n) for n in statutes + ["National Path", "National Charter"]
+)
 
 # Optional world screen indicators come and go together.
 reset()

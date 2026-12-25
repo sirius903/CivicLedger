@@ -28,15 +28,17 @@ val = (
 for obj in [cache.get("CivicLedger"), rs]:
     err = val.create(obj, False).getErrorList()
     if obj != rs:
-        # The standalone checker lacks G&K unit types. Only permit those option-only warnings.
+        # The standalone checker lacks G&K nations and unit types. Combined rules must be clean.
         optional = [
             e
             for e in err
             if str(e.getErrorSeverityToReport()) == "WarningOptionsOnly"
-            and "mapUnitFilter" in e.getText()
-            and "% Strength" in e.getText()
+            and (
+                ("mapUnitFilter" in e.getText() and "% Strength" in e.getText())
+                or ("civFilter" in e.getText() and "Civilizations" in e.getText())
+            )
         ]
-        print("Standalone unit type warnings", len(optional))
+        print("Standalone base ruleset warnings", len(optional))
         err = [e for e in err if e not in optional]
     print("rules", len(err))
     for e in list(err)[:6]:
