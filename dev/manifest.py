@@ -100,7 +100,7 @@ for i, name in enumerate(buildings):
     else:
         put("BuildingIcons/" + name, "0-" + str(i - (9 if i >= 29 else 3)))
 put("VictoryTypeIcons/Economic", "0-24", "white")
-laws = [x for x in load("Events") if x["name"].startswith("Vote on ")]
+laws = [x for x in load("Events") if x["name"].startswith("Vote on ")][:17]
 idx = 0
 for i, row in enumerate(laws):
     put(

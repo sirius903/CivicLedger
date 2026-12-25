@@ -147,8 +147,8 @@ for group in [
         assert alerts() == [group] and session_state() == start
     choose("Back to agendas")
     assert alerts() == ["Legislative Session"] and session_state() == start
-assert len(visited) == len(votes) == 17
-print("PASS 17 fields and 4 agendas without recess or cost")
+assert len(visited) == len(votes) == 21
+print("PASS 21 fields and 5 agendas without recess or cost")
 for name in ["Economy and Finance", "Tax Burden"]:
     choose(name)
 before = c.getPolicies().getStoredCulture()
@@ -180,8 +180,8 @@ for row in json.loads((dev.parent / "jsons/Events.json").read_text()):
         assert policy.triggerChoice(c, None)
         assert value(row["name"][8:] + " Statute") == i
         total += 1
-assert total == 57
-print("PASS 57 laws")
+assert total == 76
+print("PASS 76 laws")
 reset()
 for row in json.loads((dev.parent / "jsons/Buildings.json").read_text())[13:]:
     if any(u.startswith("Unbuildable") for u in row.get("uniques", [])):
