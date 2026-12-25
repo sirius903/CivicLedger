@@ -120,7 +120,9 @@ def notices(who):
 
 
 defs = json.loads((dev / "aliases.json").read_text())
-for alert in list(defs)[1:]:
+alerts_to_check = [key for key in defs if key.startswith("Ledger Alert")]
+assert len(alerts_to_check) == 57
+for alert in alerts_to_check:
     obj = next(
         x
         for x in json.loads((dev.parent / "jsons/Events.json").read_text())

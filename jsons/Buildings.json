@@ -1606,5 +1606,38 @@
       "Will not be displayed in Civilopedia",
       "Suppress warning [is both granted free and could possibly be removed by triggers]"
     ]
+  },
+  {
+    "name": "Trade Exchange",
+    "cost": 100,
+    "maintenance": 2,
+    "gold": 2,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Comment [Enables automatic trade with open borders. Freight capacity +3.]"
+    ]
+  },
+  {
+    "name": "World Trade Hall",
+    "cost": 260,
+    "maintenance": 4,
+    "requiredTech": "Economics",
+    "uniques": [
+      "Only available <when number of [[Trade Exchange] Buildings] is more than [0]>",
+      "Comment [Freight capacity +10.]"
+    ]
+  },
+  {
+    "name": "Trade Office",
+    "cost": 0,
+    "uniques": [
+      "Unbuildable",
+      "Can be purchased for [0] [Gold] [in capital]",
+      "Only available <for [Human player] Civilizations> <when number of [[Trade Exchange] Buildings] is more than [0]> <when number of [Ledger Pending] is less than [1]>",
+      "Triggers a [Open Trade Office] event <for [Human player] Civilizations> <hidden from users>",
+      "Triggers a [Ledger Exchange] event <for [Human player] Civilizations> <hidden from users>",
+      "Remove [Trade Office] [in this city] <hidden from users>",
+      "Comment [Open standing orders from the map after buying for zero gold.]"
+    ]
   }
 ]

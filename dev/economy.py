@@ -1,4 +1,4 @@
-"""CivicLedger 0.7.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.8.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -644,6 +644,8 @@ metric(
     "[Remaining [Open Borders] Civilizations]",
     True,
 )
+# Deliver old orders and reserve new ones before domestic allocation.
+rules.append("Triggers a [Exchange Cycle] event <upon turn start> <for [Major] Civilizations> "+high("Cities",0)+" <hidden from users>")
 other = ["0"] * len(goods)
 other[0] = (
     f"3*[Cities]+{t('Farm')}+2*{b('Granary')}+2*{b('Shared Logistics Network')}+min({t('Farm')},[Farm Fertilizer Supply])"
@@ -709,6 +711,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     metric(x + " Exports", labels[j] + " 순수출", f"max(0,[{cap}]-[{x} Trade Quota])")
     debt = x + " Delivery Debt"
     stock(debt, labels[j] + " 미납량")
+    rules.append(f"Triggers a [Dispatch {x}] event <upon turn start> "+high("Cities",0)+" <hidden from users>")
     raw = f"[{x} Output]+[{x} Net Imports]-[{x} Exports]-[{debt}]"
     v, z = r(demand(x)), r(supply(x))
     if j in stored:
@@ -726,7 +729,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     quota = f"({quota}+[Export Allocation]*{yes(quota)})"
     if j in (2, 4, 5, 12, 20):
         quota = f"max(0,{quota}-{law('Export Licensing')})"
-    assign(cap, f"min(max(0,[{x} Output]-[{debt}]),{quota})")
+    assign(cap, f"min(max(0,[{x} Output]-[{debt}]-[{x} Shipped]),{quota})")
     assign(debt, f"max(0,0-({raw}))")
     if j in stored:
         assign(inv, f"min({limit},[{inv}]-[{x} Draw]+max(0,{z}-{v}))")

@@ -56,5 +56,8 @@
   "Ledger Alert Fuel Surplus": "ResourceIcons/Fuel Price",
   "Ledger Alert Luxury Clothes Surplus": "ResourceIcons/Luxury Clothes Price",
   "Ledger Alert Pleasure Goods Surplus": "ResourceIcons/Pleasure Goods Price",
-  "Ledger Alert Luxury Goods Surplus": "ResourceIcons/Luxury Goods Price"
+  "Ledger Alert Luxury Goods Surplus": "ResourceIcons/Luxury Goods Price",
+  "Trade Exchange": "BuildingIcons/Market Price Board",
+  "Trade Office": "BuildingIcons/Investment Office",
+  "World Trade Hall": "BuildingIcons/Freight Terminal"
 }
