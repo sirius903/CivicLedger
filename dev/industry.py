@@ -180,6 +180,8 @@ def qty(*names):
 def land():
     for i, (n, kr) in enumerate(raw_names.items()):
         expr = t("{" + n + "} {improved}") if i < 7 else f"max(0,[{n}])"
+        if n == "Oil":
+            expr += "+[Charter Crude]"
         metric("Available " + n, kr + (" 작업" if i < 7 else " 가용"), expr)
     metric("Luxury Range", "사치 자원 종류", "+".join(yes(qty(n)) for n in lux))
     for name, kr, steps in [

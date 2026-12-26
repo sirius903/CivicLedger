@@ -3,6 +3,12 @@ Two prepaid buyers per good per round. Any number of eligible suppliers
 may fill it in game order. Bids store 100 * quantity + gold price.
 """
 
+# Known includes the observing nation. Remove its stock from every quote.
+peaceful = "{Major} {Known} {non-[Hostile]}"
+openScope = peaceful + " {Open Borders}"
+friendlyScope = openScope + " {Friendly}"
+access_count = "max(0,[Remaining [" + peaceful + "] Civilizations]-1)"
+
 
 def exchange():
     rates = [2, 2, 3, 4, 3, 5, 4, 5, 3, 5, 3, 6, 5, 3, 10, 7, 9, 12, 3, 4, 6, 8, 7, 10]
@@ -71,7 +77,7 @@ def exchange():
         return f"[[{k}] resource of [{scope}] Civilizations]"
 
     def remote(k):
-        return total(k, "Open Borders")
+        return f"max(0,{total(k, peaceful)}-[{k}])"
 
     def gate(k, v):
         return high(k, v - 1)
@@ -113,13 +119,23 @@ def exchange():
     ]
     run(
         "Exchange Cycle",
-        before[:5] + [invoke_if("Port session", high("Port History", 0))] + before[5:],
+        before + [invoke_if("Port session", high("Port History", 0))],
     )
 
     def identity(n):
         return isval("National Identity", n)
 
     begin = [
+        setx("Trade Partners", access_count),
+        setx("Port Percent", 50),
+        setx(
+            "Port Percent", 100, high("Remaining [" + openScope + "] Civilizations", 0)
+        ),
+        setx(
+            "Port Percent",
+            125,
+            high("Remaining [" + friendlyScope + "] Civilizations", 0),
+        ),
         setx("Transit Rights", identity(41)),
         setx("Port Rebate", 0),
         setx(
@@ -152,7 +168,7 @@ def exchange():
         ),
         setx(
             permit,
-            f"{yes(b('Trade Exchange')+'+'+b('Market')+'*'+techflag('Currency'))}*(1-[Trade Pause])*{yes('[Trade Exposure]')}*{yes('[Foreign Partners]')}",
+            f"{yes(b('Trade Exchange')+'+'+b('Market')+'*'+techflag('Currency'))}*(1-[Trade Pause])*{yes('[Trade Exposure]')}*{yes('[Trade Partners]')}",
         ),
         setx(
             "Freight Capacity",
@@ -340,7 +356,10 @@ def exchange():
         ops = [
             change(mode, 7, high(auto, 0)),
             change(" Price Block", 0),
-            change(" Allowance", f"min(16,{v(slot)}+4*{isval(k(slot),0)})"),
+            change(
+                " Allowance",
+                f"max(1,floor(min(16,{v(slot)}+4*{isval(k(slot),0)})*[Port Percent]/100))",
+            ),
             change(" Guard", v(keep)),
             change(" Guard", f"{v(keep)}+[{x} Demand]", low(k(mode), 2)),
             change(" Guard", f"{v(keep)}+[{x} Demand]", high(k(mode), 3)),
@@ -465,6 +484,15 @@ def exchange():
                     [
                         change(" Left", 0),
                         change(" Tender", remote(prior)),
+                        # A single buyer owns each bid. Cap each bilateral shipment
+                        # even if another partner has better terms.
+                        setx(
+                            "Route Percent",
+                            "50+50*"
+                            + yes(total(prior, openScope))
+                            + "+25*"
+                            + yes(total(prior, friendlyScope)),
+                        ),
                         change(" " + lane + "Customer", f"floor({v(' Tender')}/10000)"),
                         change(
                             " Tender", f"{v(' Tender')}-10000*{v(' '+lane+'Customer')}"
@@ -480,7 +508,7 @@ def exchange():
                         ),
                         change(
                             " " + lane + "Freight",
-                            f"min([{room}],{v(' Listed')}-{already},{v(' Left')})*{yes(v(' '+lane+'Rate')+'+1-'+v(sell))}",
+                            f"min([{room}],{v(' Listed')}-{already},{v(' Left')},max(1,floor(min(16,{v(slot)}+4*{isval(k(slot),0)})*[Route Percent]/100)))*{yes(v(' '+lane+'Rate')+'+1-'+v(sell))}",
                         ),
                         change(
                             " " + lane + "Freight",
@@ -692,8 +720,8 @@ def exchange():
             requiredTech="Currency",
             uniques=[
                 comment(
-                    "Enables automatic trade with open borders. Freight capacity +3.",
-                    "개방 국경 자동 무역 활성화. 무역 처리 용량 +3.",
+                    "Enables trade with known peaceful nations. Freight capacity +3.",
+                    "접촉한 평화 상대와 자동 무역. 무역 처리 용량 +3.",
                 )
             ],
         )
@@ -916,7 +944,7 @@ def exchange_pages(prices):
     partners = "Ledger Port Directory"
     top = [
         nav("Accounts and transactions", "무역 결산과 거래 기록", summary),
-        nav("Open border partners", "개방 국경 상대국", partners),
+        nav("Peaceful trade partners", "평화 교역 상대국", partners),
         nav("Treasury protection", "국고 보호액 설정", limit),
         nav("Import charges", "수입 부담률 설정", tariffs),
         nav("Export restrictions", "수출 통제 설정", controls),
@@ -929,10 +957,10 @@ def exchange_pages(prices):
     )
     top += [
         nav(
-            "No open borders",
-            "개방 국경 상대 없음",
+            "No peaceful partners",
+            "접촉한 평화 상대 없음",
             partners,
-            low("Foreign Partners", 1),
+            low("Trade Partners", 1),
         ),
         nav(
             "Closed markets block orders",
@@ -1069,7 +1097,10 @@ def exchange_pages(prices):
                 en,
                 kr,
                 partners,
-                high(f"[{marker}] resource of [Open Borders] Civilizations", 0),
+                require(
+                    high(f"[{marker}] resource of [{peaceful}] Civilizations", 0),
+                    low(marker, 1),
+                ),
             )
         )
     page(
@@ -1085,7 +1116,9 @@ def exchange_pages(prices):
         partners,
         "Trading partners",
         "교역 상대국",
-        series("Foreign Partners", 34, parent=partners) + directory,
+        series("Trade Partners", 34, parent=partners)
+        + series("Foreign Partners", 34, parent=partners)
+        + directory,
         hub,
         "Names appear after registration.",
         "상대 문명 등록 다음 턴부터 이름이 표시됩니다.",
@@ -1299,8 +1332,8 @@ def exchange_pages(prices):
         "무역 관리소",
         top,
         home,
-        "Two funded buyers per good per turn. Mutual open borders recommended. Choose a category below.",
-        "상품당 매턴 선결제 구매국 최대 두 곳. 상호 개방 국경을 권장합니다. 아래 품목군에서 주문하세요.",
+        "Two funded buyers per good per turn. Peace 50%, open borders 100%, friendly open borders 125%. Choose a category below.",
+        "상품당 매턴 선결제 구매국 최대 두 곳. 평화 50%, 개방 100%, 우호·개방 125%. 아래 품목군에서 주문하세요.",
     )
 
 

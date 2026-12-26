@@ -1614,7 +1614,7 @@
     "gold": 2,
     "requiredTech": "Currency",
     "uniques": [
-      "Comment [Enables automatic trade with open borders. Freight capacity +3.]"
+      "Comment [Enables trade with known peaceful nations. Freight capacity +3.]"
     ]
   },
   {
