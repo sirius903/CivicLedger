@@ -355,9 +355,9 @@ def regional_pages():
         ),
         (
             "No foreign partners",
-            "개방 국경 상대 없음",
+            "접촉한 평화 상대 없음",
             "Ledger Exchange",
-            require(high("[Trade Exchange] Buildings", 0), low("Foreign Partners", 1)),
+            require(high("Port History", 0), low("Trade Partners", 1)),
         ),
     ]:
         rows.append(nav(en, kr, target, guard))

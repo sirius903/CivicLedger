@@ -1,4 +1,4 @@
-"""CivicLedger 0.10.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.11.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -478,9 +478,31 @@ for j, x in enumerate(goods):
 for j, x in enumerate(goods):
     for suffix, label in [(" Shifts", " 추가 라인"), (" Open Slots", " 증설 여유")]:
         stock(x + suffix, labels[j] + label)
-    assign(x + " Shifts", f"min([{x} Shifts],3*{b(shops[j])})")
-    assign(x + " Open Slots", f"3*{b(shops[j])}-[{x} Shifts]")
+    assign(
+        x + " Shifts",
+        f"min([{x} Shifts],floor(3*{b(shops[j])}*(100+[Charter Lines])/100))",
+    )
+    assign(
+        x + " Open Slots",
+        f"floor(3*{b(shops[j])}*(100+[Charter Lines])/100)-[{x} Shifts]",
+    )
     plants[j] = f"({plants[j]}+[{x} Shifts])"
+for k, kr in [
+    ("Trade Partners", "평화 교역 상대국"),
+    ("Port Percent", "거래 한도 비율"),
+    ("Route Percent", "거래 상대 비율"),
+    ("Charter Service", "특화 서비스 부가가치"),
+    ("Charter Receipts", "별도 판매 평가액"),
+    ("Charter Prestige", "명품 품질 지원"),
+    ("Charter Lines", "도시국가 증설 비율"),
+    ("Charter Staff", "추가 인력 비율"),
+    ("Charter Crude", "탐사 공급"),
+    ("Charter Pelts", "원피 재고"),
+    ("Charter Cloth", "원피 의류"),
+    ("Charter Tailor", "원피 고급 의류"),
+    ("Charter Cold", "냉장 저장량"),
+]:
+    stock(k, kr)
 stock("Auto Line", "최근 자동 증설")
 pop = "[Domestic Population]"
 setval("Domestic Population", "[[Population] in [in all cities] Cities]")
@@ -516,7 +538,7 @@ metric(
 metric(
     "Workforce",
     "노동 인력",
-    f"max(0,2*{pop}+min([Census Service]*floor({pop}/10),{b('Household Census')})+2*{b('Shared Industrial Facilities')}+2*{b('Freight Terminal')}+floor({pop}*({law('Equal Employment')}+{law('Open Immigration')})/5)-[Wartime]*floor({pop}*(1+{law('Mass Mobilization')})/5))",
+    f"max(0,2*{pop}+floor(2*{pop}*[Charter Staff]/100)+min([Census Service]*floor({pop}/10),{b('Household Census')})+2*{b('Shared Industrial Facilities')}+2*{b('Freight Terminal')}+floor({pop}*({law('Equal Employment')}+{law('Open Immigration')})/5)-[Wartime]*floor({pop}*(1+{law('Mass Mobilization')})/5))",
     True,
 )
 setval("Labor Shortage", "max(0,[Labor Demand]-[Workforce])", True)
@@ -675,7 +697,7 @@ metric(
 metric(
     "Food Storage",
     "식료품 저장 한도",
-    "min(30,[Depot Limit]+2*min(2,[Available Salt]))",
+    "min(30+[Charter Cold],[Charter Cold]+[Depot Limit]+2*min(2,[Available Salt]))",
 )
 for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     x = goods[j]
@@ -707,6 +729,9 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         f"[{x} Output]+floor([{x} Output]/5)",
         between("National Sector", j + 1, j + 1),
     )
+    if j in (6, 21):
+        extra = "Charter Cloth" if j == 6 else "Charter Tailor"
+        assign(x + " Output", f"[{x} Output]+[{extra}]", high(extra, 0))
     if j in district_goods or j in (3, 7) or j >= 8:
         assign(x + " Output", local_output(j, f"[{x} Output]"))
     # Separate last settlement's domestic quota from imports and exports.
@@ -737,6 +762,18 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         available = f"min(({raw})-{v},[{x} Output]-[{x} Exports]-[{debt}])-[{use}]-[{key} Need]+1"
         assign(key + " Used", f"[{key} Need]*" + yes(available), guard)
         assign(use, f"[{use}]+[{key} Used]", guard)
+    # Contract fulfillment uses only remaining local output, never inventory or imports.
+    if j in (0, 1, 6, 7, 12, 19, 20, 21, 22, 23):
+        order = x + " Charter Order"
+        filled = x + " Charter Filled"
+        stock(order, labels[j] + " 특화 주문")
+        stock(filled, labels[j] + " 특화 납품")
+        assign(
+            filled,
+            f"max(0,min([{order}],({raw})-{v}-[{use}],[{x} Output]-[{x} Exports]-[{debt}]-[{use}]))*(1-[Trade Pause])*"
+            + yes("[Trade Exposure]"),
+        )
+        assign(use, f"[{use}]+[{filled}]", high(filled, 0))
     raw += f"-[{use}]"
     if j in stored:
         inv = x + " Inventory"
@@ -1051,7 +1088,7 @@ metric("Gross Domestic Output", "차감 전 부가가치", "+".join(terms))
 metric(
     "Real GDP",
     "실질 GDP",
-    "max(0,[Gross Domestic Output]-floor((9*[Unsold Value]+2*[Stored Value])/10))",
+    "max(0,[Charter Service]+[Gross Domestic Output]-floor((9*[Unsold Value]+2*[Stored Value])/10))",
 )
 resources[-1]["uniques"] = [
     "Stockpiled",

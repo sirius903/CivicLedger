@@ -174,6 +174,7 @@ def specialties():
         ]:
             stock(f"Craft {n} {key}", f"제{n} 명품 {title}")
     slots = "1+" + isval("National Identity", 37) + "+" + isval("National Identity", 42)
+    stock("Charter Hide Mode", "원피 사용")
     assign("Craft Slots", slots)
     link(home, "National specialties", "명품과 특산 산업", hub)
     ui = [nav("International specialty market", "국제 명품 시장", market)]
@@ -223,11 +224,15 @@ def specialties():
         ]
     ]
     finish += [
+        set_("Trade Partners", access_count),
         set_(
             "Craft Ports",
             "[Remaining [{City-State} {Known} {non-[Hostile]}] Civilizations]",
         ),
-        set_("Craft Friends", "[Remaining [{City-State} {Friendly}] Civilizations]"),
+        set_(
+            "Craft Friends",
+            "[Remaining [{City-State} {Known} {Friendly} {non-[Hostile]}] Civilizations]",
+        ),
         set_(
             "Craft License",
             "(1-[Trade Pause])*"
@@ -324,8 +329,8 @@ def specialties():
                 set_(tag + " Seen", 0, high(tag + " Seen", 0)),
                 set_(
                     tag + " Seen",
-                    total(prev, "Open Borders"),
-                    high("Foreign Partners", 0),
+                    f"max(0,{total(prev,peaceful)}-[{prev}])",
+                    high("Trade Partners", 0),
                     high("Craft License", 0),
                 ),
                 set_("Craft Listed", "[Craft Listed]+1", high(tag + " Seen", 0)),
@@ -652,6 +657,9 @@ def specialties():
             ]
         ops += [
             set_(
+                q, f"min(100,[{q}]+[Charter Prestige])", high(item, 59), high(active, 0)
+            ),
+            set_(
                 q,
                 f"[{q}]-min(1,{yes(ref(q)+'-89')}+1-([turns]-2*floor([turns]/2)))",
                 high(q, 74),
@@ -669,7 +677,7 @@ def specialties():
                 high(stock0, 0),
                 low(policy, 2),
                 high("Craft License", 0),
-                high("Foreign Partners", 0),
+                high("Trade Partners", 0),
             ),
             *deliveries,
             set_("Craft Price", 0),
@@ -708,6 +716,26 @@ def specialties():
         finish += [set_("Cash Clearing", ref(k)), trigger(event, high(k, 0))]
     for start, end, amount in [(3, 4, 2), (5, 7, 3), (8, 67, 5)]:
         effects(between("Craft Count", start, end), Culture=amount)
+    for n in (1, 2):
+        # Ring-fence the other slot before ordering expensive inputs.
+        pre.append(
+            set_(
+                f"Craft {n} Need",
+                0,
+                eq(f"Craft {n} Item", 60),
+                high("Charter Hide Mode", 0),
+                low("Charter Pelts", 2),
+            )
+        )
+        finish.append(
+            set_(
+                "Charter Pelts",
+                "max(0,[Charter Pelts]-2)",
+                eq(f"Craft {n} Item", 60),
+                high(f"Craft {n} Used", 0),
+                high("Charter Hide Mode", 0),
+            )
+        )
     run("Craft preparation", pre)
     run("Craft production", finish)
     page(

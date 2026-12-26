@@ -216,6 +216,8 @@ def social_accounts():
             kr,
             "floor((" + "+".join(f"[{x} {term}]*[{x} Price]" for x in goods) + ")/100)",
         )
+    assign("Export Value", "[Export Value]+[Craft Revenue]+[Charter Receipts]")
+    assign("Import Value", "[Import Value]+[Craft Spending]")
     metric("Trade Surplus", "무역 흑자", "max(0,[Export Value]-[Import Value])")
     metric("Trade Gap", "무역 적자", "max(0,[Import Value]-[Export Value])")
     metric(
