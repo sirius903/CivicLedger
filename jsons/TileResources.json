@@ -3914,6 +3914,16 @@
     ]
   },
   {
+    "name": "Foodstuffs Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Foodstuffs Inventory",
     "resourceType": "Strategic",
     "uniques": [
@@ -4124,6 +4134,16 @@
     ]
   },
   {
+    "name": "Timber Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Timber Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -4295,6 +4315,16 @@
   },
   {
     "name": "Industrial Iron Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -4514,6 +4544,16 @@
     ]
   },
   {
+    "name": "Tools Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Tools Inventory",
     "resourceType": "Strategic",
     "uniques": [
@@ -4715,6 +4755,16 @@
   },
   {
     "name": "Industrial Coal Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -4934,6 +4984,16 @@
     ]
   },
   {
+    "name": "Steel Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Steel Inventory",
     "resourceType": "Strategic",
     "uniques": [
@@ -5144,6 +5204,16 @@
     ]
   },
   {
+    "name": "Clothing Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Clothing Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -5324,6 +5394,16 @@
     ]
   },
   {
+    "name": "Furniture Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Furniture Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -5495,6 +5575,16 @@
   },
   {
     "name": "Paper Goods Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -5693,6 +5783,16 @@
     ]
   },
   {
+    "name": "Industrial Chemicals Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Industrial Chemicals Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -5873,6 +5973,16 @@
   },
   {
     "name": "Farm Fertilizer Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -6071,6 +6181,16 @@
     ]
   },
   {
+    "name": "Machinery Parts Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Machinery Parts Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -6260,6 +6380,16 @@
     ]
   },
   {
+    "name": "Ammunition Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Ammunition Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -6440,6 +6570,16 @@
   },
   {
     "name": "Fuel Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -6678,6 +6818,16 @@
     ]
   },
   {
+    "name": "Electric Power Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Electric Power Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -6877,6 +7027,16 @@
     ]
   },
   {
+    "name": "Motor Vehicles Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Motor Vehicles Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -7057,6 +7217,16 @@
   },
   {
     "name": "Medical Supplies Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -7255,6 +7425,16 @@
     ]
   },
   {
+    "name": "Consumer Electronics Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Consumer Electronics Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -7435,6 +7615,16 @@
   },
   {
     "name": "Computing Equipment Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -7633,6 +7823,16 @@
     ]
   },
   {
+    "name": "Construction Materials Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Construction Materials Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -7813,6 +8013,16 @@
   },
   {
     "name": "Processed Food Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -8011,6 +8221,16 @@
     ]
   },
   {
+    "name": "Luxury Clothes Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Luxury Clothes Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -8200,6 +8420,16 @@
     ]
   },
   {
+    "name": "Pleasure Goods Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Pleasure Goods Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -8380,6 +8610,16 @@
   },
   {
     "name": "Luxury Goods Delivery Debt",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Craft Use",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -30230,6 +30470,7246 @@
   },
   {
     "name": "Port Member 42",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Slots",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Living",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Count",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Imports",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Spending",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Revenue",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Orders",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Budget",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Ports",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Friends",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Clients",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Outlet",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft License",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Buyer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Fame",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Last",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Grade",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Listed",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Local",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Grants",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft Sales",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Item",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Input",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Quality",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Plan",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Stock",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Made",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Used",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Need",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Lock",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Practice",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Policy",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Home",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Ship",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Origin",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 1 Active",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Item",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Input",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Quality",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Plan",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Stock",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Made",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Used",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Need",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Lock",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Practice",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Policy",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Home",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Ship",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Origin",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Craft 2 Active",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 1 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 2 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 3 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 4 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 5 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 6 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 7 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 8 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 9 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 10 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 11 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 12 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 13 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 14 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 15 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 16 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 17 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 18 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 19 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 20 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 21 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 22 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 23 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 24 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 25 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 26 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 27 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 28 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 29 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 30 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 31 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 32 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 33 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 34 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 35 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 36 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 37 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 38 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 39 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 40 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 41 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 42 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 43 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 44 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 45 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 46 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 47 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 48 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 49 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 50 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 51 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 52 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 53 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 54 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 55 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 56 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 57 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 58 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 59 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 60 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 61 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 62 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 63 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 64 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 65 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 66 Claim 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Days",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Seen",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Price",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Sold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Lot 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Claim 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Lot 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Claim 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Lot 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Brand 67 Claim 2",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",

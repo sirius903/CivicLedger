@@ -1,4 +1,4 @@
-"""CivicLedger 0.9.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.10.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -728,6 +728,16 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     )
     raw = f"[{x} Output]+[{x} Net Imports]-[{x} Exports]-[{debt}]"
     v, z = r(demand(x)), r(supply(x))
+    use = x + " Craft Use"
+    stock(use, labels[j] + " 명품 투입")
+    assign(use, 0)
+    for slot in (1, 2):
+        key = f"Craft {slot}"
+        guard = between(key + " Input", j + 1, j + 1)
+        available = f"min(({raw})-{v},[{x} Output]-[{x} Exports]-[{debt}])-[{use}]-[{key} Need]+1"
+        assign(key + " Used", f"[{key} Need]*" + yes(available), guard)
+        assign(use, f"[{use}]+[{key} Used]", guard)
+    raw += f"-[{use}]"
     if j in stored:
         inv = x + " Inventory"
         limit = "[Depot Limit]" if j else "[Food Storage]"
@@ -745,7 +755,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         quota = f"max(0,{quota}-{law('Export Licensing')})"
     assign(
         cap,
-        f"min(max(0,[{x} Output]-[{debt}]-[{x} Shipped]+[{x} Reserve Sale]),{quota})",
+        f"min(max(0,[{x} Output]-[{debt}]-[{x} Shipped]+[{x} Reserve Sale]-[{use}]),{quota})",
     )
     assign(debt, f"max(0,0-({raw}))")
     if j in stored:
@@ -884,6 +894,7 @@ caps = [
 cost = f"60+min(8,2*{b('Housing Trust')})+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)+5*{law('Universal Welfare')}+3*{law('Poor Relief')}-4*{law('Consumption Levy')}-5*{law('Heavy Taxation')}+4*{law('Light Taxation')}-floor([War Fatigue]/10)-10*{yes('[Depression Turns]')}+6*{yes('[Relief Turns]')}+min(5,[Medical Supplies Supply])"
 cost += "+3*[Safety Net]-3*[Military Allocation]+3*[National Welfare]+[Basic Variety]+[Food Benefit]-3*min(1,[Rationing])"
 cost += "+max(-3,min(3,floor(([Real Pay]-95)/10)))"
+cost += "+[Craft Living]"
 setval("Target Standard of Living", "max(1,min(" + ",".join(caps + [cost]) + "))")
 initial = "max(48-100*[Standard of Living],[Standard of Living])"
 setval(

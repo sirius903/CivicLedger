@@ -1633,7 +1633,7 @@
     "uniques": [
       "Unbuildable",
       "Can be purchased for [0] [Gold] [in capital]",
-      "Only available <for [Human player] Civilizations> <when number of [[Trade Exchange] Buildings] is more than [0]> <when number of [Ledger Pending] is less than [1]>",
+      "Only available <for [Human player] Civilizations> <when number of [Port History] is more than [0]> <when number of [Ledger Pending] is less than [1]>",
       "Triggers a [Open Trade Office] event <for [Human player] Civilizations> <hidden from users>",
       "Triggers a [Ledger Exchange] event <for [Human player] Civilizations> <hidden from users>",
       "Remove [Trade Office] [in this city] <hidden from users>",
