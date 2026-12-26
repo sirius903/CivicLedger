@@ -2253,6 +2253,106 @@
     ]
   },
   {
+    "name": "Linked Markets",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Transport Supply",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Transport Need",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Transit Gap",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Market Reach",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Mill Method",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Furnaces",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Upgrade",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Army Contract",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Contract Batch",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Labor Demand",
     "resourceType": "Strategic",
     "uniques": [
@@ -8668,6 +8768,2946 @@
     ]
   },
   {
+    "name": "Wage Gauge",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Real Pay",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Food Substitution",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Substitution",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "War Burn",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "War Endurance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Iron World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Tools World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Coal World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Steel World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Paper Goods World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Machinery Parts World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Electric Power World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Motor Vehicles World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Medical Supplies World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Consumer Electronics World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Computing Equipment World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Construction Materials World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Imports Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Imports Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Imports Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Imports Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Imports Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Receipts Lag 4",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Receipts Lag 3",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Receipts Lag 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Receipts Lag 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Receipts Lag 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Reliance",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods World Share",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Hiring Pool",
     "resourceType": "Strategic",
     "uniques": [
@@ -10330,6 +13370,256 @@
   },
   {
     "name": "Failed Bid",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Best Opportunity",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Appeal",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Appeal",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -14339,6 +17629,26 @@
     ]
   },
   {
+    "name": "Foodstuffs Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Foodstuffs Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -14360,6 +17670,26 @@
   },
   {
     "name": "Foodstuffs Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -14399,6 +17729,26 @@
     ]
   },
   {
+    "name": "Foodstuffs Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Foodstuffs Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -14410,6 +17760,96 @@
   },
   {
     "name": "Foodstuffs Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Foodstuffs Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -14709,6 +18149,26 @@
     ]
   },
   {
+    "name": "Clothing Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Clothing Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -14730,6 +18190,26 @@
   },
   {
     "name": "Clothing Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -14769,6 +18249,26 @@
     ]
   },
   {
+    "name": "Clothing Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Clothing Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -14780,6 +18280,96 @@
   },
   {
     "name": "Clothing Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Clothing Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15079,6 +18669,26 @@
     ]
   },
   {
+    "name": "Medical Supplies Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Medical Supplies Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -15100,6 +18710,26 @@
   },
   {
     "name": "Medical Supplies Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15139,6 +18769,26 @@
     ]
   },
   {
+    "name": "Medical Supplies Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Medical Supplies Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -15150,6 +18800,96 @@
   },
   {
     "name": "Medical Supplies Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Medical Supplies Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15449,6 +19189,26 @@
     ]
   },
   {
+    "name": "Processed Food Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Processed Food Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -15470,6 +19230,26 @@
   },
   {
     "name": "Processed Food Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15509,6 +19289,26 @@
     ]
   },
   {
+    "name": "Processed Food Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Processed Food Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -15520,6 +19320,96 @@
   },
   {
     "name": "Processed Food Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Processed Food Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15819,6 +19709,26 @@
     ]
   },
   {
+    "name": "Electric Power Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Electric Power Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -15840,6 +19750,26 @@
   },
   {
     "name": "Electric Power Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -15879,6 +19809,26 @@
     ]
   },
   {
+    "name": "Electric Power Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Electric Power Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -15890,6 +19840,96 @@
   },
   {
     "name": "Electric Power Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Electric Power Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16189,6 +20229,26 @@
     ]
   },
   {
+    "name": "Fuel Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Fuel Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -16210,6 +20270,26 @@
   },
   {
     "name": "Fuel Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16249,6 +20329,26 @@
     ]
   },
   {
+    "name": "Fuel Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Fuel Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -16260,6 +20360,96 @@
   },
   {
     "name": "Fuel Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Fuel Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16559,6 +20749,26 @@
     ]
   },
   {
+    "name": "Ammunition Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Ammunition Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -16580,6 +20790,26 @@
   },
   {
     "name": "Ammunition Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16619,6 +20849,26 @@
     ]
   },
   {
+    "name": "Ammunition Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Ammunition Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -16630,6 +20880,96 @@
   },
   {
     "name": "Ammunition Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Ammunition Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16929,6 +21269,26 @@
     ]
   },
   {
+    "name": "Industrial Coal Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Coal Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -16950,6 +21310,26 @@
   },
   {
     "name": "Industrial Coal Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -16989,6 +21369,26 @@
     ]
   },
   {
+    "name": "Industrial Coal Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Coal Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -17000,6 +21400,96 @@
   },
   {
     "name": "Industrial Coal Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Coal Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -17299,6 +21789,26 @@
     ]
   },
   {
+    "name": "Industrial Iron Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Iron Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -17320,6 +21830,26 @@
   },
   {
     "name": "Industrial Iron Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -17359,6 +21889,26 @@
     ]
   },
   {
+    "name": "Industrial Iron Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Iron Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -17370,6 +21920,96 @@
   },
   {
     "name": "Industrial Iron Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Iron Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -17669,6 +22309,26 @@
     ]
   },
   {
+    "name": "Steel Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Steel Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -17690,6 +22350,26 @@
   },
   {
     "name": "Steel Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -17729,6 +22409,26 @@
     ]
   },
   {
+    "name": "Steel Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Steel Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -17740,6 +22440,96 @@
   },
   {
     "name": "Steel Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Steel Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18039,6 +22829,26 @@
     ]
   },
   {
+    "name": "Tools Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Tools Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -18060,6 +22870,26 @@
   },
   {
     "name": "Tools Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18099,6 +22929,26 @@
     ]
   },
   {
+    "name": "Tools Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Tools Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -18110,6 +22960,96 @@
   },
   {
     "name": "Tools Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Tools Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18409,6 +23349,26 @@
     ]
   },
   {
+    "name": "Timber Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Timber Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -18430,6 +23390,26 @@
   },
   {
     "name": "Timber Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18469,6 +23449,26 @@
     ]
   },
   {
+    "name": "Timber Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Timber Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -18480,6 +23480,96 @@
   },
   {
     "name": "Timber Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Timber Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18779,6 +23869,26 @@
     ]
   },
   {
+    "name": "Industrial Chemicals Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Chemicals Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -18800,6 +23910,26 @@
   },
   {
     "name": "Industrial Chemicals Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -18839,6 +23969,26 @@
     ]
   },
   {
+    "name": "Industrial Chemicals Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Industrial Chemicals Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -18850,6 +24000,96 @@
   },
   {
     "name": "Industrial Chemicals Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Industrial Chemicals Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19149,6 +24389,26 @@
     ]
   },
   {
+    "name": "Farm Fertilizer Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Farm Fertilizer Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -19170,6 +24430,26 @@
   },
   {
     "name": "Farm Fertilizer Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19209,6 +24489,26 @@
     ]
   },
   {
+    "name": "Farm Fertilizer Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Farm Fertilizer Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -19220,6 +24520,96 @@
   },
   {
     "name": "Farm Fertilizer Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Farm Fertilizer Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19519,6 +24909,26 @@
     ]
   },
   {
+    "name": "Machinery Parts Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Machinery Parts Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -19540,6 +24950,26 @@
   },
   {
     "name": "Machinery Parts Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19579,6 +25009,26 @@
     ]
   },
   {
+    "name": "Machinery Parts Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Machinery Parts Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -19590,6 +25040,96 @@
   },
   {
     "name": "Machinery Parts Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Machinery Parts Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19889,6 +25429,26 @@
     ]
   },
   {
+    "name": "Construction Materials Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Construction Materials Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -19910,6 +25470,26 @@
   },
   {
     "name": "Construction Materials Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -19949,6 +25529,26 @@
     ]
   },
   {
+    "name": "Construction Materials Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Construction Materials Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -19960,6 +25560,96 @@
   },
   {
     "name": "Construction Materials Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Construction Materials Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20259,6 +25949,26 @@
     ]
   },
   {
+    "name": "Paper Goods Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Paper Goods Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -20280,6 +25990,26 @@
   },
   {
     "name": "Paper Goods Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20319,6 +26049,26 @@
     ]
   },
   {
+    "name": "Paper Goods Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Paper Goods Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -20330,6 +26080,96 @@
   },
   {
     "name": "Paper Goods Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Paper Goods Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20629,6 +26469,26 @@
     ]
   },
   {
+    "name": "Furniture Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Furniture Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -20650,6 +26510,26 @@
   },
   {
     "name": "Furniture Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20689,6 +26569,26 @@
     ]
   },
   {
+    "name": "Furniture Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Furniture Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -20700,6 +26600,96 @@
   },
   {
     "name": "Furniture Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Furniture Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -20999,6 +26989,26 @@
     ]
   },
   {
+    "name": "Motor Vehicles Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Motor Vehicles Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -21020,6 +27030,26 @@
   },
   {
     "name": "Motor Vehicles Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -21059,6 +27089,26 @@
     ]
   },
   {
+    "name": "Motor Vehicles Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Motor Vehicles Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -21070,6 +27120,96 @@
   },
   {
     "name": "Motor Vehicles Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Motor Vehicles Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -21369,6 +27509,26 @@
     ]
   },
   {
+    "name": "Consumer Electronics Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Consumer Electronics Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -21390,6 +27550,26 @@
   },
   {
     "name": "Consumer Electronics Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -21429,6 +27609,26 @@
     ]
   },
   {
+    "name": "Consumer Electronics Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Consumer Electronics Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -21440,6 +27640,96 @@
   },
   {
     "name": "Consumer Electronics Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Consumer Electronics Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -21739,6 +28029,26 @@
     ]
   },
   {
+    "name": "Computing Equipment Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Computing Equipment Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -21760,6 +28070,26 @@
   },
   {
     "name": "Computing Equipment Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -21799,6 +28129,26 @@
     ]
   },
   {
+    "name": "Computing Equipment Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Computing Equipment Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -21810,6 +28160,96 @@
   },
   {
     "name": "Computing Equipment Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Computing Equipment Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22109,6 +28549,26 @@
     ]
   },
   {
+    "name": "Luxury Clothes Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Luxury Clothes Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -22130,6 +28590,26 @@
   },
   {
     "name": "Luxury Clothes Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22169,6 +28649,26 @@
     ]
   },
   {
+    "name": "Luxury Clothes Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Luxury Clothes Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -22180,6 +28680,96 @@
   },
   {
     "name": "Luxury Clothes Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22479,6 +29069,26 @@
     ]
   },
   {
+    "name": "Pleasure Goods Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Pleasure Goods Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -22500,6 +29110,26 @@
   },
   {
     "name": "Pleasure Goods Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22539,6 +29169,26 @@
     ]
   },
   {
+    "name": "Pleasure Goods Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Pleasure Goods Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -22550,6 +29200,96 @@
   },
   {
     "name": "Pleasure Goods Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22849,6 +29589,26 @@
     ]
   },
   {
+    "name": "Luxury Goods Second Bid 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Cargo 0",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Luxury Goods Charge 0",
     "resourceType": "Strategic",
     "uniques": [
@@ -22870,6 +29630,26 @@
   },
   {
     "name": "Luxury Goods Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Bid 1",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Cargo 1",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -22909,6 +29689,26 @@
     ]
   },
   {
+    "name": "Luxury Goods Second Bid 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
     "name": "Luxury Goods Charge 2",
     "resourceType": "Strategic",
     "uniques": [
@@ -22920,6 +29720,96 @@
   },
   {
     "name": "Luxury Goods Cargo 2",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Freight",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Rate",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Customer",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Second Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods In Transit",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Price Block",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Wait Age",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Reserve Sale",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Luxury Goods Past Receipt",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",

@@ -122,6 +122,8 @@
     "[-3]% [Production] [in all cities] <when number of [Civil Allocation] is more than [0]>",
     "[-5]% [Gold] [in all cities] <when number of [Military Allocation] is more than [0]>",
     "[-4]% growth [in all cities] <when number of [Factory Allocation] is more than [0]>",
+    "[-3]% [Production] [in all cities] <when number of [Transit Gap] is more than [0]>",
+    "[-4]% [Gold] [in all cities] <when number of [Transit Gap] is more than [3]>",
     "[-5]% [Gold] [in all cities] <when number of [Displaced Workers] is more than [2]>",
     "[-15]% [Production] [in all cities] <when number of [Staffing Ratio] is less than [60]> <when number of [Labor Demand] is more than [0]>",
     "[-5]% [Production] [in all cities] <when number of [Staffing Ratio] is between [60] and [79]>",
