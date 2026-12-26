@@ -182,6 +182,23 @@ def bid(j, guard=""):
     )
 
 
+stock("Best Opportunity", "최고 투자 점수")
+review.append(setstock("Best Opportunity", 0))
+for j, x in enumerate(goods):
+    key = x + " Appeal"
+    stock(key, labels[j] + " 투자 매력도")
+    cluster = "+" + b(district_goods[j]) + "*6" if j in district_goods else ""
+    score = f"10+min(30,3*[{x} Shortfall])+floor([{x} Price]/5)+min(20,floor([{x} Return]/10))+min(10,[{x} Shipped])+min(10,[{x} Support]){cluster}"
+    review.append(setstock(key, 0))
+    review.append(
+        setstock(
+            key,
+            f"({score})*{yes(f'min(16,[Cities])-{b(shops[j])}')}*(1-{isval('Failed Bid',j+1)})",
+        )
+        + " "
+        + ready(j)
+    )
+    review.append(setstock("Best Opportunity", f"max([Best Opportunity],[{key}])"))
 # Law and market priorities precede the default essential goods order.
 for j in (12, 11, 5, 16, 20):
     bid(j, high("Military Allocation", 0))
@@ -195,7 +212,12 @@ for style, group in [(2, (3, 5, 13, 11)), (3, (16, 17, 15)), (4, (23, 22, 21))]:
     for j in group:
         bid(j, match("Investment Style", style))
 for j in priority:
-    bid(j)
+    key = goods[j] + " Appeal"
+    review.append(
+        setstock(project, f"{j+1}*{yes('1+['+key+']-[Best Opportunity]')}")
+        + " "
+        + require(low(project, 1), high(key, 0))
+    )
 # Turn triggers prefilter conditions before settlement. A nested event reads
 # settled stocks sequentially and stops nomination at the first viable bid.
 review.append(setstock("Failed Bid", 0) + " " + low(build_wait, 1))

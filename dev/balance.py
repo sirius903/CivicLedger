@@ -43,6 +43,7 @@ for x in sites:
         row["name"]
         for row in buildings
         if row["name"] != "Shared Logistics Network"
+        and not row["name"].endswith(" District")
         and not any(u.startswith("Unbuildable") for u in row.get("uniques", []))
     ]:
         if not cc.isBuilt(name):

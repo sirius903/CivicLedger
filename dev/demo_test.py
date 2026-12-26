@@ -36,6 +36,23 @@ for obj in [cache.get("CivicLedger"), rs]:
             and (
                 ("mapUnitFilter" in e.getText() and "% Strength" in e.getText())
                 or ("civFilter" in e.getText() and "Civilizations" in e.getText())
+                or (
+                    "buildingFilter" in e.getText()
+                    and " District" in e.getText()
+                    and any(
+                        f"[{name}]" in e.getText()
+                        for name in (
+                            "Granary",
+                            "Workshop",
+                            "Market",
+                            "Factory",
+                            "Bank",
+                            "Harbor",
+                            "University",
+                            "Library",
+                        )
+                    )
+                )
             )
         ]
         print("Standalone base ruleset warnings", len(optional))

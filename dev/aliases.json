@@ -59,5 +59,16 @@
   "Ledger Alert Luxury Goods Surplus": "ResourceIcons/Luxury Goods Price",
   "Trade Exchange": "BuildingIcons/Market Price Board",
   "Trade Office": "BuildingIcons/Investment Office",
-  "World Trade Hall": "BuildingIcons/Freight Terminal"
+  "World Trade Hall": "BuildingIcons/Freight Terminal",
+  "Farm District": "BuildingIcons/Food Cooperative",
+  "Ore District": "BuildingIcons/Iron Foundry",
+  "Garment District": "BuildingIcons/Textile Workshop",
+  "Metallurgy District": "BuildingIcons/Steel Mill",
+  "Ordnance District": "BuildingIcons/Munitions Works",
+  "Grid District": "BuildingIcons/Power Station",
+  "Finance District": "BuildingIcons/Investment Office",
+  "Shipping District": "BuildingIcons/Freight Terminal",
+  "Academy District": "BuildingIcons/Research Fund",
+  "Relay Station": "BuildingIcons/Shared Logistics Network",
+  "Goods Station": "BuildingIcons/Freight Terminal"
 }
