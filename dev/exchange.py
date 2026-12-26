@@ -106,6 +106,10 @@ def exchange():
         setx(auto, 0),
         setx(auto, 1, "<for [AI player] Civilizations>"),
         setx("Port History", 1, high("[Trade Exchange] Buildings", 0)),
+        setx(
+            "Port History",
+            "max([Port History]," + yes(b("Market") + "*" + techflag("Currency")) + ")",
+        ),
     ]
     run(
         "Exchange Cycle",
@@ -148,7 +152,7 @@ def exchange():
         ),
         setx(
             permit,
-            f"{yes(b('Trade Exchange'))}*(1-[Trade Pause])*{yes('[Trade Exposure]')}*{yes('[Foreign Partners]')}",
+            f"{yes(b('Trade Exchange')+'+'+b('Market')+'*'+techflag('Currency'))}*(1-[Trade Pause])*{yes('[Trade Exposure]')}*{yes('[Foreign Partners]')}",
         ),
         setx(
             "Freight Capacity",
@@ -584,14 +588,14 @@ def exchange():
             ship.append(
                 setx(
                     "Port Rebate",
-                    "min(8,[Port Rebate]+" + v(" Shipped") + ")",
+                    "min(max(8,[Craft Grants]),[Port Rebate]+" + v(" Shipped") + ")",
                     match("National Identity", special[j]),
                 )
             )
         ship.append(
             setx(
                 "Port Rebate",
-                "min(8,[Port Rebate]+" + v(" Shipped") + ")",
+                "min(max(8,[Craft Grants]),[Port Rebate]+" + v(" Shipped") + ")",
                 match(k(mode), 8),
             )
         )
@@ -702,7 +706,7 @@ def exchange_pages(prices):
     office = "Trade Office"
     hub = "Ledger Exchange"
     waiting = "Port Ledger Lock"
-    access = high("[Trade Exchange] Buildings", 0)
+    access = high("Port History", 0)
 
     def incident(name, title, cond, desc, body, first, second):
         for row in (first, second):
@@ -854,7 +858,7 @@ def exchange_pages(prices):
                 maintenance=4,
                 requiredTech="Economics",
                 uniques=[
-                    "Only available " + access,
+                    "Only available " + high("[Trade Exchange] Buildings", 0),
                     comment("Freight capacity +10.", "무역 처리 용량 +10."),
                 ],
             ),
@@ -1302,6 +1306,7 @@ def exchange_pages(prices):
 
 exchange()
 regional_pages()
+exec(Path(__file__).with_name("specialties.py").read_text(encoding="utf-8"))
 
 
 def order_settlement():
@@ -1325,6 +1330,12 @@ def order_settlement():
             )
         else:
             keep.append(rule)
+    for prefix, event in [
+        ("Set [Foodstuffs Output]", "Craft preparation"),
+        ("Set [Target Standard of Living]", "Craft production"),
+    ]:
+        pos = next(i for i, r in enumerate(steps) if r.startswith(prefix))
+        steps.insert(pos, invoke(event, "<for [Major] Civilizations>"))
     silent("Settle economy", [act("", *steps)])
     rules[:] = [
         invoke("Settle economy", require("<upon turn start>", high("Cities", 0)))
