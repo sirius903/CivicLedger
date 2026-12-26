@@ -1845,3 +1845,80 @@ BuildingIcons/World Trade Hall
   orig: 124, 124
   offset: 0, 0
   index: -1
+BuildingIcons/Farm District
+  rotate: false
+  xy: 130, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ore District
+  rotate: false
+  xy: 386, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Garment District
+  rotate: false
+  xy: 898, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Metallurgy District
+  rotate: false
+  xy: 770, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ordnance District
+  rotate: false
+  xy: 386, 770
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Grid District
+  rotate: false
+  xy: 514, 770
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Finance District
+  rotate: false
+  xy: 1538, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Shipping District
+  rotate: false
+  xy: 130, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Academy District
+  rotate: false
+  xy: 386, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Relay Station
+  rotate: false
+  xy: 1666, 642
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1
+BuildingIcons/Goods Station
+  rotate: false
+  xy: 130, 898
+  size: 124, 124
+  orig: 124, 124
+  offset: 0, 0
+  index: -1

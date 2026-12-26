@@ -1,5 +1,5 @@
 """Rolling three-slot clearing house. Triggered by the production ledger.
-One prepaid buyer per good per round. Any number of eligible suppliers
+Two prepaid buyers per good per round. Any number of eligible suppliers
 may fill it in game order. Bids store 100 * quantity + gold price.
 """
 
@@ -139,7 +139,7 @@ def exchange():
         ],
         setx(
             "Freight Capacity",
-            f"min(96,3*{b('Trade Exchange')}+{b('Market')}+{b('Bank')}+4*{b('Harbor')}+2*{b('Stock Exchange')}+5*{b('Freight Terminal')}+10*{b('World Trade Hall')}+2*[Trade Firm Operating]+2*[Trade Firm Overseas]+[Port Bonus])",
+            f"min(96,3*{b('Trade Exchange')}+{b('Market')}+{b('Bank')}+4*{b('Harbor')}+2*{b('Stock Exchange')}+5*{b('Freight Terminal')}+10*{b('World Trade Hall')}+2*[Trade Firm Operating]+2*[Trade Firm Overseas]+3*{b('Shipping District')}+[Port Bonus])",
         ),
         setx(
             "Freight Capacity",
@@ -149,6 +149,10 @@ def exchange():
         setx(
             permit,
             f"{yes(b('Trade Exchange'))}*(1-[Trade Pause])*{yes('[Trade Exposure]')}*{yes('[Foreign Partners]')}",
+        ),
+        setx(
+            "Freight Capacity",
+            "floor([Freight Capacity]*(100-min(30,5*[Transit Gap]))/100)",
         ),
         setx(room, "[Freight Capacity]*[Exchange Access]"),
         setx("Port Rate", "min(35,[Border Duty]+20*" + law("Protective Tariffs") + ")"),
@@ -233,56 +237,93 @@ def exchange():
         for p in range(3):
             for field, disp in [
                 ("Bid", "매입표"),
+                ("Second Bid", "두 번째 매입표"),
+                ("Second Cargo", "두 번째 선적표"),
                 ("Charge", "예치 단가"),
                 ("Cargo", "선적표"),
             ]:
                 stock(k(f" {field} {p}"), kr + " " + disp + " " + str(p))
+        for field, disp in [
+            ("Second Freight", "추가 출고 배정"),
+            ("Second Rate", "추가 출고 단가"),
+            ("Second Customer", "추가 판매처"),
+            ("Second Sale", "추가 판매량"),
+            ("In Transit", "미결제 주문량"),
+            ("Price Block", "가격 제한 초과"),
+            ("Wait Age", "매입 대기"),
+            ("Reserve Sale", "재고 출고"),
+            ("Past Receipt", "직전 입고"),
+        ]:
+            stock(k(" " + field), kr + " " + disp)
         for p in range(3):
             prev = (p + 2) % 3
             old = (p + 1) % 3
-            bid = f" Bid {old}"
-            rate = f" Charge {old}"
-            delivery = k(f" Cargo {prev}")
-            collect = "Collect " + x + " " + str(p)
-            run(
-                collect,
-                [
-                    change(
-                        " Incoming",
-                        f"min(floor({v(bid)}/100)-100*floor({v(bid)}/10000),{total(delivery)})",
-                    ),
-                    change(
-                        " Returned",
-                        f"(floor({v(bid)}/100)-100*floor({v(bid)}/10000)-{v(' Incoming')})*{v(rate)}",
-                    ),
-                    setx("Port Refund", "[Port Refund]+" + v(" Returned")),
-                    setx("Port Cost", f"[Port Cost]+{v(' Incoming')}*{v(rate)}"),
-                    setx("Port Volume", "[Port Volume]+" + v(" Incoming")),
-                    setx(
-                        "Port Fee",
-                        f"[Port Fee]+{v(' Incoming')}*({v(rate)}-{v(bid)}+100*floor({v(bid)}/100))",
-                    ),
-                    setx(
-                        "Port Reserve",
-                        f"max(0,[Port Reserve]-(floor({v(bid)}/100)-100*floor({v(bid)}/10000))*{v(rate)})",
-                    ),
-                    change(bid, 0),
-                    change(rate, 0),
-                ],
-            )
+            for lane in ("", "Second "):
+                bid = f" {lane}Bid {old}"
+                rate = f" Charge {old}"
+                delivery = k(f" {lane}Cargo {prev}")
+                collect = "Collect " + lane + x + " " + str(p)
+                run(
+                    collect,
+                    [
+                        change(
+                            " Incoming",
+                            f"min(floor({v(bid)}/100)-100*floor({v(bid)}/10000),{total(delivery)})",
+                        ),
+                        change(
+                            " Returned",
+                            f"(floor({v(bid)}/100)-100*floor({v(bid)}/10000)-{v(' Incoming')})*{v(rate)}",
+                        ),
+                        setx("Port Refund", "[Port Refund]+" + v(" Returned")),
+                        setx("Port Cost", f"[Port Cost]+{v(' Incoming')}*{v(rate)}"),
+                        setx("Port Volume", "[Port Volume]+" + v(" Incoming")),
+                        setx(
+                            "Port Fee",
+                            f"[Port Fee]+{v(' Incoming')}*({v(rate)}-{v(bid)}+100*floor({v(bid)}/100))",
+                        ),
+                        setx(
+                            "Port Reserve",
+                            f"max(0,[Port Reserve]-(floor({v(bid)}/100)-100*floor({v(bid)}/10000))*{v(rate)})",
+                        ),
+                        change(bid, 0),
+                        change(rate, 0),
+                    ],
+                )
             rounds[p] += [
+                change(" Past Receipt", v(" Incoming")),
                 change(" Incoming", 0),
-                change(" Last Sale", v(" Shipped")),
+                change(" Last Sale", f"max(0,{v(' Shipped')}-{v(' Reserve Sale')})"),
                 change(" Last Customer", 0),
                 change(" Shipped", 0),
                 change(" Proceeds", 0),
                 change(" Returned", 0),
+                change(
+                    " Wait Age",
+                    f"min(12,({v(' Wait Age')}+1)*{yes(v(' Wanted'))}*{yes('1-'+v(' Posted'))})",
+                ),
                 change(" Posted", 0),
                 change(" Freight", 0),
                 change(" Tender", 0),
                 change(" Left", 0),
                 change(f" Cargo {old}", 0),
-                invoke_if(collect, high(k(bid), 0)),
+                change(" Second Freight", 0),
+                change(" Second Sale", 0),
+                change(" Reserve Sale", 0),
+                change(f" Second Cargo {old}", 0),
+                *[
+                    invoke_if(
+                        "Collect " + lane + x + " " + str(p),
+                        high(k(f" {lane}Bid {old}"), 0),
+                    )
+                    for lane in ("", "Second ")
+                ],
+                change(
+                    " In Transit",
+                    "+".join(
+                        f"(floor({v(f' {lane}Bid {prev}')}/100)-100*floor({v(f' {lane}Bid {prev}')}/10000))"
+                        for lane in ("", "Second ")
+                    ),
+                ),
             ]
         normal = isval(k(mode), 1)
         aggressive = isval(k(mode), 2)
@@ -294,6 +335,7 @@ def exchange():
         allowed = f"({normal}+{aggressive}+{fixed}+{balance})"
         ops = [
             change(mode, 7, high(auto, 0)),
+            change(" Price Block", 0),
             change(" Allowance", f"min(16,{v(slot)}+4*{isval(k(slot),0)})"),
             change(" Guard", v(keep)),
             change(" Guard", f"{v(keep)}+[{x} Demand]", low(k(mode), 2)),
@@ -305,7 +347,7 @@ def exchange():
             ),
             change(
                 " Wanted",
-                f"min({v(' Allowance')},({demand_mode}+{balance})*max(0,[{x} Shortfall]+{v(keep)}-[{x} Surplus])+{buy_fixed}*{v(' Allowance')})*[Exchange Access]",
+                f"min({v(' Allowance')},({demand_mode}+{balance})*max(0,[{x} Shortfall]+{v(' Past Receipt')}+{v(keep)}-[{x} Surplus])+{buy_fixed}*{v(' Allowance')})*[Exchange Access]",
             ),
             change(" Wanted", 0, high(k(" Listed"), 0)),
             change(" Delay", f"max(0,{v(' Delay')}-1)"),
@@ -315,7 +357,7 @@ def exchange():
             ops += [
                 change(
                     " Wanted",
-                    f"min({v(' Allowance')},max(0,min([{ceiling}],{v(keep)})-[{x} Inventory])+[{x} Shortfall])*[Exchange Access]",
+                    f"min({v(' Allowance')},max(0,min([{ceiling}],{v(keep)})-[{x} Inventory]-{v(' In Transit')}-{v(' Incoming')})+max(0,[{x} Shortfall]+{v(' Past Receipt')}-[{x} Surplus]))*[Exchange Access]",
                     match(k(mode), 5),
                 )
             ]
@@ -330,6 +372,17 @@ def exchange():
                 f"{v(' Allowance')}*[Exchange Access]*[Transit Rights]",
                 match(k(mode), 8),
                 low(k(" Incoming"), 1),
+            ),
+            *(
+                [
+                    change(
+                        " Listed",
+                        f"min({v(' Allowance')},max(0,[{x} Inventory]-{v(keep)}-[{x} Demand]))*[Exchange Access]",
+                        match(k(mode), 9),
+                    )
+                ]
+                if j in stored
+                else []
             ),
             change(" Listed", 0, match(ban, 4), high("Wartime", 0)),
             change(" Available Lots", 0),
@@ -368,105 +421,161 @@ def exchange():
         ]
         plan += ops
         for p in range(3):
-            prior = k(" Bid " + str((p + 2) % 3))
-            submitted = k(" Bid " + str(p))
-            filled = k(" Cargo " + str(p))
-            post = "Bid " + x + " " + str(p)
-            run(
-                post,
-                [
-                    change(
-                        " Posted",
-                        f"min([{room}],{v(' Wanted')},floor([Port Budget]/max(1,{v(' Landed')})))*{yes('1-'+total(submitted))}",
-                    ),
-                    setx(
-                        submitted,
-                        f"10000*[National Identity]+100*{v(' Posted')}+{v(' Quote')}",
-                        high(k(" Posted"), 0),
-                    ),
-                    change(" Charge " + str(p), v(" Landed"), high(k(" Posted"), 0)),
-                    change(" Delay", 2, high(k(" Posted"), 0), high(k(" Bidders"), 0)),
-                    setx(room, f"[{room}]-{v(' Posted')}"),
-                    setx("Port Spend", f"[Port Spend]+{v(' Posted')}*{v(' Landed')}"),
-                    setx("Port Budget", f"[Port Budget]-{v(' Posted')}*{v(' Landed')}"),
-                ],
-            )
-            reserve = "Route " + x + " " + str(p)
-            run(
-                reserve,
-                [
-                    change(" Tender", remote(prior)),
-                    change(" Customer", f"floor({v(' Tender')}/10000)"),
-                    change(" Tender", f"{v(' Tender')}-10000*{v(' Customer')}"),
-                    change(" Rate", f"{v(' Tender')}-100*floor({v(' Tender')}/100)"),
-                    change(
-                        " Left",
-                        f"max(0,floor({v(' Tender')}/100)-{total(filled)})",
-                        high(k(" Tender"), 0),
-                    ),
-                    change(
-                        " Freight",
-                        f"min([{room}],{v(' Listed')},{v(' Left')})*{yes(v(' Rate')+'+1-'+v(sell))}",
-                    ),
-                    change(
-                        " Freight",
-                        f"{v(' Freight')}*{yes('abs([Export Embargo]-'+v(' Customer')+')')}",
-                        high("Export Embargo", 0),
-                    ),
-                    setx(room, f"[{room}]-{v(' Freight')}"),
-                ],
-            )
+            for lane in ("", "Second "):
+                already = v(" Freight") if lane else "0"
+                prior = k(" " + lane + "Bid " + str((p + 2) % 3))
+                submitted = k(" " + lane + "Bid " + str(p))
+                filled = k(" " + lane + "Cargo " + str(p))
+                post = "Bid " + lane + x + " " + str(p)
+                run(
+                    post,
+                    [
+                        change(
+                            " Posted",
+                            f"min([{room}],{v(' Wanted')},floor([Port Budget]/max(1,{v(' Landed')})))*{yes('1-'+total(submitted))}",
+                        ),
+                        setx(
+                            submitted,
+                            f"10000*[National Identity]+100*{v(' Posted')}+{v(' Quote')}",
+                            high(k(" Posted"), 0),
+                        ),
+                        change(
+                            " Charge " + str(p), v(" Landed"), high(k(" Posted"), 0)
+                        ),
+                        change(
+                            " Delay", 2, high(k(" Posted"), 0), high(k(" Bidders"), 0)
+                        ),
+                        setx(room, f"[{room}]-{v(' Posted')}"),
+                        setx(
+                            "Port Spend", f"[Port Spend]+{v(' Posted')}*{v(' Landed')}"
+                        ),
+                        setx(
+                            "Port Budget",
+                            f"[Port Budget]-{v(' Posted')}*{v(' Landed')}",
+                        ),
+                    ],
+                )
+                reserve = "Route " + lane + x + " " + str(p)
+                run(
+                    reserve,
+                    [
+                        change(" Left", 0),
+                        change(" Tender", remote(prior)),
+                        change(" " + lane + "Customer", f"floor({v(' Tender')}/10000)"),
+                        change(
+                            " Tender", f"{v(' Tender')}-10000*{v(' '+lane+'Customer')}"
+                        ),
+                        change(
+                            " " + lane + "Rate",
+                            f"{v(' Tender')}-100*floor({v(' Tender')}/100)",
+                        ),
+                        change(
+                            " Left",
+                            f"max(0,floor({v(' Tender')}/100)-{total(filled)})",
+                            high(k(" Tender"), 0),
+                        ),
+                        change(
+                            " " + lane + "Freight",
+                            f"min([{room}],{v(' Listed')}-{already},{v(' Left')})*{yes(v(' '+lane+'Rate')+'+1-'+v(sell))}",
+                        ),
+                        change(
+                            " " + lane + "Freight",
+                            f"{v(' '+lane+'Freight')}*{yes('abs([Export Embargo]-'+v(' '+lane+'Customer')+')')}",
+                            high("Export Embargo", 0),
+                        ),
+                        setx(room, f"[{room}]-{v(' '+lane+'Freight')}"),
+                    ],
+                )
         handle = "Match " + x
         work = [
             invoke_if(
-                "Route " + x + " " + str(p), match(phase, p), high(k(" Listed"), 0)
+                "Route " + lane + x + " " + str(p),
+                match(phase, p),
+                high(k(" Listed"), 0),
             )
             for p in range(3)
+            for lane in ("", "Second ")
         ]
         work += [
             invoke_if(
-                "Bid " + x + " " + str(p),
+                "Bid " + lane + x + " " + str(p),
                 match(phase, p),
                 high(k(" Wanted"), 0),
                 high(k(" Available Lots"), 0),
                 low(k(" Delay"), 1),
                 low(k(" Listed"), 1),
-                low(k(buy), 1),
+                low(k(" Posted"), 1),
             )
             for p in range(3)
-        ]
-        # A non-zero ceiling applies to the landed unit price.
-        work += [
-            invoke_if(
-                "Bid " + x + " " + str(p),
-                match(phase, p),
-                high(k(" Wanted"), 0),
-                high(k(" Available Lots"), 0),
-                low(k(" Delay"), 1),
-                low(k(" Listed"), 1),
-                high(k(buy), 0),
-            )
-            for p in range(3)
+            for lane in ("", "Second ")
         ]
         run(handle, work)
         plan += [
             change(
+                " Price Block",
+                yes(v(" Landed") + "-" + v(buy)),
+                high(k(buy), 0),
+                high(k(" Wanted"), 0),
+            ),
+            change(
+                " Guard",
+                f"[{x} Demand]+{v(keep)}",
+                match(k(mode), 2),
+                low(k(" Index"), 111),
+            ),
+            change(" Delay", 0, high(k(" Wait Age"), 1)),
+            change(
+                " Listed",
+                f"min({v(' Listed')},max(0,[{x} Output]-[{x} Demand]-{v(keep)}))",
+                match(k(mode), 2),
+                low(k(" Index"), 111),
+            ),
+            change(
                 " Wanted",
                 f"{v(' Wanted')}*{yes(v(buy)+'+1-'+v(' Landed'))}",
                 high(k(buy), 0),
-            )
+            ),
         ]
         route.append((handle, k(priority), k(mode)))
         free = f"max(0,[{x} Output]-[{x} Exports]-[{x} Delivery Debt]-{v(' Guard')})"
         ship = [
             change(" Net Imports", f"[{x} Net Imports]+{v(' Incoming')}"),
-            change(" Shipped", f"min({v(' Freight')},{free})"),
+            change(" Shipped", f"min({v(' Freight')}+{v(' Second Freight')},{free})"),
             change(
-                " Shipped", f"min({v(' Freight')},{v(' Incoming')})", match(k(mode), 8)
+                " Shipped",
+                f"min({v(' Freight')}+{v(' Second Freight')},{v(' Incoming')})",
+                match(k(mode), 8),
             ),
+            *(
+                [
+                    change(
+                        " Shipped",
+                        f"min({v(' Freight')}+{v(' Second Freight')},max(0,[{x} Inventory]-{v(keep)}-[{x} Demand]))",
+                        match(k(mode), 9),
+                    ),
+                    change(" Reserve Sale", v(" Shipped"), match(k(mode), 9)),
+                    change(
+                        " Inventory",
+                        f"[{x} Inventory]-{v(' Reserve Sale')}",
+                        match(k(mode), 9),
+                    ),
+                ]
+                if j in stored
+                else []
+            ),
+            change(" Second Sale", f"max(0,{v(' Shipped')}-{v(' Freight')})"),
             change(" Last Customer", v(" Customer"), high(k(" Shipped"), 0)),
-            change(" Exports", f"[{x} Exports]+{v(' Shipped')}"),
-            change(" Proceeds", f"{v(' Shipped')}*{v(' Rate')}"),
+            change(
+                " Last Customer",
+                v(" Second Customer"),
+                high(k(" Second Sale"), 0),
+                low(k(" Freight"), 1),
+            ),
+            change(" Exports", f"[{x} Exports]+{v(' Shipped')}-{v(' Reserve Sale')}"),
+            change(
+                " Proceeds",
+                f"({v(' Shipped')}-{v(' Second Sale')})*{v(' Rate')}+{v(' Second Sale')}*{v(' Second Rate')}",
+            ),
             setx("Port Income", "[Port Income]+" + v(" Proceeds")),
             setx("Port Sales", "[Port Sales]+" + v(" Shipped")),
         ]
@@ -487,7 +596,16 @@ def exchange():
             )
         )
         ship += [
-            change(" Cargo " + str(p), v(" Shipped"), match(phase, p)) for p in range(3)
+            change(
+                " Cargo " + str(p),
+                f"{v(' Shipped')}-{v(' Second Sale')}",
+                match(phase, p),
+            )
+            for p in range(3)
+        ]
+        ship += [
+            change(" Second Cargo " + str(p), v(" Second Sale"), match(phase, p))
+            for p in range(3)
         ]
         silent("Dispatch " + x, [act(high("Port History", 0), *ship)])
     for p, ops in enumerate(rounds):
@@ -680,6 +798,50 @@ def exchange_pages(prices):
             "신규 자동 무역 중지 · 신뢰 −3",
             setstock("Trade Pause", 1),
             trust(-3),
+        ),
+    )
+    incident(
+        "Quays at Capacity",
+        "항만 포화",
+        require(high("Port Sales", 3), low("Freight Space", 1), high("Transit Gap", 0)),
+        "Cargo queues have outgrown inland transport.",
+        "수출 부두는 가득 찼지만 내륙으로 화물을 실어 나를 수단이 부족합니다.",
+        deal(
+            "Lease trucks · 20 gold for confidence +4",
+            "차량 임차 · 20금 지출, 신뢰 +4",
+            "Gain [-20] [Gold]",
+            trust(4),
+            guard=high("Gold", 19),
+        ),
+        deal("Ration freight · confidence −2", "화물 배정 제한 · 신뢰 −2", trust(-2)),
+    )
+    incident(
+        "Fragile Supply Chain",
+        "필수품 공급망 위기",
+        require(high("Foodstuffs Reliance", 59), high("Foodstuffs Shortfall", 0)),
+        "Dependence on imported food has left households exposed.",
+        "수입 의존도가 60%를 넘나드는 식료품 시장에 공급 부족이 발생했습니다.",
+        deal(
+            "Emergency vouchers · 25 gold, unrest −4",
+            "긴급 식료품권 · 25금 지출, 불안 −4",
+            "Gain [-25] [Gold]",
+            unrest(-4),
+            guard=high("Gold", 24),
+        ),
+        deal("Wait for deliveries · unrest +3", "입고 대기 · 불안 +3", unrest(3)),
+    )
+    incident(
+        "Steel Export Inquiry",
+        "철강 독점 조사",
+        require(high("Steel World Share", 59), high("Steel Shipped", 2)),
+        "Overseas clients question the dominance of our steel mills.",
+        "세계 강재 생산의 60% 이상을 차지한 국내 제철소의 수출 관행이 도마에 올랐습니다.",
+        deal("Publish terms · confidence +3", "계약 공개 · 신뢰 +3", trust(3)),
+        deal(
+            "Keep terms private · capital +10, speculation +4",
+            "계약 비공개 · 민간 자본 +10, 투기 +4",
+            cap(10),
+            heat(4),
         ),
     )
     link(home, "Automatic trade", "자동 무역", hub, access)
@@ -934,6 +1096,7 @@ def exchange_pages(prices):
         ("Buy a fixed lot", "정량 구매"),
         ("Balance automatically", "자동 균형"),
         ("Transship arrivals", "도착 물량 중계"),
+        ("Sell depot stock", "재고 정리"),
     ]
     for en, kr, ids in groups:
         category = "Exchange " + en
@@ -946,7 +1109,62 @@ def exchange_pages(prices):
             link(
                 "Ledger Details " + x, "Set standing order", "자동 주문 설정", p, access
             )
-            controls_rows = []
+            controls_rows = [
+                nav(
+                    "Aggressive sales use surplus until index 111",
+                    "적극 판매 · 시세 지수 111부터 내수분 허용",
+                    p,
+                    match(x + " Order Mode", 2),
+                ),
+                nav(
+                    "Depot sale protects demand and reserve",
+                    "재고 정리 · 한 턴 수요와 여유분 보호",
+                    p,
+                    match(x + " Order Mode", 9),
+                ),
+                nav(
+                    "Above landed ceiling",
+                    "수입 단가 초과 · 상한 조정",
+                    p,
+                    high(x + " Price Block", 0),
+                ),
+                nav(
+                    "No offers in reach",
+                    "상대 판매 물량 없음",
+                    p,
+                    require(high(x + " Wanted", 0), low(x + " Available Lots", 1)),
+                ),
+                nav(
+                    "Funds reserved or exhausted",
+                    "가용 금 부족 · 국고 보호액 확인",
+                    limit,
+                    require(high(x + " Wanted", 0), low("Port Budget", 1)),
+                ),
+                nav(
+                    "Freight exhausted",
+                    "처리량 소진 · 항구 증설 검토",
+                    hub,
+                    require(high(x + " Wanted", 0), low("Freight Space", 1)),
+                ),
+                nav(
+                    "Earlier order outstanding",
+                    "전 회차 주문 운송 중",
+                    summary,
+                    high(x + " In Transit", 0),
+                ),
+                nav(
+                    "Second destination filled",
+                    "두 번째 주문 출고",
+                    summary,
+                    high(x + " Second Sale", 0),
+                ),
+                nav(
+                    "Waiting two rounds or more",
+                    "2회 이상 미체결 · 주문 경쟁 확인",
+                    summary,
+                    high(x + " Wait Age", 1),
+                ),
+            ]
             for suffix, a, bkr, vals in [
                 (" Order Mode", "Order policy", "거래 방침", None),
                 (
@@ -976,7 +1194,7 @@ def exchange_pages(prices):
                 if suffix == " Order Mode":
                     items = []
                     for i, (me, mk) in enumerate(modes):
-                        if i == 5 and j not in stored:
+                        if i in (5, 9) and j not in stored:
                             continue
                         entries = pick(child, key, [i], [(me, mk)])
                         if i == 8:
@@ -1077,12 +1295,13 @@ def exchange_pages(prices):
         "무역 관리소",
         top,
         home,
-        "One funded buyer per good per turn. Mutual open borders recommended. Choose a category below.",
-        "상품당 매턴 선결제 구매국 한 곳. 상호 개방 국경을 권장합니다. 아래 품목군에서 주문하세요.",
+        "Two funded buyers per good per turn. Mutual open borders recommended. Choose a category below.",
+        "상품당 매턴 선결제 구매국 최대 두 곳. 상호 개방 국경을 권장합니다. 아래 품목군에서 주문하세요.",
     )
 
 
 exchange()
+regional_pages()
 
 
 def order_settlement():
@@ -1092,7 +1311,12 @@ def order_settlement():
     keep = []
     for rule in rules:
         if "<upon turn start>" in rule and rule.startswith(
-            ("Set [", "Triggers a [Exchange Cycle]", "Triggers a [Dispatch ")
+            (
+                "Set [",
+                "Triggers a [Exchange Cycle]",
+                "Triggers a [Army procurement]",
+                "Triggers a [Dispatch ",
+            )
         ):
             steps.append(
                 rule.replace("<upon turn start>", "")

@@ -137,6 +137,80 @@ put(a, "Trade Pause", 1)
 cycle(a, 2)
 assert v(a, "Port Refund") > 0 and sum(x.getGold() for x in players()) == 1500
 print("PASS ceiling, treasury floor, embargo, ask floor and full refund")
+# Two concurrent buyers at different rates, a single partially filled second bid.
+for who in players():
+    for key in (
+        "Trade Pause",
+        "Treasury Floor",
+        "Export Embargo",
+        "Steel Ask Floor",
+        "Steel Exports",
+        "Steel Delay",
+        "Steel Posted",
+        "Steel Shipped",
+        "Steel Demand",
+        "Steel Net Imports",
+    ):
+        put(who, key, 0)
+    put(who, "Steel Order Mode", 1 if who == b else 6)
+    put(who, "Steel Order Limit", 7 if who == b else 4)
+    put(who, "Steel Output", 7 if who == b else 0)
+    put(who, "Steel Listed", 0)
+    put(who, "Steel Wanted", 0)
+cycle(b, 0)
+cycle(a, 0)
+cycle(c, 0)
+assert v(a, "Steel Posted") == 4 and v(c, "Steel Posted") == 4
+cycle(b, 1)
+act(b, "Dispatch Steel")
+act(b, "Pay freight")
+assert v(b, "Steel Shipped") == 7 and v(b, "Steel Second Sale") == 3
+for who, n in [(a, 4), (c, 3)]:
+    put(who, "Trade Pause", 1)
+    cycle(who, 2)
+    act(who, "Dispatch Steel")
+    assert v(who, "Steel Net Imports") == n
+assert v(c, "Port Refund") > 0 and sum(x.getGold() for x in players()) == 1500
+print("PASS two buyers, partial delivery, single seller and conservation")
+# A stock sale must not also consume current factory output. While a depot
+# order is on the water, do not buy its target a second time.
+for who in players():
+    for key in (
+        "Trade Pause",
+        "Steel Delay",
+        "Steel Shipped",
+        "Steel Exports",
+        "Steel Incoming",
+        "Steel Shortfall",
+        "Steel Surplus",
+        "Steel Net Imports",
+        "Steel Demand",
+        "Steel Output",
+        "Steel Wanted",
+        "Steel Listed",
+    ):
+        put(who, key, 0)
+put(c, "Trade Pause", 1)
+put(b, "Steel Order Mode", 9)
+put(b, "Steel Home Reserve", 3)
+put(b, "Steel Inventory", 9)
+put(b, "Steel Demand", 2)
+put(a, "Steel Order Mode", 5)
+put(a, "Steel Home Reserve", 4)
+put(a, "Depot Limit", 5)
+cycle(b, 0)
+cycle(a, 0)
+assert v(a, "Steel Posted") == 4
+cycle(b, 1)
+act(b, "Dispatch Steel")
+act(b, "Pay freight")
+cycle(a, 1)
+assert v(a, "Steel In Transit") == 4 and v(a, "Steel Wanted") == 0
+assert v(b, "Steel Inventory") == 5 and v(b, "Steel Exports") == 0
+cycle(a, 2)
+assert v(a, "Steel Incoming") == 4 and v(a, "Steel Wanted") == 0
+assert sum(x.getGold() for x in players()) == 1500
+print("PASS stock sales, pipeline deduction and deposit recovery")
 # Reset the game to avoid inheriting hand-injected orders.
 setup.getMapParameters().setSeed(820)
 g = U("logic.GameStarter").class_.getField("Companion").get(None).startNewGame(setup)

@@ -1,4 +1,4 @@
-"""CivicLedger 0.8.0. Executed by build.py after the original facility definitions."""
+"""CivicLedger 0.9.0. Executed by build.py after the original facility definitions."""
 
 translations = d / "translations/Korean.properties"
 ko = dict(
@@ -501,6 +501,7 @@ metric(
     + ")*(1-[Wartime])",
 )
 exec(Path(__file__).with_name("operations.py").read_text(encoding="utf-8"))
+exec(Path(__file__).with_name("regional.py").read_text(encoding="utf-8"))
 metric(
     "Labor Demand",
     "노동 수요",
@@ -622,6 +623,9 @@ base[3] = b("Workshop") + "+" + b("Factory")
 base[4] = b("Factory")
 base[5] = "+".join(map(b, ["Factory", "Hydro Plant", "Shared Industrial Facilities"]))
 extend_orders()
+base[13] += "+2*[Steel Upgrade]"
+base[5] += "+" + yes("[Contract Batch]")
+base[9] += "+" + yes("[Contract Batch]")
 base[20] = f"2*{b('Oil Generator')}+{start_cost(14,1)}"
 for j, x in enumerate(goods):
     orders = [
@@ -645,7 +649,11 @@ metric(
     True,
 )
 # Deliver old orders and reserve new ones before domestic allocation.
-rules.append("Triggers a [Exchange Cycle] event <upon turn start> <for [Major] Civilizations> "+high("Cities",0)+" <hidden from users>")
+rules.append(
+    "Triggers a [Exchange Cycle] event <upon turn start> <for [Major] Civilizations> "
+    + high("Cities", 0)
+    + " <hidden from users>"
+)
 other = ["0"] * len(goods)
 other[0] = (
     f"3*[Cities]+{t('Farm')}+2*{b('Granary')}+2*{b('Shared Logistics Network')}+min({t('Farm')},[Farm Fertilizer Supply])"
@@ -699,6 +707,8 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
         f"[{x} Output]+floor([{x} Output]/5)",
         between("National Sector", j + 1, j + 1),
     )
+    if j in district_goods or j in (3, 7) or j >= 8:
+        assign(x + " Output", local_output(j, f"[{x} Output]"))
     # Separate last settlement's domestic quota from imports and exports.
     cap = x + " Export Capacity"
     stock(cap, labels[j] + " 수출 한도")
@@ -711,7 +721,11 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     metric(x + " Exports", labels[j] + " 순수출", f"max(0,[{cap}]-[{x} Trade Quota])")
     debt = x + " Delivery Debt"
     stock(debt, labels[j] + " 미납량")
-    rules.append(f"Triggers a [Dispatch {x}] event <upon turn start> "+high("Cities",0)+" <hidden from users>")
+    rules.append(
+        f"Triggers a [Dispatch {x}] event <upon turn start> "
+        + high("Cities", 0)
+        + " <hidden from users>"
+    )
     raw = f"[{x} Output]+[{x} Net Imports]-[{x} Exports]-[{debt}]"
     v, z = r(demand(x)), r(supply(x))
     if j in stored:
@@ -729,7 +743,10 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     quota = f"({quota}+[Export Allocation]*{yes(quota)})"
     if j in (2, 4, 5, 12, 20):
         quota = f"max(0,{quota}-{law('Export Licensing')})"
-    assign(cap, f"min(max(0,[{x} Output]-[{debt}]-[{x} Shipped]),{quota})")
+    assign(
+        cap,
+        f"min(max(0,[{x} Output]-[{debt}]-[{x} Shipped]+[{x} Reserve Sale]),{quota})",
+    )
     assign(debt, f"max(0,0-({raw}))")
     if j in stored:
         assign(inv, f"min({limit},[{inv}]-[{x} Draw]+max(0,{z}-{v}))")
@@ -796,6 +813,7 @@ for j in [*range(13), 20, *range(13, 20), 21, 22, 23]:
     earnings(j, x)
 market_results()
 forecast()
+local_accounts()
 accounts()
 # Stockpiles, living costs and purchasing power
 effects(high("Paper Goods Supply", 0) + " " + low("Paper Goods Price", 101), Culture=3)
@@ -849,6 +867,9 @@ def unmet(j, pct):
     # Household orders can be protected or served only from residual supply.
     needed = f"[{demand(x)}]-min(1,[Civil Allocation]+[Factory Allocation])*[{x} Industry Orders]"
     allotted = f"max(0,[{supply(x)}]-[Factory Allocation]*[{x} Industry Orders])"
+    if j in (0, 6):
+        allotted += "+[Food Substitution]" if j == 0 else "+[Clothing Substitution]"
+        allotted = "(" + allotted + ")"
     return yes(f"{pct}*({needed})-100*{allotted}")
 
 
@@ -862,6 +883,7 @@ caps = [
 ]
 cost = f"60+min(8,2*{b('Housing Trust')})+floor((400-2*[Foodstuffs Price]-[Clothing Price]-[Furniture Price])/5)+5*{law('Universal Welfare')}+3*{law('Poor Relief')}-4*{law('Consumption Levy')}-5*{law('Heavy Taxation')}+4*{law('Light Taxation')}-floor([War Fatigue]/10)-10*{yes('[Depression Turns]')}+6*{yes('[Relief Turns]')}+min(5,[Medical Supplies Supply])"
 cost += "+3*[Safety Net]-3*[Military Allocation]+3*[National Welfare]+[Basic Variety]+[Food Benefit]-3*min(1,[Rationing])"
+cost += "+max(-3,min(3,floor(([Real Pay]-95)/10)))"
 setval("Target Standard of Living", "max(1,min(" + ",".join(caps + [cost]) + "))")
 initial = "max(48-100*[Standard of Living],[Standard of Living])"
 setval(
@@ -909,6 +931,8 @@ for group, label, term in [
         f"5+min(10,floor([Private Capital]/20))-5*{law('Graduated Income Tax')}-10*{yes('[Depression Turns]')}",
     ),
 ]:
+    if group == "Working":
+        term += "+max(-8,min(8,floor(([Real Pay]-97)/6)))"
     if group == "Middle":
         term += "+[Middle Variety]+[Premium Consumption]"
     if group == "Upper":
@@ -988,7 +1012,7 @@ effects(
 )
 effects(high("Relief Turns", 0), growth=10, Production=10, Gold=-10)
 invest = f"{b('Market')}+2*{b('Bank')}+3*{b('Stock Exchange')}+min(1,floor([Standard of Living]/70))+{law('Laissez Faire')}+{law('Public Banking')}"
-invest += f"+2*[Easy Credit]+min(3,floor([High Returns]/3))+{law('Private Concessions')}-{law('Nationalized Mines')}"
+invest += f"+3*{b('Finance District')}+2*[Easy Credit]+min(3,floor([High Returns]/3))+{law('Private Concessions')}-{law('Nationalized Mines')}"
 setval(
     "Private Capital",
     f"max(0,min(999,[Private Capital]+floor(({invest})*(4-3*{yes('[Depression Turns]')})/4)))",

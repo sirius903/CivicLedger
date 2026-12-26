@@ -1639,5 +1639,186 @@
       "Remove [Trade Office] [in this city] <hidden from users>",
       "Comment [Open standing orders from the map after buying for zero gold.]"
     ]
+  },
+  {
+    "name": "Farm District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Food Cooperative]> <in cities with a [Granary]>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 food while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Ore District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Iron Foundry]> <in cities with a [Workshop]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 industrial iron while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Garment District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Textile Workshop]> <in cities with a [Market]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 clothing while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Metallurgy District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Steel Mill]> <in cities with a [Iron Foundry]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 steel while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Ordnance District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Munitions Works]> <in cities with a [Steel Mill]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 ammunition while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Grid District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Power Station]> <in cities with a [Factory]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +1 electricity while producing. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Finance District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Bank]> <in cities with a [Market]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +3 private capital. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Shipping District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [Trade Exchange]> <in cities with a [Harbor]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Academy District]> <hidden from users>",
+      "Comment [One district per city. +3 trade capacity. Sell to change specialization.]"
+    ]
+  },
+  {
+    "name": "Academy District",
+    "cost": 85,
+    "maintenance": 1,
+    "requiredTech": "Currency",
+    "uniques": [
+      "Only available <in cities with a [University]> <in cities with a [Library]>",
+      "Unavailable <in cities with a [Farm District]> <hidden from users>",
+      "Unavailable <in cities with a [Ore District]> <hidden from users>",
+      "Unavailable <in cities with a [Garment District]> <hidden from users>",
+      "Unavailable <in cities with a [Metallurgy District]> <hidden from users>",
+      "Unavailable <in cities with a [Ordnance District]> <hidden from users>",
+      "Unavailable <in cities with a [Grid District]> <hidden from users>",
+      "Unavailable <in cities with a [Finance District]> <hidden from users>",
+      "Unavailable <in cities with a [Shipping District]> <hidden from users>",
+      "Comment [One district per city. +3 science. Sell to change specialization.]"
+    ],
+    "science": 3
+  },
+  {
+    "name": "Relay Station",
+    "requiredTech": "The Wheel",
+    "cost": 50,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Domestic transport +2.]"
+    ]
+  },
+  {
+    "name": "Goods Station",
+    "requiredTech": "Railroads",
+    "cost": 175,
+    "maintenance": 1,
+    "uniques": [
+      "Comment [Domestic transport +6.]"
+    ]
   }
 ]
