@@ -1074,6 +1074,136 @@
     ]
   },
   {
+    "name": "Trade Partners",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Port Percent",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Route Percent",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Service",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Receipts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Prestige",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Lines",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Staff",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Crude",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Pelts",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Cloth",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Tailor",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Charter Cold",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Auto Line",
     "resourceType": "Strategic",
     "uniques": [
@@ -3924,6 +4054,26 @@
     ]
   },
   {
+    "name": "Foodstuffs Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Foodstuffs Charter Filled",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Foodstuffs Inventory",
     "resourceType": "Strategic",
     "uniques": [
@@ -4135,6 +4285,26 @@
   },
   {
     "name": "Timber Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Timber Charter Filled",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -5214,6 +5384,26 @@
     ]
   },
   {
+    "name": "Clothing Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Clothing Charter Filled",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Clothing Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -5395,6 +5585,26 @@
   },
   {
     "name": "Furniture Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Furniture Charter Filled",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -6390,6 +6600,26 @@
     ]
   },
   {
+    "name": "Ammunition Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Ammunition Charter Filled",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Ammunition Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -6580,6 +6810,26 @@
   },
   {
     "name": "Fuel Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Fuel Charter Filled",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -8032,6 +8282,26 @@
     ]
   },
   {
+    "name": "Processed Food Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Processed Food Charter Filled",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Processed Food Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -8222,6 +8492,26 @@
   },
   {
     "name": "Luxury Clothes Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Clothes Charter Filled",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -8430,6 +8720,26 @@
     ]
   },
   {
+    "name": "Pleasure Goods Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Pleasure Goods Charter Filled",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
     "name": "Pleasure Goods Supply",
     "resourceType": "Strategic",
     "uniques": [
@@ -8620,6 +8930,26 @@
   },
   {
     "name": "Luxury Goods Craft Use",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Charter Order",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Will not be displayed in Civilopedia",
+      "Not shown on world screen"
+    ]
+  },
+  {
+    "name": "Luxury Goods Charter Filled",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
@@ -31010,6 +31340,16 @@
   },
   {
     "name": "Craft 2 Active",
+    "resourceType": "Strategic",
+    "uniques": [
+      "Stockpiled",
+      "Cannot be traded",
+      "Not shown on world screen",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Charter Hide Mode",
     "resourceType": "Strategic",
     "uniques": [
       "Stockpiled",
