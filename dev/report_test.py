@@ -91,7 +91,18 @@ assert all(u.isHiddenToUsers() for u in book.getUniqueObjects())
 print("PASS report rows and building hide all mechanics")
 
 res = json.loads((dev.parent / "jsons/TileResources.json").read_text())
-items = [x["name"] for x in res if x["name"].endswith(" Price")]
+# The commodity board displays price indices. Specialty offers are quoted in gold.
+quotes = {"Craft Price", "Craft 1 Price", "Craft 2 Price"} | {
+    f"Brand {i} Price" for i in range(1, 68)
+}
+assert {
+    x["name"]
+    for x in res
+    if x["name"] in quotes and "Not shown on world screen" in x["uniques"]
+} == quotes
+items = [
+    x["name"] for x in res if x["name"].endswith(" Price") and x["name"] not in quotes
+]
 assert len(items) == 24
 for x in items[8:]:
     put(x[:-6] + " Unlocked", 1)
